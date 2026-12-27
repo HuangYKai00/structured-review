@@ -1,0 +1,68 @@
+{
+  "holdout": {
+    "cases": 48,
+    "edges": 445,
+    "models": 144,
+    "fingerprints": 144,
+    "archived_plans": 144,
+    "matched_plans": 576,
+    "defects": 30,
+    "default12": {
+      "visible": 30,
+      "shortest": 28,
+      "paths": 296,
+      "truncated": 1
+    },
+    "default24": {
+      "visible": 30,
+      "shortest": 27,
+      "paths": 288,
+      "truncated": 0
+    },
+    "target12": {
+      "visible": 30,
+      "shortest": 30,
+      "paths": 112,
+      "truncated": 1
+    },
+    "target24": {
+      "visible": 30,
+      "shortest": 30,
+      "paths": 112,
+      "truncated": 0
+    }
+  },
+  "stress": {
+    "cases": 12,
+    "edges": 228,
+    "models": 36,
+    "fingerprints": 36,
+    "archived_plans": 36,
+    "matched_plans": 144,
+    "defects": 8,
+    "default12": {
+      "visible": 4,
+      "shortest": 3,
+      "paths": 345,
+      "truncated": 10
+    },
+    "default24": {
+      "visible": 6,
+      "shortest": 2,
+      "paths": 363,
+      "truncated": 9
+    },
+    "target12": {
+      "visible": 6,
+      "shortest": 6,
+      "paths": 32,
+      "truncated": 9
+    },
+    "target24": {
+      "visible": 8,
+      "shortest": 8,
+      "paths": 37,
+      "truncated": 1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tests": 1,
+  "exit": 1,
+  "failed_subtests": [
+    "verified",
+    "reclassify",
+    "reopen",
+    "rechecked",
+    "static pass",
+    "static fail"
+  ]
+}

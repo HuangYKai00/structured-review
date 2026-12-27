@@ -1,0 +1,133 @@
+{
+  "encoding": "cl100k_base",
+  "files": {
+    "SKILL.md": 1782,
+    "agents/openai.yaml": 111,
+    "checklists/acceptance.md": 137,
+    "checklists/implementation.md": 156,
+    "checklists/planning.md": 154,
+    "checklists/prototype.md": 144,
+    "checklists/regression.md": 128,
+    "checklists/requirements.md": 145,
+    "checklists/workflow.md": 152,
+    "evals/evals.json": 578,
+    "references/acceptance.md": 442,
+    "references/deduplication.md": 299,
+    "references/evidence-policy.md": 543,
+    "references/incremental-review.md": 297,
+    "references/persistence.md": 2160,
+    "references/review-protocol.md": 441,
+    "references/stop-conditions.md": 283,
+    "scripts/ledger.py": 2402,
+    "scripts/review.py": 1905,
+    "scripts/snapshot.py": 518,
+    "scripts/validate.py": 1604,
+    "templates/coverage-matrix.md": 176,
+    "templates/issue-ledger.md": 103,
+    "templates/review-plan.md": 93,
+    "templates/review-report.md": 201,
+    "templates/round.json": 352
+  },
+  "routes": {
+    "文字首审": {
+      "tokens": 1782,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    "快速流程": {
+      "tokens": 1934,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md"
+      ]
+    },
+    "标准流程（需反证和归并）": {
+      "tokens": 2776,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md"
+      ]
+    },
+    "深度原型与流程（含裁决）": {
+      "tokens": 4086,
+      "files": [
+        "SKILL.md",
+        "checklists/prototype.md",
+        "checklists/workflow.md",
+        "references/review-protocol.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/acceptance.md"
+      ]
+    },
+    "独立验收": {
+      "tokens": 2361,
+      "files": [
+        "SKILL.md",
+        "checklists/acceptance.md",
+        "references/acceptance.md"
+      ]
+    },
+    "复审流程（临时）": {
+      "tokens": 3484,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md"
+      ]
+    },
+    "复审流程（查台账）": {
+      "tokens": 5644,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/persistence.md"
+      ]
+    },
+    "复审流程（含事件写入）": {
+      "tokens": 5996,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/persistence.md",
+        "templates/round.json"
+      ]
+    }
+  },
+  "records": {
+    "stopped": {
+      "sha256": "f0d2e49fbcd11f1c42b9144dc2dcd4170bef27dd329bd8e01dfbf92836522103",
+      "show": 1338
+    },
+    "legacy": {
+      "sha256": "cc43363b90cab54ff703fee44ccba7b7bf3e5cf1df73e13a8e205812dce10257",
+      "show": 1893
+    },
+    "mixed": {
+      "sha256": "0444db8c6ff60d5c1b11b0e4db82202d8050e8710c610c044fd1869359694e3f",
+      "show": 2276
+    },
+    "large": {
+      "sha256": "02bfd901a10ca2bc9c3ab833ebd2d10f685b84a2928e4cf36dca58ac92682afa",
+      "show": 24240
+    }
+  }
+}

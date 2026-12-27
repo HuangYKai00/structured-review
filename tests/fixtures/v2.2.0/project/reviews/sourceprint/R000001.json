@@ -1,0 +1,255 @@
+{
+  "revision": 1,
+  "time": "2026-12-27T14:25:45.521859+00:00",
+  "stats": {
+    "覆盖项": 2,
+    "检查结果": {
+      "fail": 1,
+      "pending": 1
+    },
+    "问题总数": 2,
+    "分级": {
+      "P2": 1,
+      "R": 1
+    },
+    "状态": {
+      "open": 2
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "核验联打印",
+  "basis": "spec.md R1、R2",
+  "phase": "initial",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "result": "fail",
+      "expected": "D 只能从已复核前态执行，打印后清除标志",
+      "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D"
+    },
+    {
+      "id": "AC2",
+      "required": true,
+      "method": "runtime",
+      "observed": "static",
+      "result": "pending",
+      "expected": "同一任务号重复提交只能产生一联",
+      "evidence": "trace.txt 缺少同版任务号及重复提交后的打印计数"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "flow.txt",
+      "trace.txt"
+    ],
+    "files": {
+      "spec.md": "7c2e41d03c6c8a62cae2e62e7431c1da62791696f5b22e4da86b9677ddd5ee22",
+      "flow.txt": "0f09f7c8ab3fd095c48f9281f7fee9884f21f34af18398054ca341507fb4d4fc",
+      "trace.txt": "9a0e43e9aecf51f9f1d17d97b2ef51463aea54bcdeb87e0b1ada63d1e908eb26"
+    },
+    "token": "48d871a084d11dc418a190a4af12a62d8ea2050cb5f6a457caf161db303e0a06"
+  },
+  "changes": [
+    "flow.txt",
+    "spec.md",
+    "trace.txt"
+  ],
+  "issues": [
+    {
+      "requirement": "R1",
+      "node": "待打印",
+      "trigger": "新建普通单后直接打印",
+      "cause": "打印缺少复核守卫",
+      "title": "普通单不经复核也能打印核验联",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D",
+      "check_ids": [
+        "AC1"
+      ],
+      "severity_basis": {
+        "impact": "local",
+        "grade": "E2",
+        "required_failed": true,
+        "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D"
+      },
+      "location": "flow.txt 转换 B、D",
+      "expected": "普通单先经 C 复核再打印",
+      "actual": "B→D 可直接到达已打印",
+      "impact": "普通单核验联缺少必要复核",
+      "fix": "为 D 加入已复核为真的前置条件",
+      "verify": "逐条核对 AD、BD 和 BCD 的打印前态",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "a8b6303fd4c49ca8bc5bd8d9bdc71a463bf894ce94e1536ea603719801958c63",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "R1",
+            "node": "待打印",
+            "trigger": "新建普通单后直接打印",
+            "cause": "打印缺少复核守卫",
+            "title": "普通单不经复核也能打印核验联",
+            "level": "P2",
+            "grade": "E2",
+            "blocking": true,
+            "check_ids": [
+              "AC1"
+            ],
+            "source": "首轮",
+            "location": "flow.txt 转换 B、D",
+            "expected": "普通单先经 C 复核再打印",
+            "actual": "B→D 可直接到达已打印",
+            "impact": "普通单核验联缺少必要复核",
+            "fix": "为 D 加入已复核为真的前置条件",
+            "verify": "逐条核对 AD、BD 和 BCD 的打印前态",
+            "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D",
+            "severity_basis": {
+              "impact": "local",
+              "grade": "E2",
+              "required_failed": true,
+              "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D"
+            }
+          }
+        }
+      ],
+      "first": 1
+    },
+    {
+      "requirement": "R2",
+      "node": "打印服务",
+      "trigger": "同一任务号重复提交",
+      "cause": "缺少同版计数记录",
+      "title": "无法确认重复请求只打印一联",
+      "level": "R",
+      "grade": "E1",
+      "source": "首轮",
+      "evidence": "trace.txt 缺少同版任务号及重复提交后的打印计数",
+      "check_ids": [
+        "AC2"
+      ],
+      "blocking": false,
+      "id": "F-002",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "1f7e69d8d26aee90a0c2220c9aa69851067c73d83da34178d00f4f778ab77be6",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "R2",
+            "node": "打印服务",
+            "trigger": "同一任务号重复提交",
+            "cause": "缺少同版计数记录",
+            "title": "无法确认重复请求只打印一联",
+            "level": "R",
+            "grade": "E1",
+            "blocking": false,
+            "check_ids": [
+              "AC2"
+            ],
+            "source": "首轮",
+            "evidence": "trace.txt 缺少同版任务号及重复提交后的打印计数"
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "新增缺陷": 1,
+    "来源-首轮": 2,
+    "R": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 0,
+    "phase": "initial",
+    "scope": "核验联打印",
+    "basis": "spec.md R1、R2",
+    "paths": [
+      "spec.md",
+      "flow.txt",
+      "trace.txt"
+    ],
+    "token": "48d871a084d11dc418a190a4af12a62d8ea2050cb5f6a457caf161db303e0a06",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "result": "fail",
+        "expected": "D 只能从已复核前态执行，打印后清除标志",
+        "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D"
+      },
+      {
+        "id": "AC2",
+        "required": true,
+        "method": "runtime",
+        "observed": "static",
+        "result": "pending",
+        "expected": "同一任务号重复提交只能产生一联",
+        "evidence": "trace.txt 缺少同版任务号及重复提交后的打印计数"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "R1",
+        "node": "待打印",
+        "trigger": "新建普通单后直接打印",
+        "cause": "打印缺少复核守卫",
+        "title": "普通单不经复核也能打印核验联",
+        "level": "P2",
+        "grade": "E2",
+        "blocking": true,
+        "check_ids": [
+          "AC1"
+        ],
+        "source": "首轮",
+        "location": "flow.txt 转换 B、D",
+        "expected": "普通单先经 C 复核再打印",
+        "actual": "B→D 可直接到达已打印",
+        "impact": "普通单核验联缺少必要复核",
+        "fix": "为 D 加入已复核为真的前置条件",
+        "verify": "逐条核对 AD、BD 和 BCD 的打印前态",
+        "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D",
+        "severity_basis": {
+          "impact": "local",
+          "grade": "E2",
+          "required_failed": true,
+          "evidence": "flow.txt 打印条款 D 仅重置标志而未设守卫。B 将已复核置假，随后可执行 D"
+        }
+      },
+      {
+        "requirement": "R2",
+        "node": "打印服务",
+        "trigger": "同一任务号重复提交",
+        "cause": "缺少同版计数记录",
+        "title": "无法确认重复请求只打印一联",
+        "level": "R",
+        "grade": "E1",
+        "blocking": false,
+        "check_ids": [
+          "AC2"
+        ],
+        "source": "首轮",
+        "evidence": "trace.txt 缺少同版任务号及重复提交后的打印计数"
+      }
+    ],
+    "events": []
+  },
+  "previous": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "checksum": "a933157fea73d45056837d2927ab464beb20ecb2718853213205fdd89873fb22"
+}

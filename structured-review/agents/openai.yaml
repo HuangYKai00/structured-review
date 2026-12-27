@@ -1,0 +1,6 @@
+interface:
+  display_name: "结构化审查"
+  short_description: "按需求查遗漏，建立状态模型，生成验证路径，复核修复和回归"
+  default_prompt: "请用 $structured-review 对指定流程做只读审查，报告有效缺陷、证据、覆盖范围和验收结论。"
+policy:
+  allow_implicit_invocation: true

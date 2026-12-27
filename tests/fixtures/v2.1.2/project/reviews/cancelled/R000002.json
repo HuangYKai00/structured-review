@@ -1,0 +1,240 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T13:12:38.159270+00:00",
+  "stats": {
+    "覆盖项": 2,
+    "检查结果": {
+      "fail": 2
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "提醒超时后的重试",
+  "basis": "spec.md R1",
+  "phase": "supplement",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "result": "fail",
+      "expected": "撤回后的状态不能通过重试投递",
+      "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+    },
+    {
+      "id": "AC2",
+      "required": true,
+      "method": "runtime",
+      "observed": "runtime",
+      "result": "fail",
+      "expected": "超时后撤回，恢复队列不得投递",
+      "evidence": "所给记录 · trace.txt 模拟版 1 中 Q7 撤回后仍投递一次",
+      "environment": "队列模拟版 1"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "flow.md",
+      "trace.txt"
+    ],
+    "files": {
+      "spec.md": "8cb82c5a43ee15faf669b6b54f89a6fb7e2feb795eb613b6c1c6840197ca13c0",
+      "flow.md": "8574bfd5052ca7feb28eb1153f4cb7aff4489c1e1c7ffda4c232c2cbf75df487",
+      "trace.txt": "0fde2d394c68110f6fc1d95ac9c92be5dbeca0c5b83fa4ba297ca27d361040ac"
+    },
+    "token": "948c3a7322a7c2fcfd8093043e23cdb9fa146d6e96fe6ff36d61ae897264510d"
+  },
+  "changes": [
+    "trace.txt"
+  ],
+  "issues": [
+    {
+      "requirement": "R1",
+      "node": "待重试",
+      "trigger": "超时后撤回并恢复队列",
+      "cause": "重试投递缺少撤回守卫",
+      "title": "撤回后仍可投递提醒",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递",
+      "check_ids": [
+        "AC1",
+        "AC2"
+      ],
+      "severity_basis": {
+        "impact": "local",
+        "required_failed": true,
+        "grade": "E2",
+        "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+      },
+      "location": "flow.md 转换 C",
+      "expected": "已撤回的任务只能丢弃",
+      "actual": "任务仍可送达",
+      "impact": "影响提醒重试分支",
+      "fix": "重试前检查撤回状态",
+      "verify": "比对撤回和未撤回两条恢复路径",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "2bb6b974ec3a86d62a3a54878ea9f7587b3381f9f61d97c5460049544a9db50f",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "R1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "待重试",
+            "trigger": "超时后撤回并恢复队列",
+            "cause": "重试投递缺少撤回守卫",
+            "title": "撤回后仍可投递提醒",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "flow.md 转换 C",
+            "expected": "已撤回的任务只能丢弃",
+            "actual": "任务仍可送达",
+            "impact": "影响提醒重试分支",
+            "fix": "重试前检查撤回状态",
+            "verify": "比对撤回和未撤回两条恢复路径",
+            "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E2",
+              "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+            }
+          }
+        },
+        {
+          "round": 2,
+          "observation": {
+            "requirement": "R1",
+            "check_ids": [
+              "AC2"
+            ],
+            "node": "待重试",
+            "trigger": "超时后撤回并恢复队列",
+            "cause": "重试投递缺少撤回守卫",
+            "title": "撤回后仍可投递提醒",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E3",
+            "source": "首轮",
+            "location": "trace.txt Q7",
+            "expected": "已撤回的任务只能丢弃",
+            "actual": "任务仍可送达",
+            "impact": "影响提醒重试分支",
+            "fix": "重试前检查撤回状态",
+            "verify": "比对撤回和未撤回两条恢复路径",
+            "evidence": "所给记录 · trace.txt 模拟版 1 中 Q7 撤回后仍投递一次",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E3",
+              "evidence": "所给记录 · trace.txt 模拟版 1 中 Q7 撤回后仍投递一次"
+            },
+            "reproduction": {
+              "origin": "provided",
+              "environment": "队列模拟版 1",
+              "steps": "Q7 发送超时，确认撤回，恢复重试",
+              "result": "Q7 在撤回后投递一次"
+            }
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "重复": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "supplement",
+    "first_only": false,
+    "basis": "spec.md R1",
+    "scope": "提醒超时后的重试",
+    "paths": [
+      "spec.md",
+      "flow.md",
+      "trace.txt"
+    ],
+    "token": "948c3a7322a7c2fcfd8093043e23cdb9fa146d6e96fe6ff36d61ae897264510d",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "result": "fail",
+        "expected": "撤回后的状态不能通过重试投递",
+        "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+      },
+      {
+        "id": "AC2",
+        "required": true,
+        "method": "runtime",
+        "observed": "runtime",
+        "result": "fail",
+        "expected": "超时后撤回，恢复队列不得投递",
+        "evidence": "所给记录 · trace.txt 模拟版 1 中 Q7 撤回后仍投递一次",
+        "environment": "队列模拟版 1"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "R1",
+        "check_ids": [
+          "AC2"
+        ],
+        "node": "待重试",
+        "trigger": "超时后撤回并恢复队列",
+        "cause": "重试投递缺少撤回守卫",
+        "title": "撤回后仍可投递提醒",
+        "level": "P2",
+        "blocking": true,
+        "grade": "E3",
+        "source": "首轮",
+        "location": "trace.txt Q7",
+        "expected": "已撤回的任务只能丢弃",
+        "actual": "任务仍可送达",
+        "impact": "影响提醒重试分支",
+        "fix": "重试前检查撤回状态",
+        "verify": "比对撤回和未撤回两条恢复路径",
+        "evidence": "所给记录 · trace.txt 模拟版 1 中 Q7 撤回后仍投递一次",
+        "severity_basis": {
+          "impact": "local",
+          "required_failed": true,
+          "grade": "E3",
+          "evidence": "所给记录 · trace.txt 模拟版 1 中 Q7 撤回后仍投递一次"
+        },
+        "reproduction": {
+          "origin": "provided",
+          "environment": "队列模拟版 1",
+          "steps": "Q7 发送超时，确认撤回，恢复重试",
+          "result": "Q7 在撤回后投递一次"
+        }
+      }
+    ],
+    "events": []
+  },
+  "previous": "ec2c94b79078ff4b4f031994476d6acfb56a26fc623f9a34ed8256100ee1c907",
+  "checksum": "fa60f4307e7021978780a00b5f8a8fe698898e82cb6b1f4d25ca89b9654b330e"
+}

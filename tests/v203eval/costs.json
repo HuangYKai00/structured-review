@@ -1,0 +1,132 @@
+{
+  "encoding": "cl100k_base",
+  "ledger_checks": {
+    "stopped": 7,
+    "legacy": 7,
+    "mixed": 7,
+    "retry": 7,
+    "archive": 7,
+    "calibrated": 7,
+    "restored": 7,
+    "proven": 7,
+    "trace": 7
+  },
+  "input": {
+    "raw": 3631,
+    "packed": 2765
+  },
+  "commands": {
+    "01": {
+      "model": 642,
+      "paths": 1308,
+      "compact": 239,
+      "packed_model": 225,
+      "packed_paths": 111,
+      "bundled": 337
+    },
+    "02": {
+      "model": 654,
+      "paths": 1091,
+      "compact": 173,
+      "packed_model": 233,
+      "packed_paths": 78,
+      "bundled": 312
+    },
+    "03": {
+      "model": 654,
+      "paths": 1177,
+      "compact": 199,
+      "packed_model": 228,
+      "packed_paths": 86,
+      "bundled": 315
+    },
+    "04": {
+      "model": 617,
+      "paths": 1083,
+      "compact": 184,
+      "packed_model": 203,
+      "packed_paths": 76,
+      "bundled": 280
+    },
+    "05": {
+      "model": 737,
+      "paths": 1235,
+      "compact": 196,
+      "packed_model": 250,
+      "packed_paths": 84,
+      "bundled": 335
+    },
+    "06": {
+      "model": 784,
+      "paths": 1320,
+      "compact": 196,
+      "packed_model": 243,
+      "packed_paths": 92,
+      "bundled": 336
+    },
+    "07": {
+      "model": 731,
+      "paths": 1163,
+      "compact": 191,
+      "packed_model": 250,
+      "packed_paths": 88,
+      "bundled": 339
+    },
+    "08": {
+      "model": 618,
+      "paths": 1047,
+      "compact": 185,
+      "packed_model": 213,
+      "packed_paths": 91,
+      "bundled": 305
+    },
+    "09": {
+      "model": 703,
+      "paths": 1412,
+      "compact": 266,
+      "packed_model": 224,
+      "packed_paths": 138,
+      "bundled": 363
+    },
+    "10": {
+      "model": 696,
+      "paths": 1138,
+      "compact": 173,
+      "packed_model": 216,
+      "packed_paths": 76,
+      "bundled": 293
+    },
+    "11": {
+      "model": 757,
+      "paths": 1505,
+      "compact": 277,
+      "packed_model": 214,
+      "packed_paths": 144,
+      "bundled": 359
+    },
+    "12": {
+      "model": 808,
+      "paths": 1519,
+      "compact": 260,
+      "packed_model": 266,
+      "packed_paths": 133,
+      "bundled": 400
+    }
+  },
+  "totals": {
+    "model": 8401,
+    "paths": 14998,
+    "compact": 2539,
+    "packed_model": 2765,
+    "packed_paths": 1197,
+    "bundled": 3974
+  },
+  "example": {
+    "model": 766,
+    "paths": 1255,
+    "compact": 202,
+    "packed_model": 368,
+    "packed_paths": 95,
+    "bundled": 464
+  }
+}

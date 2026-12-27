@@ -1,0 +1,153 @@
+{
+  "version": "2.1.3",
+  "source": "12d6ba9124195cf58f5c87acabce4ebe0f7cf48ed0e4917855f19cfd12fd0958",
+  "agent_skill_architect": {
+    "exit": 0
+  },
+  "skillscheck": {
+    "strict": true,
+    "agents": "codex",
+    "errors": 0,
+    "warnings": 0,
+    "info": 25
+  },
+  "plugin_eval": {
+    "score": 91,
+    "grade": "B",
+    "fail": 0,
+    "warnings": 2,
+    "info": 2,
+    "active": 434,
+    "deferred": 36695,
+    "python_complexity": 77,
+    "first_pass": {
+      "score": 86,
+      "warning": "py-long-lines",
+      "resolved": true
+    }
+  },
+  "skill_judge": {
+    "method": "同三位 AI 评审配对，D1–D8，先核对两版，再复核调整过的定稿",
+    "baseline": "2.1.2",
+    "baseline_source": "bd054764c9628458a670590d63f1e3d9e541903cf4a7478055adffe0369e44c6",
+    "prior_published_median": 113,
+    "before": [
+      [
+        18,
+        13,
+        14,
+        15,
+        14,
+        14,
+        9,
+        12
+      ],
+      [
+        18,
+        13,
+        14,
+        15,
+        13,
+        14,
+        9,
+        12
+      ],
+      [
+        18,
+        13,
+        15,
+        15,
+        14,
+        13,
+        10,
+        12
+      ]
+    ],
+    "initial": [
+      [
+        19,
+        15,
+        14,
+        15,
+        14,
+        14,
+        9,
+        12
+      ],
+      [
+        19,
+        14,
+        14,
+        15,
+        14,
+        14,
+        9,
+        13
+      ],
+      [
+        19,
+        15,
+        14,
+        15,
+        14,
+        14,
+        10,
+        13
+      ]
+    ],
+    "final": [
+      [
+        19,
+        15,
+        15,
+        15,
+        14,
+        14,
+        9,
+        14
+      ],
+      [
+        19,
+        14,
+        14,
+        15,
+        15,
+        14,
+        9,
+        14
+      ],
+      [
+        19,
+        15,
+        15,
+        15,
+        14,
+        15,
+        10,
+        14
+      ]
+    ],
+    "totals": {
+      "before": [
+        109,
+        108,
+        110
+      ],
+      "initial": [
+        112,
+        112,
+        114
+      ],
+      "final": [
+        115,
+        114,
+        117
+      ]
+    },
+    "medians": {
+      "before": 109,
+      "initial": 112,
+      "final": 115
+    }
+  }
+}

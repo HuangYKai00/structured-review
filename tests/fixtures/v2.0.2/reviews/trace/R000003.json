@@ -1,0 +1,185 @@
+{
+  "revision": 3,
+  "time": "2026-12-27T10:43:28.982334+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "fail": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "regression",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "解析失败可在当前页重试",
+      "result": "fail",
+      "evidence": "prototype.html #error 只有关闭按钮"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "00eedfa72905dda36c5306f0121a60f2da4f5f16fbad1f34d6ceb706fd992ead",
+      "prototype.html": "2645834b7b6153952caa72c998e928f9b75a2340178ba3b4eb6204f1ec3e5412"
+    },
+    "token": "8a998206404d4022971abf16ec556a54f8ccabad8bf58ab48da77c41e4360221"
+  },
+  "changes": [
+    "prototype.html"
+  ],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "解析失败无法重试",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "错误分支仅渲染关闭按钮",
+      "check_ids": [
+        "AC1"
+      ],
+      "severity_basis": {
+        "impact": "local",
+        "required_failed": true,
+        "grade": "E2",
+        "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+      },
+      "location": "prototype.html 第1行",
+      "expected": "在当前页重试",
+      "actual": "只有关闭",
+      "impact": "失败路径中断",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "prototype.html 第1行",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "错误分支仅渲染关闭按钮",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E2",
+              "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+            }
+          }
+        },
+        {
+          "action": "fixed",
+          "id": "F-001",
+          "evidence": "添加重试动作",
+          "attempt": 1,
+          "round": 2
+        },
+        {
+          "action": "verified",
+          "id": "F-001",
+          "evidence": "核对本版失败页重试并重新提交后进入列表",
+          "attempt": 1,
+          "round": 2
+        },
+        {
+          "action": "reopen",
+          "id": "F-001",
+          "reason": "回归样本模拟再次缺少重试入口",
+          "evidence": "prototype.html 仅剩关闭窗口，重试入口被移除",
+          "round": 3
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "复发": 1,
+    "reopen": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 2,
+    "phase": "regression",
+    "first_only": false,
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "8a998206404d4022971abf16ec556a54f8ccabad8bf58ab48da77c41e4360221",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "解析失败可在当前页重试",
+        "result": "fail",
+        "evidence": "prototype.html #error 只有关闭按钮"
+      }
+    ],
+    "findings": [],
+    "events": [
+      {
+        "action": "reopen",
+        "id": "F-001",
+        "reason": "回归样本模拟再次缺少重试入口",
+        "evidence": "prototype.html 仅剩关闭窗口，重试入口被移除"
+      }
+    ]
+  },
+  "project_rules": {
+    "version": 1,
+    "required_checks": [
+      {
+        "id": "AC1",
+        "method": "static",
+        "expected": "解析失败可在当前页重试"
+      }
+    ]
+  },
+  "previous": "e4f8cb543c62d928062fe378bb1643c3145aa26fdd3711953e7e2adf465dada5",
+  "checksum": "16c1729de0071f3b46c5cb27b6f4be154705802c6c6033808c7c8d90bb6a2249"
+}

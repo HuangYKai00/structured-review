@@ -1,0 +1,182 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T09:44:53.215106+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "pass": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "closed": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "regression",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "解析失败可在当前页重试",
+      "result": "pass",
+      "evidence": "原型第1行保留错误页并提供原页重试"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "00eedfa72905dda36c5306f0121a60f2da4f5f16fbad1f34d6ceb706fd992ead",
+      "prototype.html": "bfbd67e346e54c4aced94fca0453632f1c216e7d45bdc84d7ee8c9840c78c74a"
+    },
+    "token": "e45a76836e0686e2aa0ce06dc99c2ce0c486d40f919210a9959bb51070157874"
+  },
+  "changes": [
+    "prototype.html"
+  ],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "解析失败无法重试",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "错误分支仅渲染关闭按钮",
+      "check_ids": [
+        "AC1"
+      ],
+      "severity_basis": {
+        "impact": "local",
+        "required_failed": true,
+        "grade": "E2",
+        "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+      },
+      "location": "prototype.html 第1行",
+      "expected": "在当前页重试",
+      "actual": "只有关闭",
+      "impact": "失败路径中断",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "blocking": true,
+      "id": "F-001",
+      "state": "closed",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "prototype.html 第1行",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "错误分支仅渲染关闭按钮",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E2",
+              "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+            }
+          }
+        },
+        {
+          "action": "fixed",
+          "id": "F-001",
+          "evidence": "添加重试动作",
+          "attempt": 1,
+          "round": 2
+        },
+        {
+          "action": "verified",
+          "id": "F-001",
+          "evidence": "核对本版失败页重试并重新提交后进入列表",
+          "attempt": 1,
+          "round": 2
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "fixed": 1,
+    "verified": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "通过",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "regression",
+    "first_only": false,
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "e45a76836e0686e2aa0ce06dc99c2ce0c486d40f919210a9959bb51070157874",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "解析失败可在当前页重试",
+        "result": "pass",
+        "evidence": "原型第1行保留错误页并提供原页重试"
+      }
+    ],
+    "findings": [],
+    "events": [
+      {
+        "action": "fixed",
+        "id": "F-001",
+        "evidence": "添加重试动作"
+      },
+      {
+        "action": "verified",
+        "id": "F-001",
+        "evidence": "核对本版失败页重试并重新提交后进入列表"
+      }
+    ]
+  },
+  "project_rules": {
+    "version": 1,
+    "required_checks": [
+      {
+        "id": "AC1",
+        "method": "static",
+        "expected": "解析失败可在当前页重试"
+      }
+    ]
+  },
+  "previous": "ce9fd4ad7d60ae65c45d0754f4b9af922ffc402269599d32faaa389271adc9dc",
+  "checksum": "dd1e7cb09ee53257e430d60f540e84a1385938c6b67db8b73ae960aa0b0bc308"
+}

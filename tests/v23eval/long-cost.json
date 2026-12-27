@@ -1,0 +1,1206 @@
+{
+ "encoding": "cl100k_base",
+ "source": "trial/cases.json",
+ "candidate": "trial/c.json",
+ "invocation": "python -B -X utf8 review.py + 实际参数，标准输出按 LF；调用、信号和输出分别计量",
+ "scope": "单题计一次信号，已持文件不重复收费。重传情景仅追加原受控段，排除前后域外文字。",
+ "padding_each_side": 2520,
+ "plans_equal": 20,
+ "checked": 80,
+ "differences": [],
+ "budgets": {
+  "恢复 12->12": 20,
+  "长环 24->24": 20,
+  "多条件 24->12": 20,
+  "跨模块 24->12": 20
+ },
+ "stopped": 20,
+ "totals": {
+  "old_command": 700,
+  "new_command": 880,
+  "old_stdout": 2524,
+  "new_stdout": 2744,
+  "signals": 200,
+  "segment": 3091,
+  "old_held": 3224,
+  "old_repeated": 6315,
+  "new_total": 3824,
+  "saved_held": -600,
+  "saved_repeated": 2491
+ },
+ "mean": {
+  "old_command": 35.0,
+  "new_command": 44.0,
+  "old_stdout": 126.2,
+  "new_stdout": 137.2,
+  "signals": 10.0,
+  "segment": 154.55,
+  "old_held": 161.2,
+  "old_repeated": 315.75,
+  "new_total": 191.2,
+  "saved_held": -30.0,
+  "saved_repeated": 124.55
+ },
+ "rows": {
+  "102": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "103": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 129,
+    "sha256": "a024dd746848bd5544ea8c99c75d42d364f6dd03e3d7f054a86ab3879e3f93e0"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 140,
+    "sha256": "b783817af3e5a84baa27a6cd72da8f219cee947a9fd34ca0a9b90299eb0bd8d8"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 129,
+    "new_stdout": 140,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 164,
+    "old_repeated": 318,
+    "new_total": 194,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "104": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 128,
+    "sha256": "9d954874d423174ee00cd2b4b9ae768df975f00d8def40200da61c934ced923f"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 139,
+    "sha256": "780b3f803017251659490ef95309cabb423c46d0dc455890136496deb7cd8063"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 128,
+    "new_stdout": 139,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 163,
+    "old_repeated": 317,
+    "new_total": 193,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "105": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "106": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "108": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "109": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 124,
+    "sha256": "c5c6cb264174339b4bfe3dd90de48ad2c1150545e6ba4d9b8ee1427e6c1aa643"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 135,
+    "sha256": "1452fb1034c89926f96f453dc50abd7500e1cad8b823c25383be5f6bfc08e038"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 124,
+    "new_stdout": 135,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 159,
+    "old_repeated": 314,
+    "new_total": 189,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "111": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "113": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 131,
+    "sha256": "e1e3dd312d0156c8cee80f67d9c3a2b11cd07d4a1a819272064a33cbd0d5390b"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 142,
+    "sha256": "10e9fe282c9a7da37e11baad04b6ead2d9e81a74dd315fb8eca27755d49cf1e5"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 131,
+    "new_stdout": 142,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 166,
+    "old_repeated": 321,
+    "new_total": 196,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "114": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "117": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "119": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 123,
+    "sha256": "11dc60e6c7f34a9ea4d590ae88487c5881a9d4b8843738e1d3a7ec6cdd9a4134"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 134,
+    "sha256": "7ab2cbea83725e5d3940384b9b2287ee2b859a6600e9e028f6776fe61b5a013f"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 123,
+    "new_stdout": 134,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 158,
+    "old_repeated": 313,
+    "new_total": 188,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "120": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 123,
+    "sha256": "1c3f4cb226d594fbfd2ad96e3fb119afb10beb82e1cbaf87afbe7c1bbc825076"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 134,
+    "sha256": "7bfef1eec05eade254e7a0c12954c3a0153384192d3b084b8c1be32dcd18b642"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 123,
+    "new_stdout": 134,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 158,
+    "old_repeated": 312,
+    "new_total": 188,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "122": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "123": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "124": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "125": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "126": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "127": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "128": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "129": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 121,
+    "sha256": "ae0f07a7f69ed513bd652e41820c8f6983d63cbacff243596fb35ada6c891545"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 132,
+    "sha256": "8d962e90b2b3412025e2bba4ece5864fdfe7606bbd22f3ac9d18d726d0e8be51"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 121,
+    "new_stdout": 132,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 156,
+    "old_repeated": 310,
+    "new_total": 186,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "130": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "131": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "136": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "137": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "140": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "141": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 132,
+    "sha256": "cbafcad2cdb71a99b3880754e3ade314db96e5ded6c126f61072179871458c70"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 143,
+    "sha256": "f221ac31d3b46c36ac7cd2596b2f6edb375292e4204cd9f79c18ff868d4bfb28"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 132,
+    "new_stdout": 143,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 167,
+    "old_repeated": 321,
+    "new_total": 197,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "142": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 128,
+    "sha256": "665702017a4bb1454472eff6febb9b8a03e6b18e84009d5745f5023b13163a8c"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 139,
+    "sha256": "9ae7ab6a99fd874429939cd23864e2b1cdf4d7e8cbe9b3c9440dd84877ab1674"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 128,
+    "new_stdout": 139,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 163,
+    "old_repeated": 318,
+    "new_total": 193,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "143": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "146": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "147": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "149": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "150": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "152": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "153": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 119,
+    "sha256": "d0012bc5fc6edd71ad2aa0ae7505f487e759ae0e901c390129cafb8c3a9755e7"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 130,
+    "sha256": "9d940020ac844fa234f840b39158794759c6b16ff9d468e678120cb50d435413"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 119,
+    "new_stdout": 130,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 154,
+    "old_repeated": 308,
+    "new_total": 184,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "154": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "156": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "157": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "158": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "159": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "160": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "162": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "163": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "165": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 134,
+    "sha256": "5570fef6fe47d44c8fb7792aca48222bca2a16e97d309508f87b3a6a90ea49b6"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 145,
+    "sha256": "c5f1979121e31f516ee93b3d9c6b28dc79cd131cd23b6e3e5e0d155ad56e9b06"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 134,
+    "new_stdout": 145,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 169,
+    "old_repeated": 324,
+    "new_total": 199,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "166": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 127,
+    "sha256": "2abcbeac2678381afcf541ec6588a8b7f444170928153a71bb2046f97e064bd5"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 138,
+    "sha256": "116878e1d80b6ecc43778387669bc9c5372b8eadaa2d2ad181c215bdc10e7a16"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 127,
+    "new_stdout": 138,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 162,
+    "old_repeated": 316,
+    "new_total": 192,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "167": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 118,
+    "sha256": "a69b883f0e1b7367872907b106631ccef09b4bf1406f0454debcfa3dd91e9815"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 129,
+    "sha256": "cfaab222530f1f01eb2650dbb5b219225ed3dc66991194ad1e09c37863944a2a"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 118,
+    "new_stdout": 129,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 153,
+    "old_repeated": 307,
+    "new_total": 183,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "168": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "169": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "170": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "173": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "175": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "177": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "181": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 128,
+    "sha256": "1d5cd970ec0cf2820c87eb00f1c13c4f95ddbf0d97746d844f5f46fe3cbc950f"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 139,
+    "sha256": "6d6316cf3f156b6c6ce574d4fb1c806dc841bd5d12b6051a3a34f961eed63aeb"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 128,
+    "new_stdout": 139,
+    "signals": 10,
+    "segment": 156,
+    "old_held": 163,
+    "old_repeated": 319,
+    "new_total": 193,
+    "saved_held": -30,
+    "saved_repeated": 126
+   }
+  },
+  "182": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "183": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 129,
+    "sha256": "d65a85f16c56bdb14f9b4f574c7b1b7eb49ac8c5173a219d77c8f7b0b3041f04"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 140,
+    "sha256": "61c25baf413eacf99f1e31ce7265880be12a9ccd13b490c87a3db16d0255bd8f"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 129,
+    "new_stdout": 140,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 164,
+    "old_repeated": 318,
+    "new_total": 194,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "184": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 130,
+    "sha256": "abbe92f1fc5c2f80a30b9226a936f8756d9243e27a6cb4531465c260e07ca5f7"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 141,
+    "sha256": "618c7405219a82394e888b6fe8ab8e90097e9f843171a328969ff650fc1d3f8c"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 130,
+    "new_stdout": 141,
+    "signals": 10,
+    "segment": 156,
+    "old_held": 165,
+    "old_repeated": 321,
+    "new_total": 195,
+    "saved_held": -30,
+    "saved_repeated": 126
+   }
+  },
+  "186": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "188": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "189": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "190": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 126,
+    "sha256": "3560b2c2edfe4d90b8eacebe0cae8cb90b371510ab881b26a4438d4c806456a6"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 137,
+    "sha256": "bfd730c0ceebdaa190ed09c8abed69ae6e4f8bd866dfc68ae258e2e172edf7f2"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 126,
+    "new_stdout": 137,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 161,
+    "old_repeated": 316,
+    "new_total": 191,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "192": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "193": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 129,
+    "sha256": "cd0f22eac1a7a87c98510f6f4ada8521811bd0fcfc650aabd4f9ef7c48aa7727"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 140,
+    "sha256": "55d55e41c5363bc2bab1f88269bf9781e7ae14ecc6c7cb13433f1ec6def085cf"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 129,
+    "new_stdout": 140,
+    "signals": 10,
+    "segment": 155,
+    "old_held": 164,
+    "old_repeated": 319,
+    "new_total": 194,
+    "saved_held": -30,
+    "saved_repeated": 125
+   }
+  },
+  "194": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "195": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "197": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "198": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "199": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "201": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "202": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 124,
+    "sha256": "bf8a27a2e62e987b86b8432a88772f3f8ab26564fd733353f17443049666801c"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 135,
+    "sha256": "d0abd30974f828d7c30b9d23c1ccf0265c97ab6ef5a3f409d7a4825cd406eca5"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 124,
+    "new_stdout": 135,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 159,
+    "old_repeated": 313,
+    "new_total": 189,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "203": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "206": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 5,
+   "matches": true,
+   "stopped": []
+  },
+  "208": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 1,
+   "matches": true,
+   "stopped": []
+  },
+  "210": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "213": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  },
+  "214": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "215": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "216": {
+   "kind": "长环",
+   "requested": 24,
+   "actual": 24,
+   "paths": 4,
+   "matches": true,
+   "stopped": [
+    "max_steps"
+   ],
+   "old": {
+    "command": 35,
+    "stdout": 121,
+    "sha256": "345bafa82b22675ab3f0b2069bcf65e4352cccd9bcaa530aa4b0b109766baf12"
+   },
+   "new": {
+    "command": 44,
+    "stdout": 132,
+    "sha256": "c0815f8e16fb5e5d26d3cac0abe3c435d4be3330d26e36cedac2fb49c774d635"
+   },
+   "plan_equal": true,
+   "costs": {
+    "old_command": 35,
+    "new_command": 44,
+    "old_stdout": 121,
+    "new_stdout": 132,
+    "signals": 10,
+    "segment": 154,
+    "old_held": 156,
+    "old_repeated": 310,
+    "new_total": 186,
+    "saved_held": -30,
+    "saved_repeated": 124
+   }
+  },
+  "217": {
+   "kind": "恢复",
+   "requested": 12,
+   "actual": 12,
+   "paths": 2,
+   "matches": true,
+   "stopped": []
+  },
+  "218": {
+   "kind": "多条件",
+   "requested": 24,
+   "actual": 12,
+   "paths": 3,
+   "matches": true,
+   "stopped": []
+  },
+  "220": {
+   "kind": "跨模块",
+   "requested": 24,
+   "actual": 12,
+   "paths": 4,
+   "matches": true,
+   "stopped": []
+  }
+ }
+}

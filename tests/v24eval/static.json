@@ -1,0 +1,116 @@
+{
+  "tools": [
+    "Agent Skill Architect",
+    "SkillsCheck 0.9.7",
+    "Plugin Eval 0.1.2",
+    "Skill Judge D1-D8"
+  ],
+  "fixed_method": "沿用 V2.3.0 阈值及同档复杂度和覆盖产物扣分，非另一环境实测",
+  "runs": {
+    "2.3.1": {
+      "active": 427,
+      "deductions": -9.25,
+      "deduction_items": [
+        "- -4.5 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 91,
+      "sha256": "91286be402cdb05126ee266fbbafd877e3b74cc17f55a9c7d1ad7f05f119a50d",
+      "deferred": 33813,
+      "fixed_band_top": 33816,
+      "fixed_score": 91,
+      "tests": 420
+    },
+    "2.3.2": {
+      "active": 427,
+      "deductions": -18.75,
+      "deduction_items": [
+        "- -14 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 81,
+      "sha256": "478662b7c1868d3c227be460ba8ef35204dd617ff0c18f538a851345f3d71a7c",
+      "deferred": 34276,
+      "fixed_band_top": 33816,
+      "fixed_score": 81,
+      "tests": 428
+    },
+    "2.3.3": {
+      "active": 427,
+      "deductions": -18.75,
+      "deduction_items": [
+        "- -14 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 81,
+      "sha256": "4e7091af4aed76281c6b5c068b267db96af9de81a756ff76522273a599c64fcf",
+      "deferred": 34615,
+      "fixed_band_top": 33816,
+      "fixed_score": 81,
+      "tests": 435
+    },
+    "2.4.0": {
+      "active": 420,
+      "deductions": -9.25,
+      "deduction_items": [
+        "- -4.5 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 91,
+      "sha256": "7c8fdc3a33d8c3038977569b588ad6201a5bff00d9602f52c6ebdeaef80f7465",
+      "deferred": 33493,
+      "fixed_band_top": 33816,
+      "fixed_score": 91,
+      "tests": 435
+    },
+    "2.5.0": {
+      "active": 419,
+      "deductions": -9.25,
+      "deduction_items": [
+        "- -4.5 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 91,
+      "sha256": "fe6c87b9efcb141d1513934468f509b3e4cb55f6f262b69c09f25d6a6d50acb6",
+      "deferred": 33757,
+      "fixed_band_top": 33816,
+      "fixed_score": 91,
+      "tests": 440
+    },
+    "2.6.0": {
+      "active": 420,
+      "deductions": -9.25,
+      "deduction_items": [
+        "- -4.5 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 91,
+      "sha256": "7ab9cced26df229d7b163e0df19b73a76cb614dc557cdb8869fd0c034438a7f3",
+      "deferred": 33777,
+      "fixed_band_top": 33816,
+      "fixed_score": 91,
+      "tests": 445
+    },
+    "2.7.0": {
+      "active": 418,
+      "deductions": -9.25,
+      "deduction_items": [
+        "- -4.5 points: deferred_cost_tokens-budget-high",
+        "- -4.5 points: py-complexity-high",
+        "- -0.25 points: coverage-artifacts-unavailable"
+      ],
+      "score": 91,
+      "sha256": "3f3055ed59a783777155bf94527ef3114cba6eeec06e9dc5fafc0103517bd032",
+      "deferred": 33606,
+      "fixed_band_top": 33816,
+      "fixed_score": 91,
+      "tests": 451
+    }
+  }
+}

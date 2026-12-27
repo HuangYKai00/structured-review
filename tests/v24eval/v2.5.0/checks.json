@@ -1,0 +1,9 @@
+{
+  "architect": 0,
+  "skillscheck": "0 errors, 0 warnings, 32 info",
+  "plugin_eval": 91,
+  "deferred": 33757,
+  "max_estimate": 82,
+  "total_tests": 440,
+  "browser": "通过：轮次、状态与等级筛选，证据转义，模型标记，桌面及窄屏，无外部请求。"
+}

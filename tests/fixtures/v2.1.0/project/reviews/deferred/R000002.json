@@ -1,0 +1,146 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T12:15:17.673258+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "fail": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "deferred": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "supplement",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "解析失败可在当前页重试",
+      "result": "fail",
+      "evidence": "prototype.html #error 只有回首页入口"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "cafdbb89de6b883ec72f8b895c2247606dc75e2b6359eb7c6cfe1ba8a36e5266",
+      "prototype.html": "174aa3198d6bd945ff1969b9226d1ed6f10c2bee518631aae2443ec43d602b10"
+    },
+    "token": "272db224704a6b2275f3b0300608b30f980a8c38dad312b70727de6930a55720"
+  },
+  "changes": [],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "缺少原页重试入口",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "错误页仅渲染回首页链接，没有原页重试操作",
+      "check_ids": [
+        "AC1"
+      ],
+      "location": "prototype.html #error",
+      "expected": "在当前页重试",
+      "actual": "只能回首页重走导入",
+      "impact": "返回首页后可以继续导入，多走一次导航",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "blocking": false,
+      "id": "F-001",
+      "state": "deferred",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "缺少原页重试入口",
+            "level": "P2",
+            "blocking": false,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "prototype.html #error",
+            "expected": "在当前页重试",
+            "actual": "只能回首页重走导入",
+            "impact": "返回首页后可以继续导入，多走一次导航",
+            "evidence": "错误页仅渲染回首页链接，没有原页重试操作",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        },
+        {
+          "id": "F-001",
+          "action": "defer",
+          "decision": "旧版合成测试，延期修复",
+          "evidence": "记录中标记为非阻塞，仍能返回首页重新导入",
+          "round": 2
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "defer": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "supplement",
+    "first_only": false,
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "272db224704a6b2275f3b0300608b30f980a8c38dad312b70727de6930a55720",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "解析失败可在当前页重试",
+        "result": "fail",
+        "evidence": "prototype.html #error 只有回首页入口"
+      }
+    ],
+    "findings": [],
+    "events": [
+      {
+        "id": "F-001",
+        "action": "defer",
+        "decision": "旧版合成测试，延期修复",
+        "evidence": "记录中标记为非阻塞，仍能返回首页重新导入"
+      }
+    ]
+  },
+  "previous": "8fc328d2a925e08ad38b77b7c685d4b7681c780b1e6266e614782c4d72fb4bbd",
+  "checksum": "24900afc60f774f77d80474388252375f5d1312ecf0f2ea418ac0f5d3bb19415"
+}

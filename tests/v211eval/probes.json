@@ -1,0 +1,117 @@
+{
+  "2.1.0": {
+    "旧失败观察关单": {
+      "accepted": true,
+      "result": [
+        "closed",
+        "通过"
+      ]
+    },
+    "必要失败项接受": {
+      "accepted": true,
+      "result": [
+        "accepted",
+        "不通过"
+      ]
+    },
+    "必要失败项延期": {
+      "accepted": true,
+      "result": [
+        "deferred",
+        "不通过"
+      ]
+    },
+    "改号换环境照抄": {
+      "accepted": true,
+      "result": "通过"
+    },
+    "空状态串联": {
+      "accepted": true,
+      "result": 1
+    },
+    "空动作": {
+      "accepted": true,
+      "result": 1
+    },
+    "未证明即跨方式判失败": {
+      "accepted": true,
+      "result": "不通过"
+    },
+    "有效复验": {
+      "accepted": true,
+      "result": [
+        "closed",
+        "通过"
+      ]
+    },
+    "改号并重新核验": {
+      "accepted": true,
+      "result": "通过"
+    },
+    "有效转换": {
+      "accepted": true,
+      "result": 1
+    },
+    "待验证": {
+      "accepted": true,
+      "result": "待验证"
+    },
+    "明确静态反例": {
+      "accepted": true,
+      "result": "不通过"
+    }
+  },
+  "2.1.1": {
+    "旧失败观察关单": {
+      "accepted": false,
+      "reason": "需提供本次独立验证证据"
+    },
+    "必要失败项接受": {
+      "accepted": false,
+      "reason": "违反必要项的缺陷必须阻塞"
+    },
+    "必要失败项延期": {
+      "accepted": false,
+      "reason": "违反必要项的缺陷必须阻塞"
+    },
+    "改号换环境照抄": {
+      "accepted": false,
+      "reason": "条件再次变化，不能照抄旧重验说明"
+    },
+    "空状态串联": {
+      "accepted": false,
+      "reason": "第 5 行到达必填，不能留空或填 -"
+    },
+    "空动作": {
+      "accepted": false,
+      "reason": "第 5 行动作必填，不能留空或填 -"
+    },
+    "未证明即跨方式判失败": {
+      "accepted": false,
+      "reason": "方式不符，须标记 pending，静态直接证伪须明填 observed 和 counterexample"
+    },
+    "有效复验": {
+      "accepted": true,
+      "result": [
+        "closed",
+        "通过"
+      ]
+    },
+    "改号并重新核验": {
+      "accepted": true,
+      "result": "通过"
+    },
+    "有效转换": {
+      "accepted": true,
+      "result": 1
+    },
+    "待验证": {
+      "accepted": true,
+      "result": "待验证"
+    },
+    "明确静态反例": {
+      "accepted": true,
+      "result": "不通过"
+    }
+  }
+}

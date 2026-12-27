@@ -1,0 +1,72 @@
+{
+  "revision": 1,
+  "time": "2026-12-27T15:09:53.419859+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "pass": 1
+    },
+    "问题总数": 0,
+    "分级": {},
+    "状态": {}
+  },
+  "standalone_acceptance": false,
+  "scope": "流程文件",
+  "basis": "柜台确认受复核条件约束",
+  "phase": "initial",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "确认前复核",
+      "result": "pass",
+      "evidence": "首版确认仅接受已复核"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "flow.txt"
+    ],
+    "files": {
+      "flow.txt": "0d538c0e13f9e49047f4b1422f661b451c83dec43b10b699d2452e730de95b03"
+    },
+    "token": "ca2061861ee32c1047cf2d645f8d51626388023c61c69d79e53e87c87f094992"
+  },
+  "changes": [
+    "flow.txt"
+  ],
+  "issues": [],
+  "counts": {},
+  "links": [],
+  "stop": [],
+  "verdict": "通过",
+  "missing_input": false,
+  "request": {
+    "revision": 0,
+    "phase": "initial",
+    "first_only": false,
+    "basis": "柜台确认受复核条件约束",
+    "scope": "流程文件",
+    "paths": [
+      "flow.txt"
+    ],
+    "token": "ca2061861ee32c1047cf2d645f8d51626388023c61c69d79e53e87c87f094992",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "确认前复核",
+        "result": "pass",
+        "evidence": "首版确认仅接受已复核"
+      }
+    ],
+    "findings": [],
+    "events": []
+  },
+  "previous": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "checksum": "4be0822e013a8123cda4aaadab8c34b480293a0f510094ceda4bcd8bf45c822b"
+}

@@ -1,0 +1,308 @@
+{
+  "a": {
+    "correct": 18,
+    "defects": 10,
+    "clean": 8,
+    "missed": 0,
+    "false_alarm": 0,
+    "unknown": 0,
+    "invalid": 0,
+    "cost": 4848,
+    "answers": {
+      "H01": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H04": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H07": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H10": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H13": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H16": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H03": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H06": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H09": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H12": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H15": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H18": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H02": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H05": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H08": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      },
+      "H11": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H14": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H17": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      }
+    }
+  },
+  "b": {
+    "correct": 18,
+    "defects": 10,
+    "clean": 8,
+    "missed": 0,
+    "false_alarm": 0,
+    "unknown": 0,
+    "invalid": 0,
+    "cost": 5286,
+    "answers": {
+      "H02": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H05": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H08": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H11": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H14": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H17": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H01": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H04": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H07": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H10": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H13": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H16": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H03": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H06": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      },
+      "H09": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H12": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H15": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      },
+      "H18": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      }
+    }
+  },
+  "c": {
+    "correct": 18,
+    "defects": 10,
+    "clean": 8,
+    "missed": 0,
+    "false_alarm": 0,
+    "unknown": 0,
+    "invalid": 0,
+    "cost": 5481,
+    "answers": {
+      "H03": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H06": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H09": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H12": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H15": {
+        "run": 0,
+        "truth": false,
+        "valid": true
+      },
+      "H18": {
+        "run": 0,
+        "truth": true,
+        "valid": true
+      },
+      "H02": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H05": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H08": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H11": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H14": {
+        "run": 1,
+        "truth": true,
+        "valid": true
+      },
+      "H17": {
+        "run": 1,
+        "truth": false,
+        "valid": true
+      },
+      "H01": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H04": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      },
+      "H07": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      },
+      "H10": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      },
+      "H13": {
+        "run": 2,
+        "truth": true,
+        "valid": true
+      },
+      "H16": {
+        "run": 2,
+        "truth": false,
+        "valid": true
+      }
+    }
+  }
+}

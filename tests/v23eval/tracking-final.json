@@ -1,0 +1,28 @@
+{
+  "scope": "structured-review",
+  "source": "workspace",
+  "version": "2.3.0",
+  "development": [
+    {
+      "id": "reopen-current",
+      "metadata_version": "2.3.0",
+      "evidence": "test_evidence23.History.test_current_failure_can_reopen_but_not_close",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "fresh-recurrence-rejected"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "fresh-recurrence-accepted",
+          "false-closure-blocked"
+        ]
+      }
+    }
+  ],
+  "blind": []
+}

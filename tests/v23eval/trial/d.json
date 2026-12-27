@@ -1,0 +1,602 @@
+{
+ "101": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "GP,TP"
+ },
+ "102": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "LPIF,Q,LPIPIF,LF"
+ },
+ "103": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "SPTSPHJSPTSPHNISQ,SPTSPHJSPTSPHNISPTSQ,SPTSPHJSPTSPHNISPTSPHJSQ,SQ,SPTSQ,SPTSPHJSQ,SPTSPHJSPTSQ,SPTSPHJSPTSPHNISPTSPHJSP!max_steps"
+ },
+ "104": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "URGURMTURGURMAFP,P,URGP,URGURMTP,URGURMTURGP,URGURMTURGURMAFURGP,URGURMTURGURMAFURGURMTP,URGURMTURGURMAFURGURMTU,URGURMTURGURMAFURGURMTUR!max_steps"
+ },
+ "105": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NMCB,G,NB,NMCMCB"
+ },
+ "106": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IPNL,B,IL,IPNPNL"
+ },
+ "107": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NK,PK"
+ },
+ "108": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "PNDG,JTG,EDG,PG,JTN,PNDNDG"
+ },
+ "109": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "CLNCLRJCLNCLRIFS,CLNCLRJCLNCLRIFCLNS,CLNCLRJCLNCLRIFCLNCLRJS,CLNCLRJCLNCLRIFCLNCLRJC,S,CLNS,CLNCLRJS,CLNCLRJCLNS,CLNCLRJCLNCLRIFCLNCLRJCL!max_steps"
+ },
+ "110": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "DK,TK"
+ },
+ "111": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "DPRI,G,DI,DPRPRI"
+ },
+ "113": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "JPSJPIQJPSJPIBAJD,JPSJPIQJPSJPIBAJPSJD,JPSJPIQJPSJPIBAJPSJPIQJD,JD,JPSJD,JPSJPIQJD,JPSJPIQJPSJD,JPSJPIQJPSJPIBAJPSJPIQJP!max_steps"
+ },
+ "114": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "EHAM,PBM,SAM,PBHBM,EM,EHAHAM,PBHBHBM"
+ },
+ "117": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "DCQ,VSN,HQ,VSQ"
+ },
+ "118": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "SF,DF"
+ },
+ "119": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "HQMHQDSHQMHQDURHF,HQMHQDSHQMHQDURHQMHF,HQMHQDSHQMHQDURHQMHQDSHF,HQMHQDSHQMHQDURHQMHQDSHQ,HF,HQMHF,HQMHQDSHF,HQMHQDSHQMHF!max_steps"
+ },
+ "120": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "PITPINHPITPINRLPS,PITPINHPITPINRLPITPS,PITPINHPITPINRLPITPINHPS,PITPINHPITPINRLPITPINHPI,PS,PITPS,PITPINHPS,PITPINHPITPS!max_steps"
+ },
+ "122": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NUQP,H,NP,NUQUQP"
+ },
+ "123": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "KRART,ECT,LT,KRT,KRARART"
+ },
+ "124": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "UJG,US,C"
+ },
+ "125": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "KJCE,F,KJCJCE,KE"
+ },
+ "126": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "LKFI,RAI,GFI,RAKAI,LKFKFI,RAKAKAI,LI"
+ },
+ "127": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "SCK,SJ,A"
+ },
+ "128": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "CGQE,LAE,VQE,LAGAE,CGQGAE,CE"
+ },
+ "129": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "UBLUBNVUBLUBNFMUC,UBLUBNVUBLUBNFMUBLUC,UBLUBNVUBLUBNFMUBLUBNVUC,UBLUBNVUBLUBNFMUBLUBNVUB,UC,UBLUC,UBLUBNVUC,UBLUBNVUBLUC!max_steps"
+ },
+ "130": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "EBF,EA,G"
+ },
+ "131": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "EBK,EG,P"
+ },
+ "132": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NQ,SQ"
+ },
+ "133": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "AH,DH"
+ },
+ "134": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "DP,TP"
+ },
+ "136": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "QILG,PEG,BLG,PEI,QILI,QG"
+ },
+ "137": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IPSPF,TVF,MF,IPF,IPSPSPF"
+ },
+ "139": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "AL,RL"
+ },
+ "140": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "TLK,BPK,FK,TLH"
+ },
+ "141": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "KIBKIGVKIBKIGHPKJ,KIBKIGVKIBKIGHPKIBKJ,KIBKIGVKIBKIGHPKIBKIGVKJ,KIBKIGVKIBKIGHPKIBKIGVKI,KJ,KIBKJ,KIBKIGVKJ,KIBKIGVKIBKJ!max_steps"
+ },
+ "142": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "HIBHIUDHIBHIUARHP,HIBHIUDHIBHIUARHIBHP,HIBHIUDHIBHIUARHIBHIUDHP,HP,HIBHP,HIBHIUDHP,HIBHIUDHIBHP,HIBHIUDHIBHIUARHIBHIUDHI!max_steps"
+ },
+ "143": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "CNV,SIV,FV,CNA"
+ },
+ "145": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "KL,EL"
+ },
+ "146": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "MIQ,MK,T"
+ },
+ "147": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IPC,NDU,LC,NDC"
+ },
+ "149": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "BIS,LGT,AS,LGS"
+ },
+ "150": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "AVM,HUT,LM,HUM"
+ },
+ "151": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "FC,NC"
+ },
+ "152": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "AQU,AV,T"
+ },
+ "153": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "EQSEQIGEQSEQIMHC,C,EQSC,EQSEQIGC,EQSEQIGEQSC,EQSEQIGEQSEQIMHEQSC,EQSEQIGEQSEQIMHEQSEQIGC,EQSEQIGEQSEQIMHEQSEQIGE,EQSEQIGEQSEQIMHEQSEQIGEQ!max_steps"
+ },
+ "154": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "UMVJ,DPJ,CVJ,DPMPJ,UJ,UMVMVJ,DPMPMPJ"
+ },
+ "155": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "UV,SV"
+ },
+ "156": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "BNTF,SAF,CTF,SANAF,BNTNAF,BF"
+ },
+ "157": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NISU,JFU,DSU,JFI,NISI,NU"
+ },
+ "158": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "UBG,UH,I"
+ },
+ "159": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "HAQV,N,HAQAQV,HV"
+ },
+ "160": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "HSIF,AEF,UIF,AES,HSIS,HF"
+ },
+ "161": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "GA,FA"
+ },
+ "162": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "ERQRP,LCP,TP,ERP,ERQRQRP"
+ },
+ "163": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "FNMK,DAK,RMK,DANAK,FK,FNMNAK"
+ },
+ "165": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "JLSJLVTJLSJLVDRJC,JLSJLVTJLSJLVDRJLSJC,JLSJLVTJLSJLVDRJLSJLVTJC,JLSJLVTJLSJLVDRJLSJLVTJL,JC,JLSJC,JLSJLVTJC,JLSJLVTJLSJC!max_steps"
+ },
+ "166": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "JKRJKLDJKRJKLATN,JKRJKLDJKRJKLATJKRN,JKRJKLDJKRJKLATJKRJKLDN,JKRJKLDJKRJKLATJKRJKLDJ,N,JKRN,JKRJKLDN,JKRJKLDJKRN,JKRJKLDJKRJKLATJKRJKLDJK!max_steps"
+ },
+ "167": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "SAQSALRSAQSALKGSE,SAQSALRSAQSALKGSAQSE,SAQSALRSAQSALKGSAQSALRSE,SAQSALRSAQSALKGSAQSALRSA,SE,SAQSE,SAQSALRSE,SAQSALRSAQSE!max_steps"
+ },
+ "168": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "QLBT,HVT,GBT,QT,HVL,QLBLBT"
+ },
+ "169": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IQTP,UKP,GTP,UKQKP,IP,IQTQTP,UKQKQKP"
+ },
+ "170": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "HCRU,NMU,JRU,HU,NMC,HCRC"
+ },
+ "171": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "PG,VG"
+ },
+ "173": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "JUST,N,JUSUST,JT"
+ },
+ "175": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NDGC,FLC,BGC,NC,FLDLC,NDGDGC,FLDLDLC"
+ },
+ "177": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "ILNLM,ABM,SM,ILM,ILNLNLM"
+ },
+ "178": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "PD,KD"
+ },
+ "181": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "MGHMGPBMGHMGPDFMK,MGHMGPBMGHMGPDFMGHMK,MGHMGPBMGHMGPDFMGHMGPBMK,MK,MGHMK,MGHMGPBMK,MGHMGPBMGHMK,MGHMGPBMGHMGPDFMGHMGPBMG!max_steps"
+ },
+ "182": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "DUJV,G,DV,DUJUJV"
+ },
+ "183": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "ABQABRNABQABRMEAP,ABQABRNABQABRMEABQAP,ABQABRNABQABRMEABQABRNAP,ABQABRNABQABRMEABQABRNAB,AP,ABQAP,ABQABRNAP,ABQABRNABQAP!max_steps"
+ },
+ "184": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "PTDPTUFPTDPTURVPK,PTDPTUFPTDPTURVPTDPK,PTDPTUFPTDPTURVPTDPTUFPK,PK,PTDPK,PTDPTUFPK,PTDPTUFPTDPK,PTDPTUFPTDPTURVPTDPTUFPT!max_steps"
+ },
+ "186": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "LGDK,A,LK,LGDGDK"
+ },
+ "188": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "MVU,ATU,PU,MVL"
+ },
+ "189": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "GEBQ,ILQ,FBQ,ILELQ,GEBELQ,GQ"
+ },
+ "190": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "NAMNAHRNAMNAHKJNP,NAMNAHRNAMNAHKJNAMNP,NAMNAHRNAMNAHKJNAMNAHRNP,NP,NAMNP,NAMNAHRNP,NAMNAHRNAMNP,NAMNAHRNAMNAHKJNAMNAHRNA!max_steps"
+ },
+ "191": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "AN,EN"
+ },
+ "192": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "FSBSV,AMV,IV,FSV,FSBSBSV"
+ },
+ "193": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "BDEBDIKBDEBDICRL,BDEBDIKBDEBDICRBDEL,BDEBDIKBDEBDICRBDEBDIKL,BDEBDIKBDEBDICRBDEBDIKB,L,BDEL,BDEBDIKL,BDEBDIKBDEL,BDEBDIKBDEBDICRBDEBDIKBD!max_steps"
+ },
+ "194": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IKA,EMU,HA,EMA"
+ },
+ "195": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "BGEF,C,BGEGEF,BF"
+ },
+ "197": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "VKBH,MCH,LBH,VH,MCK,VKBK"
+ },
+ "198": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "PSQM,VCM,UQM,VCSCM,PSQSCM,PM"
+ },
+ "199": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "BAQU,RGU,EQU,RGAGU,BU,BAQAQU,RGAGAGU"
+ },
+ "200": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "TB,FB"
+ },
+ "201": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "FAJS,DTS,UJS,FS,DTA,FAJAJS"
+ },
+ "202": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "CAICAJFCAICAJSNU,U,CAIU,CAICAJFU,CAICAJFCAIU,CAICAJFCAICAJSNCAIU,CAICAJFCAICAJSNCAICAJFU,CAICAJFCAICAJSNCAICAJFC,CAICAJFCAICAJSNCAICAJFCA!max_steps"
+ },
+ "203": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "MGJT,HNT,LJT,HNG,MGJGJT,MT"
+ },
+ "204": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "HN,LN"
+ },
+ "205": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IP,EP"
+ },
+ "206": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "MTGI,UHI,JGI,UHTHI,MI,MTGTGI,UHTHTHI"
+ },
+ "207": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "IF,RF"
+ },
+ "208": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "QTI,QL,C"
+ },
+ "210": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "VKSI,NMI,GSI,NMK,VKSK,VI"
+ },
+ "211": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "LM,HM"
+ },
+ "213": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "VFLN,HRN,BLN,VN,HRF,VFLFLN"
+ },
+ "214": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "TKDKA,EBA,LA,TKA,TKDKDKA"
+ },
+ "215": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "GCMCN,UHN,DN,GCN,GCMCMCN"
+ },
+ "216": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "ARSARULARSARUQBAK,ARSARULARSARUQBARSAK,ARSARULARSARUQBARSARULAK,ARSARULARSARUQBARSARULAR,AK,ARSAK,ARSARULAK,ARSARULARSAK!max_steps"
+ },
+ "217": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "UIVJ,A,UIVIVJ,UJ"
+ },
+ "218": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "RTQ,AVS,EQ,AVQ"
+ },
+ "220": {
+  "options": {
+   "max_steps": 24
+  },
+  "view": "QFGFR,BNR,CR,QFR,QFGFGFR"
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "2.1.2",
+  "sha256": "bd054764c9628458a670590d63f1e3d9e541903cf4a7478055adffe0369e44c6",
+  "ledger": {
+    "cancelled": {
+      "show": [
+        2644,
+        "1913be0e18dd9baae163ec106e98b1d58e235d047510a4d6582bb7180d4d01e7"
+      ],
+      "summary": [
+        133,
+        "40ce080055d0870a3305c295360e1e25bcd8c54feff8feed30010c4b7bfe2dd3"
+      ],
+      "report": [
+        818,
+        "adf6dbf86de0dafe6dea1f1658f8f8c1872bae98d2c1736e94b31c430e8d2fef"
+      ],
+      "report --blocking": [
+        828,
+        "48cf01225be5919f893aa3f28168df0f5067612312406354df1b99b46db79cff"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        234,
+        "605861af4aa109e172a0e46c16f88cfe3ac15b7acca01fee8190a9dffae01f65"
+      ],
+      "scan": [
+        88,
+        "d942cd24ea5097fbf92a77fd5c9d2eb12d925f72c83468b075d0c30f99fca5ff"
+      ],
+      "issue": [
+        1218,
+        "f87b878ea4751acb46e219cbf39976f4f3847e1bb0445301f56d5e740be5883e"
+      ]
+    }
+  }
+}

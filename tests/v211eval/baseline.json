@@ -1,0 +1,40 @@
+{
+  "source_version": "2.1.0",
+  "source_sha256": "d3c771cb430a495f49b6f659e1e9321eb28b9b15dbb649ebb70df85c9b1c160c",
+  "ledger": {
+    "deferred": {
+      "show": [
+        1395,
+        "844652e4dddb4c9635c674a4637ab20cb8a0dc88414f0a48386b31cc2f672e21"
+      ],
+      "summary": [
+        131,
+        "1547942d591e46919ecaaee9738b355335e21c3413782453e94748257e40a31c"
+      ],
+      "report": [
+        526,
+        "4fb0ed091b71ac0580299c3e4ab495b42e4b831fc91bc3be31ff05a7e47d23b8"
+      ],
+      "report --blocking": [
+        536,
+        "79552aeca3b609b70bc9c94246978879ce54a772781ad916474203d647fbafa6"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        233,
+        "b52b233d03f09dae6256fe8d301a770b15375598617d7f332fcd1cf072d124fa"
+      ],
+      "scan": [
+        81,
+        "6f2e7deade6f013143112de5ab8d5c0cd76f4db36c6e0842666f01807ad13588"
+      ],
+      "issue": [
+        632,
+        "001e703dff16ac990954aa68e441daa5b72a3f1adb574c59d0abc07f9b1c609e"
+      ]
+    }
+  }
+}

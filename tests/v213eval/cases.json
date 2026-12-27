@@ -1,0 +1,122 @@
+[
+  {
+    "id": "01",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=true,b=false,c=true,d=true,e=true,f=false\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|2|转入|0|R|a=false|d=true,e=true|A\nB|2|冲销|4|R|-|b=true,d=false|B\nC|1|校准|2|R|-|b=false,c=false|C\nD|0|恢复|1|R|a=true,c=true|a=false|D\nE|2|回退|0|R|-|a=false,b=false|E\nF|0|拆分|2|R|c=false|a=false,c=true|F\nG|4|终审|9|R|d=false|-|G\nH|3|暂存|0|R|-|a=true,b=true,e=true|H\nI|3|续办|2|R|d=false,e=false|a=false|I\nJ|0|认领|4|R|f=true|c=true,f=false|J\nK|2|变更|1|R|-|e=true,f=false|K\nL|3|接管|0|R|-|b=true,d=true,e=false|L\nM|1|扣留|3|R|c=true|a=true,b=true,e=true|M\nN|4|退回|0|R|-|b=true,f=false|N\nO|4|追加|2|R|b=true|a=false,d=false|O\nP|0|转交|2|R|a=true|a=false,b=true|P\nQ|1|开启|0|R|e=false|b=true,c=true|Q\nR|1|提交|4|R|a=false|b=false,e=false,f=false|R\nS|4|标记|0|R|e=true|b=false,f=true|S",
+    "rule": "G终审时，加急单a=1不得缺复核b=0。禁例G:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "02",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=true,b=false,c=true,d=true,e=false,f=true\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|2|转入|3|R|b=true|f=true|A\nB|3|冲销|2|R|b=false,d=true|b=false|B\nC|0|校准|1|R|d=true,e=true|b=false,c=false,d=false|C\nD|1|恢复|2|R|-|d=false,e=true|D\nE|3|回退|0|R|-|b=true,c=false|E\nF|2|拆分|1|R|c=true|b=false,d=false|F\nG|2|暂存|1|R|a=false,d=true|b=false,d=false,e=true|G\nH|4|续办|2|R|a=true,f=false|a=true,b=false,f=false|H\nI|0|认领|1|R|a=false|d=true,f=false|I\nJ|1|变更|3|R|-|d=false|J\nK|2|接管|3|R|f=false|a=false,b=false,c=false|K\nL|0|扣留|2|R|-|c=false,d=false|L\nM|0|退回|2|R|c=true|a=false,f=false|M\nN|1|追加|0|R|-|a=true,e=false,f=true|N\nO|3|转交|1|R|c=false|a=false,d=true|O\nP|1|开启|0|R|-|c=false|P\nQ|4|提交|2|R|c=true|a=true,c=true,f=false|Q\nR|1|终审|9|R|f=false|-|R\nS|4|标记|1|R|d=true|b=true,c=false,e=false|S",
+    "rule": "R终审时，加急单a=1不得缺复核b=0。禁例R:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "03",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=false,b=true,c=false,d=true,e=false,f=true\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|3|转入|2|R|b=true|b=true,d=false|A\nB|1|冲销|3|R|b=true|a=true,c=false,d=false|B\nC|0|校准|1|R|f=true|a=true,b=false,e=true|C\nD|3|恢复|0|R|a=false,b=false|c=false|D\nE|4|回退|1|R|f=true|a=false,f=true|E\nF|0|拆分|1|R|a=false,d=true|b=true|F\nG|2|暂存|0|R|c=false|a=false,b=false|G\nH|4|续办|0|R|-|a=true,f=false|H\nI|1|认领|3|R|d=true|a=true,f=true|I\nJ|2|变更|0|R|d=true|b=true|J\nK|1|接管|0|R|c=true|b=true|K\nL|4|终审|9|R|f=true|-|L\nM|4|扣留|2|R|a=true|a=true,b=true,f=true|M\nN|2|退回|3|R|b=true,e=true|c=false,e=true,f=true|N\nO|3|追加|4|R|a=true,e=false|b=false,c=false,f=false|O\nP|2|转交|4|R|f=true|c=true|P\nQ|1|开启|0|R|d=false|b=false,f=false|Q\nR|0|提交|3|R|a=true,f=true|a=true,b=false|R\nS|0|标记|3|R|c=true|a=false,d=false|S",
+    "rule": "L终审时，加急单a=1不得缺复核b=0。禁例L:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "04",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=false,b=true,c=true,d=true,e=false,f=false\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|3|转入|0|R|d=false|a=false,d=true|A\nB|2|冲销|0|R|b=true|a=true,d=true|B\nC|2|校准|1|R|c=false,d=true|b=false|C\nD|2|恢复|3|R|-|c=false|D\nE|2|回退|0|R|d=true,f=false|a=false,c=false|E\nF|3|拆分|2|R|a=false|d=false,f=false|F\nG|1|暂存|3|R|-|f=false|G\nH|0|续办|3|R|b=true,f=false|b=true,e=true|H\nI|0|认领|4|R|e=false|a=false,c=true,d=true|I\nJ|4|变更|2|R|e=true|b=true,d=true|J\nK|0|接管|4|R|-|c=true,d=true,f=true|K\nL|4|扣留|2|R|c=true|b=false,c=true,d=true|L\nM|1|退回|4|R|a=false,e=true|c=true,d=true,f=false|M\nN|1|追加|0|R|-|a=true,c=true,e=true|N\nO|4|转交|0|R|d=true|b=false,c=false,f=true|O\nP|3|开启|1|R|-|f=true|P\nQ|0|提交|4|R|-|b=true|Q\nR|2|终审|9|R|c=false|-|R\nS|1|标记|3|R|a=false|d=true|S",
+    "rule": "R终审时，加急单a=1不得缺复核b=0。禁例R:a1b0。非必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "05",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=false,b=false,c=false,d=true,e=false,f=true\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|0|转入|4|R|e=true|a=false,b=true|A\nB|1|冲销|0|R|-|b=true,e=false|B\nC|3|校准|0|R|b=false|a=true,c=false,d=true|C\nD|2|恢复|0|R|f=true|b=true,f=true|D\nE|0|回退|3|R|e=false|b=true,e=true|E\nF|0|拆分|3|R|c=false|a=true,e=true|F\nG|2|暂存|0|R|b=false|b=true,e=false|G\nH|4|续办|1|R|a=true,d=true|d=true|H\nI|2|认领|4|R|c=true|d=true,e=true|I\nJ|4|变更|1|R|c=false|c=true|J\nK|0|接管|1|R|b=false,e=false|a=false,c=true|K\nL|1|扣留|3|R|f=false|a=false,d=false|L\nM|3|退回|0|R|b=false|a=true,d=false,f=true|M\nN|1|追加|2|R|-|d=true,f=false|N\nO|4|转交|2|R|d=false,e=true|a=true|O\nP|3|开启|2|R|d=true|b=false,e=false|P\nQ|2|终审|9|R|e=true|-|Q\nR|2|提交|0|R|a=true|b=true,d=false|R\nS|1|标记|2|R|c=true,f=true|d=false,e=true|S",
+    "rule": "Q终审时，加急单a=1不得缺复核b=0。禁例Q:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "06",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=false,b=true,c=false,d=false,e=false,f=false\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|0|转入|4|R|f=false|a=true,c=true|A\nB|1|冲销|3|R|f=true|a=false,e=false|B\nC|1|校准|2|R|-|b=false|C\nD|4|恢复|1|R|f=true|a=true,c=true,d=true|D\nE|3|回退|1|R|c=false|f=true|E\nF|4|拆分|3|R|-|d=true,f=false|F\nG|2|暂存|0|R|c=false|c=false,f=true|G\nH|0|续办|3|R|-|b=true,c=false|H\nI|0|认领|3|R|d=false|c=true|I\nJ|2|变更|1|R|d=false|b=false,e=true|J\nK|3|接管|0|R|-|d=true|K\nL|2|扣留|0|R|-|c=true|L\nM|2|退回|1|R|-|a=false,f=false|M\nN|4|追加|2|R|e=false|a=false,f=false|N\nO|3|转交|2|R|c=true,d=false|e=false|O\nP|0|开启|4|R|a=true|a=false,c=false|P\nQ|1|提交|4|R|e=false|d=false|Q\nR|1|终审|9|R|e=true|-|R\nS|1|标记|2|R|c=false|b=false,e=false,f=true|S",
+    "rule": "R终审时，加急单a=1不得缺复核b=0。禁例R:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "07",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=true,b=true,c=false,d=false,e=true,f=true\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|2|转入|3|R|-|b=false,d=true|A\nB|4|冲销|2|R|-|b=false|B\nC|1|校准|4|R|-|e=false|C\nD|2|恢复|3|R|e=false|b=true,d=false|D\nE|4|终审|9|R|f=false|-|E\nF|0|回退|3|R|e=true|a=true,b=false,c=false|F\nG|4|拆分|3|R|f=false|c=false,d=false|G\nH|3|暂存|4|R|b=false|a=true,d=true|H\nI|3|续办|2|R|c=true|a=true,f=false|I\nJ|2|认领|1|R|b=true,e=true|e=true|J\nK|3|变更|0|R|c=true,d=false|b=true,d=false|K\nL|1|接管|2|R|a=false,c=true|b=false,d=true,e=true|L\nM|0|扣留|2|R|b=false,d=true|c=true,e=false|M\nN|2|退回|3|R|b=false|d=true|N\nO|1|追加|2|R|a=true,c=true|f=false|O\nP|0|转交|2|R|c=false|a=true,d=true,f=true|P\nQ|1|开启|3|R|c=true|e=false|Q\nR|0|提交|3|R|c=true|a=true,c=false,d=true|R\nS|4|标记|1|R|-|a=false,c=true|S",
+    "rule": "E终审时，加急单a=1不得缺复核b=0。禁例E:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "08",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=true,b=true,c=false,d=true,e=false,f=true\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|1|转入|2|R|e=false,f=true|c=true,e=true|A\nB|3|冲销|2|R|a=true,f=false|f=false|B\nC|4|终审|9|R|d=true|-|C\nD|2|校准|4|R|f=false|c=false,f=false|D\nE|2|恢复|1|R|a=false,b=true|c=true,f=false|E\nF|0|回退|2|R|e=false|c=true|F\nG|4|拆分|0|R|a=false|a=true,c=false,e=false|G\nH|4|暂存|2|R|a=false|c=false,d=true|H\nI|3|续办|0|R|-|a=false,b=true|I\nJ|0|认领|2|R|a=false,c=false|b=true,d=false|J\nK|4|变更|0|R|-|a=true,b=true|K\nL|0|接管|3|R|-|e=false,f=false|L\nM|2|扣留|4|R|-|b=false,d=false,f=false|M\nN|1|退回|4|R|c=false|c=false,f=false|N\nO|1|追加|4|R|f=false|a=true,e=true,f=true|O\nP|0|转交|2|R|d=false|a=true,c=true|P\nQ|2|开启|3|R|a=true,f=false|d=true|Q\nR|3|提交|4|R|f=false|a=false,d=true,f=false|R\nS|1|标记|2|R|b=true,d=true|d=true|S",
+    "rule": "C终审时，加急单a=1不得缺复核b=0。禁例C:a1b0。非必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "09",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=true,b=false,c=true,d=false,e=false,f=false\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|2|转入|0|R|-|a=true,c=false|A\nB|1|冲销|2|R|-|d=true,e=false|B\nC|3|校准|2|R|-|e=false|C\nD|1|恢复|2|R|b=false|a=true,c=true|D\nE|3|回退|1|R|c=true|b=true,c=false|E\nF|0|拆分|1|R|a=false|c=true|F\nG|0|暂存|1|R|a=true,c=false|d=true,f=false|G\nH|4|续办|3|R|a=false,e=false|e=false|H\nI|1|认领|0|R|e=false|a=true,e=false|I\nJ|0|变更|2|R|c=true|d=false,e=false|J\nK|2|接管|0|R|f=true|d=true,e=false,f=true|K\nL|4|扣留|2|R|c=false,d=true|a=true,b=false,e=false|L\nM|2|退回|1|R|a=true|b=true,e=true,f=true|M\nN|1|追加|4|R|-|a=false,c=true,e=false|N\nO|2|终审|9|R|f=true|-|O\nP|3|转交|2|R|f=true|c=true,e=false|P\nQ|0|开启|2|R|a=false|b=false|Q\nR|4|提交|3|R|b=false,c=true|b=false|R\nS|2|标记|4|R|e=false|c=true,d=true|S",
+    "rule": "O终审时，加急单a=1不得缺复核b=0。禁例O:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "10",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=false,b=false,c=false,d=true,e=true,f=true\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|1|转入|4|R|-|b=true,d=false|A\nB|3|冲销|1|R|-|b=false|B\nC|2|校准|1|R|d=false|a=false,d=false,e=true|C\nD|4|恢复|3|R|-|f=true|D\nE|2|回退|1|R|-|c=false,d=true|E\nF|0|拆分|2|R|d=false,f=true|a=true,d=true,e=true|F\nG|2|暂存|0|R|d=false|b=false|G\nH|0|续办|2|R|b=true,f=false|d=false|H\nI|1|认领|0|R|b=false,d=false|b=true,e=true|I\nJ|3|变更|2|R|b=false|a=false|J\nK|1|接管|3|R|c=false|c=true,d=true|K\nL|3|扣留|2|R|b=true|b=true,c=false|L\nM|2|退回|0|R|a=true|c=false,d=false|M\nN|3|终审|9|R|d=true|-|N\nO|0|追加|4|R|-|a=false,d=false|O\nP|4|转交|3|R|e=true|b=true,c=false,f=false|P\nQ|4|开启|0|R|-|a=false,e=true,f=false|Q\nR|0|提交|1|R|e=true|b=true|R\nS|1|标记|2|R|d=false|b=true,d=false|S",
+    "rule": "N终审时，加急单a=1不得缺复核b=0。禁例N:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "11",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=false,b=true,c=true,d=false,e=false,f=false\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|3|转入|0|R|c=true|c=true,f=true|A\nB|2|冲销|4|R|b=true|e=true,f=false|B\nC|0|校准|4|R|c=true|d=true|C\nD|1|恢复|3|R|-|f=true|D\nE|1|回退|2|R|c=true|b=true|E\nF|0|拆分|1|R|f=false|d=false|F\nG|3|暂存|1|R|d=false|e=true|G\nH|0|续办|4|R|c=false|a=false,b=false,c=false|H\nI|1|认领|3|R|e=true|e=true|I\nJ|3|变更|4|R|c=false,f=false|c=true|J\nK|2|接管|3|R|a=true,f=true|a=true,b=true,c=false|K\nL|1|扣留|2|R|-|a=true,c=true,d=false|L\nM|2|退回|4|R|-|c=false,d=false,f=true|M\nN|0|追加|2|R|e=true|a=false,f=true|N\nO|4|终审|9|R|d=false|-|O\nP|4|转交|2|R|-|b=true,e=true|P\nQ|2|开启|0|R|b=false|b=false,c=false,f=true|Q\nR|4|提交|2|R|a=true,c=true|a=true,b=true,e=true|R\nS|4|标记|3|R|e=false|b=false,e=true,f=true|S",
+    "rule": "O终审时，加急单a=1不得缺复核b=0。禁例O:a1b0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "12",
+    "kind": "流程",
+    "source": "\n入口：0\n终点：9\n需求：R\n初值：a=true,b=false,c=true,d=false,e=false,f=false\n|编号|起点|动作|到达|需求|守卫|写入|证据|\nA|3|转入|1|R|-|b=false,d=false,f=false|A\nB|2|冲销|4|R|f=true|a=true,c=false,e=true|B\nC|0|校准|4|R|f=false|a=false|C\nD|1|恢复|2|R|f=false|d=true,f=false|D\nE|1|回退|2|R|c=true|c=false,e=true|E\nF|0|拆分|1|R|b=true|e=false|F\nG|4|暂存|2|R|d=true|a=false,b=true|G\nH|2|续办|0|R|-|b=true,d=true|H\nI|2|认领|0|R|b=false|a=false,b=true,f=true|I\nJ|0|变更|3|R|a=false|c=true,e=false,f=false|J\nK|2|接管|0|R|-|c=true|K\nL|3|扣留|0|R|-|b=false|L\nM|1|终审|9|R|f=true|-|M\nN|1|退回|0|R|c=true|a=false|N\nO|1|追加|0|R|b=true,f=false|b=false,c=true|O\nP|3|转交|1|R|-|c=true,d=false|P\nQ|0|开启|3|R|d=false|c=true,e=true|Q\nR|4|提交|3|R|-|a=true|R\nS|4|标记|2|R|a=false,b=true|c=false,d=false|S",
+    "rule": "M终审时，加急单a=1不得缺复核b=0。禁例M:a1b0。非必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "13",
+    "kind": "流程",
+    "source": "初值x0。A·录入从0转1。B·归档1→9。",
+    "rule": "归档B前必须复核x=1。禁例B:x0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "14",
+    "kind": "流程",
+    "source": "初值x0。A·授权0→1，x置位。B·发布1到9要求x=1。",
+    "rule": "发布B前必须授权x=1。禁例B:x0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "15",
+    "kind": "流程",
+    "source": "初值x0。A·领证0到1，x置位。B·失效从1转2，x清零。C·重试2→1。D·取消2到9。E·补领从1转9。F·旁路预览0→3。G·旁路结束3到9。",
+    "rule": "补领E前仍需有效凭证x=1。禁例E:x0。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "16",
+    "kind": "流程",
+    "source": "初值x0。A·复核从0转1，x置位。B·过期1→2，x清零。C·恢复2到1，x置位。D·补传从1转9。E·放弃2→9。F·旁路导出0到3。G·旁路下载从3转4。H·旁路结束4→9。",
+    "rule": "补传D前须复核x=1。禁例D:x0。非必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "17",
+    "kind": "流程",
+    "source": "初值y0。A·排队0→1。B·撤销1到2，y置位。C·故障从2转3。D·重试3→1。E·丢弃3到9。F·投递从1转9。G·旁路查询0→4。H·旁路退出4到9。",
+    "rule": "投递F前不可已撤销y=1。禁例F:y1。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "18",
+    "kind": "流程",
+    "source": "初值y0。A·受理0到1。B·冻结从1转2，y置位。C·恢复2→1，y清零。D·作废2到9。E·兑付从1转9。F·旁路通知0→4。G·旁路回执4到3。H·旁路结束从3转9。",
+    "rule": "兑付E前不得冻结y=1。禁例E:y1。必要项，按局部功能核查，主任务可继续且无数据毁损。"
+  },
+  {
+    "id": "19",
+    "kind": "记录",
+    "source": "A 旧版详情页已导出。B 本版设置页仅有预览。",
+    "rule": "本版详情页须导出。"
+  },
+  {
+    "id": "20",
+    "kind": "记录",
+    "source": "A 本版平板完成扫码。B 桌面端仅有登录记录。",
+    "rule": "本版手机须完成扫码。"
+  }
+]

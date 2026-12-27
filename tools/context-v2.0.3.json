@@ -1,0 +1,302 @@
+{
+  "encoding": "cl100k_base",
+  "files": {
+    "SKILL.md": 1073,
+    "agents/openai.yaml": 105,
+    "checklists/acceptance.md": 154,
+    "checklists/implementation.md": 184,
+    "checklists/planning.md": 159,
+    "checklists/prototype.md": 181,
+    "checklists/regression.md": 138,
+    "checklists/requirements.md": 193,
+    "checklists/workflow.md": 171,
+    "evals/evals.json": 1063,
+    "references/acceptance.md": 356,
+    "references/deduplication.md": 183,
+    "references/evidence-policy.md": 436,
+    "references/extract.md": 301,
+    "references/incremental-review.md": 265,
+    "references/modeling.md": 380,
+    "references/persistence.md": 489,
+    "references/project-rules.md": 348,
+    "references/record-events.md": 375,
+    "references/record-schema.md": 1481,
+    "references/retrospective.md": 254,
+    "references/review-protocol.md": 448,
+    "references/stop-conditions.md": 211,
+    "scripts/history_events.py": 1414,
+    "scripts/history_patterns.py": 1500,
+    "scripts/insights.py": 1257,
+    "scripts/ledger.py": 1143,
+    "scripts/lifecycle.py": 1793,
+    "scripts/model.py": 2454,
+    "scripts/model_pack.py": 562,
+    "scripts/paths.py": 1417,
+    "scripts/path_pack.py": 1084,
+    "scripts/path_search.py": 1597,
+    "scripts/path_selection.py": 493,
+    "scripts/project_rules.py": 1505,
+    "scripts/queries.py": 889,
+    "scripts/report.py": 1307,
+    "scripts/retrospective.py": 1443,
+    "scripts/review.py": 2796,
+    "scripts/review_args.py": 738,
+    "scripts/severity.py": 838,
+    "scripts/snapshot.py": 641,
+    "scripts/validate.py": 2095,
+    "scripts/verdict.py": 399,
+    "scripts/visuals.py": 1477,
+    "templates/coverage-matrix.md": 237,
+    "templates/dashboard.html": 3249,
+    "templates/issue-ledger.md": 115,
+    "templates/review-plan.md": 93,
+    "templates/review-report.md": 264,
+    "templates/round.json": 379,
+    "tests/test_skill_contract.py": 1644
+  },
+  "routes": {
+    "文字首审": {
+      "tokens": 1073,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    "快速流程": {
+      "tokens": 1244,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md"
+      ]
+    },
+    "标准流程（需反证和归并）": {
+      "tokens": 1863,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md"
+      ]
+    },
+    "深度原型与流程（含裁决）": {
+      "tokens": 3059,
+      "files": [
+        "SKILL.md",
+        "checklists/prototype.md",
+        "checklists/workflow.md",
+        "references/review-protocol.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/acceptance.md"
+      ]
+    },
+    "独立验收": {
+      "tokens": 1583,
+      "files": [
+        "SKILL.md",
+        "checklists/acceptance.md",
+        "references/acceptance.md"
+      ]
+    },
+    "复审流程（临时）": {
+      "tokens": 2477,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md"
+      ]
+    },
+    "复审流程（查台账）": {
+      "tokens": 2966,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/persistence.md"
+      ]
+    },
+    "复审流程（含事件写入）": {
+      "tokens": 5201,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/persistence.md",
+        "templates/round.json",
+        "references/record-schema.md",
+        "references/record-events.md"
+      ]
+    },
+    "需求首审（定级）": {
+      "tokens": 1702,
+      "files": [
+        "SKILL.md",
+        "checklists/requirements.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "规划首审（定级）": {
+      "tokens": 1668,
+      "files": [
+        "SKILL.md",
+        "checklists/planning.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "原型首审（定级）": {
+      "tokens": 1690,
+      "files": [
+        "SKILL.md",
+        "checklists/prototype.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "实现首审（定级）": {
+      "tokens": 1693,
+      "files": [
+        "SKILL.md",
+        "checklists/implementation.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "方法对照题组（跨对象，各资源只读一次）": {
+      "tokens": 4152,
+      "files": [
+        "SKILL.md",
+        "checklists/requirements.md",
+        "checklists/planning.md",
+        "checklists/prototype.md",
+        "checklists/workflow.md",
+        "checklists/implementation.md",
+        "checklists/regression.md",
+        "checklists/acceptance.md",
+        "references/review-protocol.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/incremental-review.md",
+        "references/stop-conditions.md",
+        "references/acceptance.md"
+      ]
+    },
+    "已有模型核对路径": {
+      "tokens": 2243,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/modeling.md"
+      ]
+    },
+    "从原文提取并核对路径": {
+      "tokens": 2544,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/extract.md",
+        "references/modeling.md"
+      ]
+    },
+    "仅复盘漏检与复发": {
+      "tokens": 1562,
+      "files": [
+        "SKILL.md",
+        "references/persistence.md"
+      ]
+    },
+    "查询并导出报告": {
+      "tokens": 1816,
+      "files": [
+        "SKILL.md",
+        "references/persistence.md",
+        "references/retrospective.md"
+      ]
+    }
+  },
+  "records": {
+    "stopped": {
+      "sha256": "f0d2e49fbcd11f1c42b9144dc2dcd4170bef27dd329bd8e01dfbf92836522103",
+      "show": 1338,
+      "summary": 143,
+      "summary+issue": 618,
+      "report_sha256": "1e7fbd56d3a2d6e69edc24dec5e0a6c5ce58faa9efeded5eca0f733fb6722030"
+    },
+    "legacy": {
+      "sha256": "cc43363b90cab54ff703fee44ccba7b7bf3e5cf1df73e13a8e205812dce10257",
+      "show": 1893,
+      "summary": 147,
+      "summary+issue": 658,
+      "report_sha256": "de4e1323c3203ea7b08bfcba75f6bc2ae7f6ef141e0d1e51ff39beb8c5fc433b"
+    },
+    "mixed": {
+      "sha256": "0444db8c6ff60d5c1b11b0e4db82202d8050e8710c610c044fd1869359694e3f",
+      "show": 2276,
+      "summary": 163,
+      "summary+issue": 717,
+      "report_sha256": "cc045df05277fdfba26da12d0285373304a05edbde62b0fb27e3e7e8a91c93d2"
+    },
+    "retry": {
+      "sha256": "0a938c1c267546982a65c3269ea346f040e65e579b2fdc359e0abc4543b64d21",
+      "show": 1418,
+      "summary": 144,
+      "summary+issue": 645,
+      "report_sha256": "50e4080d46abdf0964fcce8654a3cc8cbc49010d83ff51b790675a1d0467164a"
+    },
+    "archive": {
+      "sha256": "0fe9f052779bfcc301e814a8299b593570e7e1331f9571d2b87a8c8a559e948b",
+      "show": 1382,
+      "summary": 131,
+      "summary+issue": 730,
+      "report_sha256": "50634853f3ce4fe646487873685708a9b5e19b9543f26d2149e84477b6b88feb"
+    },
+    "calibrated": {
+      "sha256": "36812ca14abcd1a871ff54871b9199f2f5d06b9910403aa74f22150fed3773fb",
+      "show": 1629,
+      "summary": 144,
+      "summary+issue": 757,
+      "report_sha256": "a730a1e89e918d6ba9c6c795ee1909df629856c201362e63acf9b2c30135bb29"
+    },
+    "restored": {
+      "sha256": "bd7d62bf765509b95197efeff15b3eb7a5a817a7fbb09ad14f53facd36696510",
+      "show": 1568,
+      "summary": 131,
+      "summary+issue": 846,
+      "report_sha256": "be53fde6bbdc9b9023eb18288da05fba52ccd4fcf5d33d3ce3649c8beaa7619f"
+    },
+    "proven": {
+      "sha256": "2f37af25f64a4cb85ffa64c264aca932087c7e1eb60393e33c3cddbc0e96432f",
+      "show": 2039,
+      "summary": 134,
+      "summary+issue": 1058,
+      "report_sha256": "92d80aadf6975ade7a3a7d142418519543eae442be0d7fbb601927d0b84d2780"
+    },
+    "trace": {
+      "sha256": "fa5c1de7e81bb3b09efcecc10bcfd159eb2330f16696b4215999443289b9dbc2",
+      "show": 1625,
+      "summary": 138,
+      "summary+issue": 931,
+      "report_sha256": "eb2fd4ce4e1115288ad53eb220edcdd681a2f2f74f4da526a51a9601cd62350c"
+    },
+    "large": {
+      "sha256": "02bfd901a10ca2bc9c3ab833ebd2d10f685b84a2928e4cf36dca58ac92682afa",
+      "show": 24240,
+      "summary": 347,
+      "summary+issue": 853,
+      "report_sha256": "37b1342b292bb6cbf32db60944827213042c9ffa0c2261ce95683a5afd3e3429"
+    }
+  }
+}

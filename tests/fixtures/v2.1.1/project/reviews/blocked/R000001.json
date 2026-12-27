@@ -1,0 +1,160 @@
+{
+  "revision": 1,
+  "time": "2026-12-27T12:44:28.961462+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "fail": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "原页提交",
+  "basis": "初版 AC1 提交操作",
+  "phase": "initial",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "foreground",
+      "observed": "static",
+      "expected": "点击提交进入确认",
+      "result": "fail",
+      "evidence": "prototype.html #submit 有 disabled",
+      "counterexample": "唯一提交按钮恒禁用，无脚本或其他入口"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "8447446901d88951af8a00311e969c3b63ac4378e4195b2f6e402cf9f9fadf1e",
+      "prototype.html": "24a5e460f7a2e9f9f57f4e272365953be75e1ee1924b6fd223ab0071eccfc149"
+    },
+    "token": "776e077d0ed0cf85ca1e55ca4a90d599d642504153d89beebe0cd2de13fb2059"
+  },
+  "changes": [
+    "prototype.html",
+    "spec.md"
+  ],
+  "issues": [
+    {
+      "requirement": "AC1",
+      "node": "submit",
+      "trigger": "submit",
+      "cause": "disabled",
+      "title": "原页提交无法操作",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "原型中唯一提交按钮始终被禁用",
+      "check_ids": [
+        "AC1"
+      ],
+      "location": "#submit",
+      "expected": "进入确认",
+      "actual": "始终禁用",
+      "impact": "原页局部功能不可用，其他工作不受影响",
+      "fix": "允许提交",
+      "verify": "点击确认进入下一步",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "87698c9987283813265c639ebe6fd1acba2bd4c0689cd3d4ed557fd770e04526",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "AC1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "submit",
+            "trigger": "submit",
+            "cause": "disabled",
+            "title": "原页提交无法操作",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "#submit",
+            "expected": "进入确认",
+            "actual": "始终禁用",
+            "impact": "原页局部功能不可用，其他工作不受影响",
+            "evidence": "原型中唯一提交按钮始终被禁用",
+            "fix": "允许提交",
+            "verify": "点击确认进入下一步"
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "新增缺陷": 1,
+    "来源-首轮": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 0,
+    "phase": "initial",
+    "first_only": false,
+    "basis": "初版 AC1 提交操作",
+    "scope": "原页提交",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "776e077d0ed0cf85ca1e55ca4a90d599d642504153d89beebe0cd2de13fb2059",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "foreground",
+        "observed": "static",
+        "expected": "点击提交进入确认",
+        "result": "fail",
+        "evidence": "prototype.html #submit 有 disabled",
+        "counterexample": "唯一提交按钮恒禁用，无脚本或其他入口"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "AC1",
+        "check_ids": [
+          "AC1"
+        ],
+        "node": "submit",
+        "trigger": "submit",
+        "cause": "disabled",
+        "title": "原页提交无法操作",
+        "level": "P2",
+        "blocking": true,
+        "grade": "E2",
+        "source": "首轮",
+        "location": "#submit",
+        "expected": "进入确认",
+        "actual": "始终禁用",
+        "impact": "原页局部功能不可用，其他工作不受影响",
+        "evidence": "原型中唯一提交按钮始终被禁用",
+        "fix": "允许提交",
+        "verify": "点击确认进入下一步"
+      }
+    ],
+    "events": []
+  },
+  "previous": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "checksum": "ea77ddb144c8656e5fa68c103f13395e924df5dfa7bb77e140b97a8cabca3fad"
+}

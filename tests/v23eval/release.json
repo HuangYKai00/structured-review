@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "workspace": {
+      "version": "2.3.0",
+      "count": 61,
+      "sha256": "db7ab1fcaa0b26e0cc6d0fdb13e572dc58b2a1b379a1a2ab22d7bda8c1f73011",
+      "kind": "directory"
+    },
+    "cc-switch": {
+      "version": "1.1.0",
+      "count": 39,
+      "sha256": "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9",
+      "kind": "directory"
+    },
+    "agents": {
+      "version": "2.3.0",
+      "count": 61,
+      "sha256": "db7ab1fcaa0b26e0cc6d0fdb13e572dc58b2a1b379a1a2ab22d7bda8c1f73011",
+      "kind": "junction"
+    },
+    "codex": {
+      "version": "1.1.0",
+      "count": 39,
+      "sha256": "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9",
+      "kind": "symlink"
+    }
+  },
+  "manifest_sha256": "7b1f8bb3e02b4a9997752896430deccb7c2e5805ac1c217d6fbded3499169711",
+  "rehearsal": {
+    "scope": "temporary-copy",
+    "links": {
+      "agents": "junction",
+      "codex": "junction"
+    },
+    "codex_sha256": [
+      "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9",
+      "db7ab1fcaa0b26e0cc6d0fdb13e572dc58b2a1b379a1a2ab22d7bda8c1f73011",
+      "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9"
+    ],
+    "restored": true
+  }
+}

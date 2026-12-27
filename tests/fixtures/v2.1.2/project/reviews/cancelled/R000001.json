@@ -1,0 +1,199 @@
+{
+  "revision": 1,
+  "time": "2026-12-27T13:12:37.757742+00:00",
+  "stats": {
+    "覆盖项": 2,
+    "检查结果": {
+      "fail": 1,
+      "pending": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "提醒超时后的重试",
+  "basis": "spec.md R1",
+  "phase": "initial",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "result": "fail",
+      "expected": "撤回后的状态不能通过重试投递",
+      "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+    },
+    {
+      "id": "AC2",
+      "required": true,
+      "method": "runtime",
+      "observed": "static",
+      "result": "pending",
+      "expected": "超时后撤回，恢复队列不得投递",
+      "evidence": "trace.txt 缺少运行记录"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "flow.md",
+      "trace.txt"
+    ],
+    "files": {
+      "spec.md": "8cb82c5a43ee15faf669b6b54f89a6fb7e2feb795eb613b6c1c6840197ca13c0",
+      "flow.md": "8574bfd5052ca7feb28eb1153f4cb7aff4489c1e1c7ffda4c232c2cbf75df487",
+      "trace.txt": "9038d90ab9b762c621b2b86ef4e43770318c3b519eb0a77d83e2daaeb6b9a6b0"
+    },
+    "token": "462d6f488929de04bcaf99577957607b588a2eec571474194c50661c13553f68"
+  },
+  "changes": [
+    "flow.md",
+    "spec.md",
+    "trace.txt"
+  ],
+  "issues": [
+    {
+      "requirement": "R1",
+      "node": "待重试",
+      "trigger": "超时后撤回并恢复队列",
+      "cause": "重试投递缺少撤回守卫",
+      "title": "撤回后仍可投递提醒",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递",
+      "check_ids": [
+        "AC1"
+      ],
+      "severity_basis": {
+        "impact": "local",
+        "required_failed": true,
+        "grade": "E2",
+        "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+      },
+      "location": "flow.md 转换 C",
+      "expected": "已撤回的任务只能丢弃",
+      "actual": "任务仍可送达",
+      "impact": "影响提醒重试分支",
+      "fix": "重试前检查撤回状态",
+      "verify": "比对撤回和未撤回两条恢复路径",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "2bb6b974ec3a86d62a3a54878ea9f7587b3381f9f61d97c5460049544a9db50f",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "R1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "待重试",
+            "trigger": "超时后撤回并恢复队列",
+            "cause": "重试投递缺少撤回守卫",
+            "title": "撤回后仍可投递提醒",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "flow.md 转换 C",
+            "expected": "已撤回的任务只能丢弃",
+            "actual": "任务仍可送达",
+            "impact": "影响提醒重试分支",
+            "fix": "重试前检查撤回状态",
+            "verify": "比对撤回和未撤回两条恢复路径",
+            "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E2",
+              "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+            }
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "新增缺陷": 1,
+    "来源-首轮": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 0,
+    "phase": "initial",
+    "first_only": false,
+    "basis": "spec.md R1",
+    "scope": "提醒超时后的重试",
+    "paths": [
+      "spec.md",
+      "flow.md",
+      "trace.txt"
+    ],
+    "token": "462d6f488929de04bcaf99577957607b588a2eec571474194c50661c13553f68",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "result": "fail",
+        "expected": "撤回后的状态不能通过重试投递",
+        "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+      },
+      {
+        "id": "AC2",
+        "required": true,
+        "method": "runtime",
+        "observed": "static",
+        "result": "pending",
+        "expected": "超时后撤回，恢复队列不得投递",
+        "evidence": "trace.txt 缺少运行记录"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "R1",
+        "check_ids": [
+          "AC1"
+        ],
+        "node": "待重试",
+        "trigger": "超时后撤回并恢复队列",
+        "cause": "重试投递缺少撤回守卫",
+        "title": "撤回后仍可投递提醒",
+        "level": "P2",
+        "blocking": true,
+        "grade": "E2",
+        "source": "首轮",
+        "location": "flow.md 转换 C",
+        "expected": "已撤回的任务只能丢弃",
+        "actual": "任务仍可送达",
+        "impact": "影响提醒重试分支",
+        "fix": "重试前检查撤回状态",
+        "verify": "比对撤回和未撤回两条恢复路径",
+        "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递",
+        "severity_basis": {
+          "impact": "local",
+          "required_failed": true,
+          "grade": "E2",
+          "evidence": "flow.md 中 A→B 将已撤回置真，C 未检查撤回状态，仍允许投递"
+        }
+      }
+    ],
+    "events": []
+  },
+  "previous": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "checksum": "0a05f2d510d7ca83fa67b624adbf0b19674e4517fbce035bc0c12e9d1a3b4bc1"
+}

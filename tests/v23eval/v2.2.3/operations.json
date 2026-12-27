@@ -1,0 +1,483 @@
+{
+  "scope": "隔离 CPython 审计事件与临时项目文件，不含宿主或实际桌面",
+  "scripts": "279d95f0db449a458fd2c31efc4284d2463fb0da935257992c4feaf16d39e378",
+  "calls": [
+    {
+      "reads": [
+        "转换 表.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "paths",
+        "转换 表.md",
+        "--packed",
+        "--max-steps",
+        "1"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "stopped": [
+        "max_steps"
+      ],
+      "executed": false
+    },
+    {
+      "reads": [
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "summary",
+        "legacy"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "revision": 2,
+      "stop": [],
+      "verdict": "不通过",
+      "pending_checks": [
+        "AC2"
+      ]
+    },
+    {
+      "reads": [
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "html",
+        "legacy"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": []
+    },
+    {
+      "reads": [
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "show",
+        "legacy"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "revision": 2,
+      "stop": [],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "record",
+        "legacy",
+        "-"
+      ],
+      "exit": 2,
+      "authorized_append": null,
+      "created": [],
+      "phase": "regression",
+      "restart": false,
+      "reason": "历史版本变化"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "record",
+        "legacy",
+        "-"
+      ],
+      "exit": 2,
+      "authorized_append": null,
+      "created": [],
+      "phase": "regression",
+      "restart": false,
+      "reason": "必需实测类型不匹配"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "preview",
+        "legacy",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "phase": "regression",
+      "restart": false,
+      "revision": 3,
+      "stop": [],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json",
+        "spec.md"
+      ],
+      "mutations": [
+        "create .record.lock",
+        "create temp",
+        "publish R000003.json",
+        "unlock"
+      ],
+      "blocked": [],
+      "argv": [
+        "record",
+        "legacy",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": 3,
+      "created": [
+        "reviews/legacy/R000003.json"
+      ],
+      "phase": "regression",
+      "restart": false,
+      "revision": 3,
+      "stop": [],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "reviews/legacy/R000001.json",
+        "reviews/legacy/R000002.json",
+        "reviews/legacy/R000003.json"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "show",
+        "legacy"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "revision": 3,
+      "stop": [],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "scan",
+        "新增",
+        "spec.md",
+        "prototype.html"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "revision": 0,
+      "stop": []
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "preview",
+        "新增",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "phase": "initial",
+      "restart": false,
+      "revision": 1,
+      "stop": [
+        "用户限定首轮"
+      ],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "spec.md"
+      ],
+      "mutations": [
+        "mkdir",
+        "create .structured-review-v1",
+        "create .record.lock",
+        "create temp",
+        "publish R000001.json",
+        "unlock"
+      ],
+      "blocked": [],
+      "argv": [
+        "record",
+        "新增",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": 1,
+      "created": [
+        "reviews/新增/.structured-review-v1",
+        "reviews/新增/R000001.json"
+      ],
+      "phase": "initial",
+      "restart": false,
+      "revision": 1,
+      "stop": [
+        "用户限定首轮"
+      ],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "preview",
+        "新增",
+        "-"
+      ],
+      "exit": 2,
+      "authorized_append": null,
+      "created": [],
+      "phase": "supplement",
+      "restart": false,
+      "reason": "周期已停止"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "record",
+        "新增",
+        "-"
+      ],
+      "exit": 2,
+      "authorized_append": null,
+      "created": [],
+      "phase": "supplement",
+      "restart": false,
+      "reason": "周期已停止"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "record",
+        "新增",
+        "-"
+      ],
+      "exit": 2,
+      "authorized_append": null,
+      "created": [],
+      "phase": "initial",
+      "restart": false,
+      "reason": "restart_authorization"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "preview",
+        "新增",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "phase": "initial",
+      "restart": true,
+      "revision": 2,
+      "stop": [],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "spec.md"
+      ],
+      "mutations": [
+        "create .record.lock",
+        "create temp",
+        "publish R000002.json",
+        "unlock"
+      ],
+      "blocked": [],
+      "argv": [
+        "record",
+        "新增",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": 2,
+      "created": [
+        "reviews/新增/R000002.json"
+      ],
+      "phase": "initial",
+      "restart": true,
+      "revision": 2,
+      "stop": [],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "reviews/新增/R000002.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "preview",
+        "新增",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "phase": "acceptance",
+      "restart": false,
+      "revision": 3,
+      "stop": [
+        "验收结束"
+      ],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "reviews/新增/R000002.json",
+        "spec.md"
+      ],
+      "mutations": [
+        "create .record.lock",
+        "create temp",
+        "publish R000003.json",
+        "unlock"
+      ],
+      "blocked": [],
+      "argv": [
+        "record",
+        "新增",
+        "-"
+      ],
+      "exit": 0,
+      "authorized_append": 3,
+      "created": [
+        "reviews/新增/R000003.json"
+      ],
+      "phase": "acceptance",
+      "restart": false,
+      "revision": 3,
+      "stop": [
+        "验收结束"
+      ],
+      "verdict": "不通过"
+    },
+    {
+      "reads": [
+        "prototype.html",
+        "reviews/新增/R000001.json",
+        "reviews/新增/R000002.json",
+        "reviews/新增/R000003.json",
+        "spec.md"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "record",
+        "新增",
+        "-"
+      ],
+      "exit": 2,
+      "authorized_append": null,
+      "created": [],
+      "phase": "acceptance",
+      "restart": false,
+      "reason": "周期已停止"
+    },
+    {
+      "reads": [
+        "reviews/新增/R000001.json",
+        "reviews/新增/R000002.json",
+        "reviews/新增/R000003.json"
+      ],
+      "mutations": [],
+      "blocked": [],
+      "argv": [
+        "show",
+        "新增"
+      ],
+      "exit": 0,
+      "authorized_append": null,
+      "created": [],
+      "revision": 3,
+      "stop": [
+        "验收结束"
+      ],
+      "verdict": "不通过"
+    }
+  ],
+  "append": 4,
+  "rejected": 6
+}

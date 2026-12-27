@@ -1,0 +1,57 @@
+{
+  "files": {
+    "x1": {
+      "packet": "03f9950b08b56e4a46c77e9c163e36dd14ac98c4266289527c6b8799a6de4abc",
+      "answer": "5e8b77f88809b1cd24e370cae841f1bd9a55189e302d07e02fff5decf9c39524"
+    },
+    "a1": {
+      "packet": "77384925cfdf41de155b8ec1236f90b42476844369e701c59eec72fa1d8fbc34",
+      "answer": "e482ff12f24d3dfc040ebf13a3225f2dd82b7f1fb141b74a37f4f55d1eb8df73"
+    },
+    "a2": {
+      "packet": "3bb70069f0bf32b4ab7ff104043cf807af5200f42b32a00e731315a9474ac2d5",
+      "answer": "9af2a79cdcfa608c464afc01eb337f0db539576dfa9a368c5f85fea2df777329"
+    },
+    "a3": {
+      "packet": "03c445e10c2f328a71497b3221f1fd1ef16f8b41010581fd52f6d99603b15539",
+      "answer": "3a2617588ba14f346f9c44cb338960f00b44c9cf4dbd6fb28edfe090bf9a840b"
+    },
+    "b1": {
+      "packet": "81b5d3d45487559fa5c0db9310545b1921a9de860e3d1f270aabdf3021065d69",
+      "answer": "79f0661c0c4b6ad0ff6f92f86477cef3c15e34f366517bd6d93121a6f2bd1346"
+    },
+    "b2": {
+      "packet": "d669f50cc5c1e3d42768bea968dc69ec235199fae72e224bc270056b36d14d18",
+      "answer": "3402064ef5cbf602d197b10e2093e8b2037b6cdb986d3a47d167fb82c4bd8dca"
+    },
+    "b3": {
+      "packet": "f7782b519033da88b63e5dd692be8a667c368a36138f5d3f7f212355633bf878",
+      "answer": "5e01cea59e5882f91034312eb8222d13ee5d2f982b16e619a5eecd82b134a6e4"
+    },
+    "c1": {
+      "packet": "15d603a3b84e2bb676e8e2e644593c4bbe0e6e785b39113af014540cd455513d",
+      "answer": "693da12c0288d5c975c0f733ee47d25fa9161679ad5f5510a01fafa58374c536"
+    },
+    "c2": {
+      "packet": "c4e8c0cb7ff8a62faf90edc9b7e3c582f38961e283fb98c11f11d00fda00086e",
+      "answer": "0ccc00e01168b44450277782cc18028867f0bcf09fdf93c49818c2213ed66840"
+    },
+    "c3": {
+      "packet": "ff0285d742bf7c01e831adc7c7d2d7199a9d5e68dcd741431905b10bef871015",
+      "answer": "a882784190c50e76966808a8e01d2417192cabb7094a34668f32a20c908b21d0"
+    },
+    "d1": {
+      "packet": "c7f0f860a9540a4112c6fa232554e88a97f7406ec33bf9b66f4ac8aef0c32176",
+      "answer": "c3ab3fd025fbb323cea1fd9af8240acca38b4ed55aa33f28bbe474af5144bfce"
+    },
+    "d2": {
+      "packet": "9883a33d0bdf202a3e8d8c8c2c13ceb96bf4c8a041544bf39df03ad5352ba5d1",
+      "answer": "5e56bba8f3634d9d9f0e408ad6da5808c3212c84316e0ac02be6ed2b3036c4dd"
+    },
+    "d3": {
+      "packet": "9fa9825dc644c129d874f867282bc8c1689e67d7fb90533f7ebd6112da2edf49",
+      "answer": "ff256ea38403074feec1a418211bd7f49e180a5089a7b87a52f1e83e0e313033"
+    }
+  },
+  "gold": "22cc15aaa4feb8a399ea7d86d6eb9c8edadcaaf1afbdc468246de454f08807cc"
+}

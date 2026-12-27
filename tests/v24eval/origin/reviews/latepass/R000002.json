@@ -1,0 +1,154 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T15:09:53.676117+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "fail": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P1": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "流程文件",
+  "basis": "柜台确认受复核条件约束",
+  "phase": "regression",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "确认前复核",
+      "result": "fail",
+      "evidence": "第二版缺失守卫"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "flow.txt"
+    ],
+    "files": {
+      "flow.txt": "f7636382692d3ddcf6df942aca690309a6a9263799e76e821e7e4cd8b93b02e4"
+    },
+    "token": "709423aed4877cfa9e2ec1bbcf8509484d245a399c4e8d4ff6d951af7965c86f"
+  },
+  "changes": [
+    "flow.txt"
+  ],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "柜台",
+      "trigger": "未复核",
+      "cause": "缺守卫",
+      "title": "未复核也能确认",
+      "level": "P1",
+      "grade": "E2",
+      "source": "回归",
+      "evidence": "第二版未复核能确认",
+      "check_ids": [
+        "AC1"
+      ],
+      "location": "flow.txt A",
+      "expected": "禁止提交",
+      "actual": "可确认",
+      "impact": "提交越过复核",
+      "fix": "还原守卫",
+      "verify": "复核前不可提交",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "2eb3cfd132cbe30682015ef8ddde7bba8b90b4db9bc84c1238e08fee00848bb4",
+      "history": [
+        {
+          "round": 2,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "柜台",
+            "trigger": "未复核",
+            "cause": "缺守卫",
+            "title": "未复核也能确认",
+            "level": "P1",
+            "blocking": true,
+            "grade": "E2",
+            "source": "回归",
+            "location": "flow.txt A",
+            "expected": "禁止提交",
+            "actual": "可确认",
+            "impact": "提交越过复核",
+            "evidence": "第二版未复核能确认",
+            "fix": "还原守卫",
+            "verify": "复核前不可提交"
+          }
+        }
+      ],
+      "first": 2
+    }
+  ],
+  "counts": {
+    "新增缺陷": 1,
+    "来源-回归": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "regression",
+    "first_only": false,
+    "basis": "柜台确认受复核条件约束",
+    "scope": "流程文件",
+    "paths": [
+      "flow.txt"
+    ],
+    "token": "709423aed4877cfa9e2ec1bbcf8509484d245a399c4e8d4ff6d951af7965c86f",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "确认前复核",
+        "result": "fail",
+        "evidence": "第二版缺失守卫"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "FR-1",
+        "check_ids": [
+          "AC1"
+        ],
+        "node": "柜台",
+        "trigger": "未复核",
+        "cause": "缺守卫",
+        "title": "未复核也能确认",
+        "level": "P1",
+        "blocking": true,
+        "grade": "E2",
+        "source": "回归",
+        "location": "flow.txt A",
+        "expected": "禁止提交",
+        "actual": "可确认",
+        "impact": "提交越过复核",
+        "evidence": "第二版未复核能确认",
+        "fix": "还原守卫",
+        "verify": "复核前不可提交"
+      }
+    ],
+    "events": []
+  },
+  "previous": "2444e16bc22933ed1b949bb363f579f07d89a2109b539877156b11b922b70e94",
+  "checksum": "1e86a08807840dd84aafb7b9ad629d093dc90ff00f07fec1addedfa5c1285a4c"
+}

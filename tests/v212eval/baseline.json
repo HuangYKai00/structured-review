@@ -1,0 +1,40 @@
+{
+  "version": "2.1.1",
+  "sha256": "00de7779131e50236f2d9b0d9981a17bd965290cc5f89ed2fbddc3a289e1982e",
+  "ledger": {
+    "blocked": {
+      "show": [
+        1447,
+        "3c729244c351848a5a478fdf5dfe6af8cbe85782daf2604a8afc892e7f4fdd96"
+      ],
+      "summary": [
+        136,
+        "c4f8c38c8f32931f47553438a5928804d14a3c9c116693aa096a263255c040ef"
+      ],
+      "report": [
+        486,
+        "78500ec3510cb05da304a0b193a3a1c013a398c62365177434e1b16d4e93a6a7"
+      ],
+      "report --blocking": [
+        496,
+        "074354daf2d8b6930a6567e921afa8ba71a707a836f74a9aa5edc864593f297a"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        183,
+        "35f5cf36e16ebcad7c35b0f414c8b874d3c0366b9f4b657768a763bbeb812b8e"
+      ],
+      "scan": [
+        82,
+        "a15dd9addd6b423e90751d5113f5c91d8c928bf75e172b4311864255854f7573"
+      ],
+      "issue": [
+        513,
+        "ab6fd82b1b2b4ad99ab0263b465253a7c722eb4720ad74ffa10f7d5b22775b7e"
+      ]
+    }
+  }
+}

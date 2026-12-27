@@ -1,0 +1,158 @@
+{
+  "before": {
+    "version": "2.1.3",
+    "agent_skill_architect": {
+      "exit": 0
+    },
+    "skillscheck": {
+      "exit": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 25
+    },
+    "plugin_eval": {
+      "score": 81,
+      "active": 434,
+      "deferred": 36695,
+      "python_file_estimate": 77,
+      "fail": 1,
+      "warnings": 1
+    },
+    "skill_judge": [
+      [
+        18,
+        14,
+        14,
+        14,
+        14,
+        14,
+        10,
+        13
+      ],
+      [
+        18,
+        14,
+        14,
+        14,
+        15,
+        14,
+        10,
+        12
+      ],
+      [
+        18,
+        14,
+        14,
+        14,
+        14,
+        14,
+        10,
+        13
+      ]
+    ],
+    "skill_judge_totals": [
+      111,
+      111,
+      111
+    ]
+  },
+  "after": {
+    "version": "2.2.0",
+    "agent_skill_architect": {
+      "exit": 0
+    },
+    "skillscheck": {
+      "exit": 0,
+      "errors": 0,
+      "warnings": 0,
+      "info": 30
+    },
+    "plugin_eval": {
+      "score": 81,
+      "active": 424,
+      "deferred": 38633,
+      "python_file_estimate": 65,
+      "fail": 1,
+      "warnings": 1
+    },
+    "skill_judge": [
+      [
+        19,
+        15,
+        14,
+        15,
+        15,
+        15,
+        10,
+        14
+      ],
+      [
+        19,
+        15,
+        14,
+        15,
+        15,
+        15,
+        10,
+        13
+      ],
+      [
+        19,
+        15,
+        15,
+        15,
+        15,
+        15,
+        10,
+        14
+      ]
+    ],
+    "skill_judge_totals": [
+      117,
+      116,
+      118
+    ]
+  },
+  "plugin_eval": {
+    "samples": {
+      "skills": 22,
+      "plugins": 60
+    },
+    "thresholds": {
+      "goodMax": 1436,
+      "moderateMax": 14440,
+      "heavyMax": 33816
+    },
+    "fail": "deferred_cost_tokens-budget-high",
+    "warn": "py-complexity-high",
+    "coverage": "主进程单列，未在技能包内放覆盖文件",
+    "first_pass": {
+      "score": 77,
+      "skillscheck_exit": 1,
+      "fixed": "恢复触发提示"
+    }
+  },
+  "skill_judge": {
+    "review": "同三位 AI 按 D1–D8 配对静态复核，旧版复评、候选、定稿分列。",
+    "candidate": [
+      112,
+      112,
+      112
+    ],
+    "strengths": [
+      "按需分流和恢复边界",
+      "中断实测限授权隔离环境",
+      "离线报告及独立建模用法",
+      "受控文本与回执契约测试"
+    ],
+    "remaining": [
+      "省略 observed 的原版报告仍显示未记录",
+      "受控文本保留字和中间状态限制见源码及测试",
+      "旧账冲突和有效增量在开发测试中验证"
+    ]
+  },
+  "prior_published": {
+    "plugin_eval": 91,
+    "skill_judge_median": 115
+  }
+}

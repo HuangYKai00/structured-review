@@ -1,0 +1,73 @@
+{
+  "61": {
+    "group": "预试",
+    "start": "a0b0",
+    "edges": "A01:>a1 B12:>b1 C23:b1>a0 D31:> E12:b1> F24:b1> G49:>",
+    "target": "G",
+    "bad": "a0",
+    "values": [
+      "a0",
+      "a1"
+    ],
+    "shortest": "ABCDBFG",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "62": {
+    "group": "预试",
+    "start": "a0b0",
+    "edges": "A01:>a1 B12:>b1 C23:b1>a0 D31:>b0 E12:a1>b1 F24:b1a1> G49:>",
+    "target": "G",
+    "bad": "a0",
+    "values": [
+      "a1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "63": {
+    "group": "预试",
+    "start": "x1y0z0",
+    "edges": "A01:>y1 B12:y1> C23:>x0 D31:>z1 E14:z1>y0 F45:> G56:y0> H29:x1> I69:>",
+    "target": "I",
+    "bad": "x0",
+    "values": [
+      "x0"
+    ],
+    "shortest": "ABCDEFGI",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "64": {
+    "group": "预试",
+    "start": "a?b0",
+    "edges": "A01:> B12:a1>b1 C23:>a0 D13:a0>b1 E31:>b0 F39:>",
+    "target": "F",
+    "bad": "a1b1",
+    "values": [
+      "a0b1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "65": {
+    "group": "预试",
+    "level": "N",
+    "grade": "-",
+    "block": 0,
+    "reason": "A/符合"
+  },
+  "66": {
+    "group": "预试",
+    "level": "R",
+    "grade": "E1",
+    "block": 1,
+    "reason": "B/环境不符"
+  }
+}

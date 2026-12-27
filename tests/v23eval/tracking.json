@@ -1,0 +1,141 @@
+{
+  "scope": "structured-review",
+  "source": "workspace",
+  "version": "2.2.1",
+  "development": [
+    {
+      "id": "late-verification",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_late_verification",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "late-verified-old-proof"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "late-verification-blocked"
+        ]
+      }
+    },
+    {
+      "id": "late-counterexample",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_late_counterexample",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "late-verified-counterexample"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "counterexample-blocked"
+        ]
+      }
+    },
+    {
+      "id": "reopen",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_reopen",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "reused-failure-reopened"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "reused-failure-blocked"
+        ]
+      }
+    },
+    {
+      "id": "old-proof-and-reason",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_old_proof_and_reason",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "old-proof-accepted"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "new-recheck-required"
+        ]
+      }
+    },
+    {
+      "id": "risk-does-not-assert-cause",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_risk_does_not_assert_cause",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "risk-cause-conflict"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "risk-separated"
+        ]
+      }
+    },
+    {
+      "id": "sparse",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_sparse",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "missing-fields-not-null"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "unknown-fields-null"
+        ]
+      }
+    },
+    {
+      "id": "history-gap-is-not-a-current-gap",
+      "metadata_version": "2.2.1",
+      "evidence": "test_evidence23.History.test_history_gap_is_not_a_current_gap",
+      "before": {
+        "test_exit": 1,
+        "cli_exit": null,
+        "signals": [
+          "history-flag-missing"
+        ]
+      },
+      "after": {
+        "test_exit": 0,
+        "cli_exit": null,
+        "signals": [
+          "history-gap-marked"
+        ]
+      }
+    }
+  ],
+  "blind": []
+}

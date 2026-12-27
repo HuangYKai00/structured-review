@@ -1,0 +1,40 @@
+{
+  "version": "2.1.3",
+  "sha256": "12d6ba9124195cf58f5c87acabce4ebe0f7cf48ed0e4917855f19cfd12fd0958",
+  "ledger": {
+    "printproof": {
+      "show": [
+        2508,
+        "c8bdecaaac37ba2d80314d811c267d9fe725f324e20aab0bcefeb956b0571e7a"
+      ],
+      "summary": [
+        143,
+        "15948fe673366dadac1a6030494bb53a151fff1598b8c9306604528b7f363133"
+      ],
+      "report": [
+        961,
+        "acb149db5f183b514066b91b7b441038a36640fa95e080391e8557210c4d02d5"
+      ],
+      "report --blocking": [
+        981,
+        "8321e09868a97132254dd95935ccf316b0524cac49a4980227b5740b9ac3584a"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        247,
+        "83407fee5acb48c13f314d1248d818fb7177053daa23dc3a7a0b9b3ad9189a19"
+      ],
+      "scan": [
+        87,
+        "de65c747c808bdbd442a489a38d1c428911bbf5c9a8646cad23ff523c5be2254"
+      ],
+      "issue": [
+        1004,
+        "f976b5e9a696fecc9ecc5be2066b710f90c1e703b1f4bb8a39ca6e222d7ceafd"
+      ]
+    }
+  }
+}

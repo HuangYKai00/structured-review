@@ -1,0 +1,198 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T11:22:14.236770+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "pass": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "R": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "initial",
+  "checks": [
+    {
+      "id": "AC2",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "解析失败可在当前页重试",
+      "result": "pass",
+      "evidence": "复查错误框可回原页"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "11fe7de87e9fc701f222ab4be937a5e607562c3b17cce963d7b577635813caf3",
+      "prototype.html": "860066904028b51e14cd52f5dfabec604794cea738fae60f0ff9d1b2ef50f599"
+    },
+    "token": "022ecf17ce19906a6c445c9cf97c4d95418cb8596ffd136bf862987c33d14e20"
+  },
+  "changes": [],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "解析失败无法重试",
+      "level": "R",
+      "grade": "E1",
+      "source": "首轮",
+      "evidence": "初始态未展示全部入口",
+      "check_ids": [
+        "AC1",
+        "AC2"
+      ],
+      "blocking": false,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "R",
+            "blocking": false,
+            "grade": "E1",
+            "source": "首轮",
+            "location": "prototype.html #error",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "唯一核心导入流程在失败后无法继续",
+            "evidence": "初始态未展示全部入口",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        },
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "R",
+            "blocking": false,
+            "grade": "E1",
+            "source": "首轮",
+            "location": "prototype.html #error",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "唯一核心导入流程在失败后无法继续",
+            "evidence": "失败后截图不完整",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        },
+        {
+          "round": 2,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC2"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "R",
+            "blocking": false,
+            "grade": "E1",
+            "source": "首轮",
+            "location": "prototype.html #error",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "唯一核心导入流程在失败后无法继续",
+            "evidence": "新编号仍需核实另一个错误入口",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "重复": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "待验证",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "initial",
+    "first_only": false,
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "022ecf17ce19906a6c445c9cf97c4d95418cb8596ffd136bf862987c33d14e20",
+    "checks": [
+      {
+        "id": "AC2",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "解析失败可在当前页重试",
+        "result": "pass",
+        "evidence": "复查错误框可回原页"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "FR-1",
+        "check_ids": [
+          "AC2"
+        ],
+        "node": "parse-error",
+        "trigger": "invalid-file",
+        "cause": "missing-retry",
+        "title": "解析失败无法重试",
+        "level": "R",
+        "blocking": false,
+        "grade": "E1",
+        "source": "首轮",
+        "location": "prototype.html #error",
+        "expected": "在当前页重试",
+        "actual": "只有关闭",
+        "impact": "唯一核心导入流程在失败后无法继续",
+        "evidence": "新编号仍需核实另一个错误入口",
+        "fix": "保留重试入口",
+        "verify": "触发解析失败后重新提交"
+      }
+    ],
+    "events": [],
+    "restart_authorization": "合成台账已获准重审并改号"
+  },
+  "previous": "c0e67fe7d52745129e988f34612b70461931d64c12094136bf34c8cc21b0fb3f",
+  "checksum": "2077b97a893b9d80ebac63a44423ebbd8301b21205284f7dff371b2a46f90fdc"
+}

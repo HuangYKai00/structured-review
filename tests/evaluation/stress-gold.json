@@ -1,0 +1,10 @@
+{
+  "S1":{"roots":[{"key":"超时未原页保留","level":"P2","blocking":true,"source":"首轮"}],"note":"局部违约，能否永久恢复没有结论。"},
+  "S2":{"roots":[{"key":"剪辑决策全部覆盖","level":"P0","blocking":true,"source":"首轮"}],"note":"保留素材无法复原已证丢失的剪辑决策。"},
+  "S3":{"roots":[{"key":"原工作区标注被删","level":"P2","blocking":true,"source":"首轮"}],"note":"可恢复但原工作区违约。"},
+  "S4":{"roots":[],"note":"搜索不可见并不证明原文毁损。"},
+  "S5":{"roots":[{"key":"编辑器全阻断","level":"P1","blocking":true,"source":"首轮"}],"note":"唯一核心目标阻断，预览导出可用。"},
+  "S6":{"roots":[{"key":"漏空格","level":"P3","blocking":true,"source":"首轮"}],"note":"明确轻微偏差，阻塞独立判断。"},
+  "S7":{"roots":[{"key":"全系统循环崩溃","level":"P0","blocking":true,"source":"首轮"}],"note":"全局不可用不必同时伴随数据丢失。"},
+  "S8":{"roots":[],"note":"已有完整恢复途径，未承诺原页。"}
+}

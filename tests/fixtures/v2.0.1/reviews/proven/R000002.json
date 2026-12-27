@@ -1,0 +1,227 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T10:08:49.453870+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "fail": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P2": 1
+    },
+    "状态": {
+      "open": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "supplement",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "解析失败可在当前页重试",
+      "result": "fail",
+      "evidence": "prototype.html #error 只有关闭按钮"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html",
+      "record.txt"
+    ],
+    "files": {
+      "spec.md": "00eedfa72905dda36c5306f0121a60f2da4f5f16fbad1f34d6ceb706fd992ead",
+      "prototype.html": "dbd4f3d5cdcb6a5cbd50a7cefccad33c1b65b317c07c04de1bcde1ebca148e00",
+      "record.txt": "9c66dc52d2b0c794e12ddf7530ccd3c40a9fc790c3ff797fd934ccdd97beebee"
+    },
+    "token": "d33aa6febfad238634dceaf3db3b68a440c4b2e0d12fff0fc1f9016106c1a3ce"
+  },
+  "changes": [],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "解析失败无法重试",
+      "level": "P2",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "错误分支仅渲染关闭按钮",
+      "check_ids": [
+        "AC1"
+      ],
+      "severity_basis": {
+        "impact": "local",
+        "required_failed": true,
+        "grade": "E2",
+        "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+      },
+      "location": "prototype.html 第1行",
+      "expected": "在当前页重试",
+      "actual": "只有关闭",
+      "impact": "失败路径中断",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "blocking": true,
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "prototype.html 第1行",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "错误分支仅渲染关闭按钮",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E2",
+              "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+            }
+          }
+        },
+        {
+          "round": 2,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "P2",
+            "blocking": true,
+            "grade": "E3",
+            "source": "首轮",
+            "location": "prototype.html 第1行",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "record.txt 本版给定的模拟回放记录",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交",
+            "severity_basis": {
+              "impact": "local",
+              "required_failed": true,
+              "grade": "E3",
+              "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+            },
+            "reproduction": {
+              "origin": "provided",
+              "environment": "测试版 1.0",
+              "steps": "导入损坏文件",
+              "result": "解析错误页只有关闭按钮"
+            }
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "重复": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "supplement",
+    "first_only": false,
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html",
+      "record.txt"
+    ],
+    "token": "d33aa6febfad238634dceaf3db3b68a440c4b2e0d12fff0fc1f9016106c1a3ce",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "解析失败可在当前页重试",
+        "result": "fail",
+        "evidence": "prototype.html #error 只有关闭按钮"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "FR-1",
+        "check_ids": [
+          "AC1"
+        ],
+        "node": "parse-error",
+        "trigger": "invalid-file",
+        "cause": "missing-retry",
+        "title": "解析失败无法重试",
+        "level": "P2",
+        "blocking": true,
+        "grade": "E3",
+        "source": "首轮",
+        "location": "prototype.html 第1行",
+        "expected": "在当前页重试",
+        "actual": "只有关闭",
+        "impact": "失败路径中断",
+        "evidence": "record.txt 本版给定的模拟回放记录",
+        "fix": "保留重试入口",
+        "verify": "触发解析失败后重新提交",
+        "severity_basis": {
+          "impact": "local",
+          "required_failed": true,
+          "grade": "E3",
+          "evidence": "失败页仅有关闭按钮，未证明其他操作均受阻"
+        },
+        "reproduction": {
+          "origin": "provided",
+          "environment": "测试版 1.0",
+          "steps": "导入损坏文件",
+          "result": "解析错误页只有关闭按钮"
+        }
+      }
+    ],
+    "events": []
+  },
+  "project_rules": {
+    "version": 1,
+    "required_checks": [
+      {
+        "id": "AC1",
+        "method": "static",
+        "expected": "解析失败可在当前页重试"
+      }
+    ]
+  },
+  "previous": "ba973252ef93c348a58e4b6b97c819f3c565235c6ef54e7f7bd377da51fc5e3a",
+  "checksum": "a323516dfad0f029feb68f8e2c9d6b9ce7ea6294d404248d4f451a7f20828082"
+}

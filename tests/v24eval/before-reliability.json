@@ -1,0 +1,20 @@
+{
+  "version": "2.3.0",
+  "tests": 20,
+  "failures": {
+    "test_reliability24.Evidence24.test_default_observed": "KeyError: 'observed'",
+    "test_reliability24.Evidence24.test_copy_failure": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_copy_issue": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_late_reopen": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_misclassification (origin='漏检')": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_misclassification (origin='回归')": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_misclassification (origin='复发')": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_misclassification (origin='待定')": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_misclassification (origin='需求变化')": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_old_pass": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_old_pass_whitespace": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_self_reference": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_swap": "AssertionError: ValueError not raised",
+    "test_reliability24.Evidence24.test_unknown": "AssertionError: [] is not None"
+  }
+}

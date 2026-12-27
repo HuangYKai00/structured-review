@@ -1,0 +1,56 @@
+{
+  "version": "2.2.0",
+  "sha256": "45a7f1e40c01d6aaa48bd2ad3b31ed8d846eecb25443c7d71a52e412af9fc339",
+  "ledger": {
+    "sourceprint": {
+      "show": [
+        2523,
+        "7ec9738f16326c737410a7d3d32850c7f426c9c8d9e7353a740f758346693593"
+      ],
+      "summary": [
+        143,
+        "15948fe673366dadac1a6030494bb53a151fff1598b8c9306604528b7f363133"
+      ],
+      "report": [
+        959,
+        "49a13a30afa71c62e3b4066f48a0d1c3e6e0c214af5b49afa7fe9275da741608"
+      ],
+      "report --blocking": [
+        979,
+        "0c2c7d90734f4c4679e4c56784d668b501001b47e1ca984142e7bd138c28d07b"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        247,
+        "83407fee5acb48c13f314d1248d818fb7177053daa23dc3a7a0b9b3ad9189a19"
+      ],
+      "scan": [
+        94,
+        "eff08b64d1e2efb1c0306733b4197539209a45b3225cc3d4ee595e8f2c85ab18"
+      ],
+      "issue": [
+        1003,
+        "ac46939569efbaeadfde87160d9cbed0373c09507953a9c2ad080fb117d73496"
+      ]
+    }
+  },
+  "extra": {
+    "sourceprint": {
+      "receipt": [
+        84,
+        "1a2d967c768316f76fac8ecfeb2eb76c0036287b613c5a075ff1251ede75f526"
+      ],
+      "receipt --since 1": [
+        151,
+        "d664061bfe720d6ab0327f99e280e8fce9730d427222c2bce695bd75dc8e41e7"
+      ],
+      "receipt --since 2": [
+        92,
+        "205f7697b968123a3240028604d26ae52a0129285ae8dde6446067a5747e4bf2"
+      ]
+    }
+  }
+}

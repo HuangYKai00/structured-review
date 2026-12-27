@@ -1,0 +1,1285 @@
+{
+  "standard": {
+    "01": {
+      "summary": {
+        "total_edges": 6,
+        "covered_edges": 6,
+        "reachable_variants": 10,
+        "covered_variants": 10,
+        "path_count": 5,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e6"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e3",
+            "e5",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V004",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e3",
+            "e6"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V005",
+          "edges": [
+            "e1",
+            "e3",
+            "e6"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    "02": {
+      "summary": {
+        "total_edges": 6,
+        "covered_edges": 5,
+        "reachable_variants": 5,
+        "covered_variants": 5,
+        "path_count": 2,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e5"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [
+        {
+          "id": "e6",
+          "code": "guard",
+          "reason": "已到达起点，但所有可达取值均不满足守卫"
+        }
+      ],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    "03": {
+      "summary": {
+        "total_edges": 6,
+        "covered_edges": 5,
+        "reachable_variants": 7,
+        "covered_variants": 7,
+        "path_count": 3,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e2",
+            "e6"
+          ],
+          "end": "办结",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e3",
+            "e6"
+          ],
+          "end": "办结",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e2",
+            "e6"
+          ],
+          "end": "办结",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [
+        {
+          "id": "e5",
+          "code": "guard",
+          "reason": "已到达起点，但所有可达取值均不满足守卫"
+        }
+      ],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ]
+    },
+    "04": {
+      "summary": {
+        "total_edges": 6,
+        "covered_edges": 6,
+        "reachable_variants": 6,
+        "covered_variants": 6,
+        "path_count": 3,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e3",
+            "e6"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    "05": {
+      "summary": {
+        "total_edges": 7,
+        "covered_edges": 7,
+        "reachable_variants": 8,
+        "covered_variants": 8,
+        "path_count": 3,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e2",
+            "e6"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e3",
+            "e7"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e6"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    "06": {
+      "summary": {
+        "total_edges": 8,
+        "covered_edges": 7,
+        "reachable_variants": 8,
+        "covered_variants": 8,
+        "path_count": 3,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e5",
+            "e8"
+          ],
+          "end": "退出",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e6",
+            "e3"
+          ],
+          "end": "退出",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e8"
+          ],
+          "end": "退出",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [
+        {
+          "id": "e7",
+          "code": "guard",
+          "reason": "已到达起点，但所有可达取值均不满足守卫"
+        }
+      ],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e8"
+      ]
+    },
+    "07": {
+      "summary": {
+        "total_edges": 7,
+        "covered_edges": 7,
+        "reachable_variants": 12,
+        "covered_variants": 12,
+        "path_count": 2,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e2",
+            "e5",
+            "e6",
+            "e1",
+            "e3",
+            "e5",
+            "e7",
+            "e1",
+            "e2",
+            "e4"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e5"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e2",
+            "e4"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    "08": {
+      "summary": {
+        "total_edges": 6,
+        "covered_edges": 6,
+        "reachable_variants": 6,
+        "covered_variants": 6,
+        "path_count": 2,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e1",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e3",
+            "e6",
+            "e5",
+            "e1",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3",
+            "e6"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    "09": {
+      "summary": {
+        "total_edges": 7,
+        "covered_edges": 7,
+        "reachable_variants": 12,
+        "covered_variants": 12,
+        "path_count": 5,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e5",
+            "e6",
+            "e3"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e7",
+            "e2",
+            "e3"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e5",
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        },
+        {
+          "id": "V004",
+          "edges": [
+            "e1",
+            "e2",
+            "e3"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V005",
+          "edges": [
+            "e1",
+            "e2",
+            "e4",
+            "e5",
+            "e6",
+            "e4",
+            "e5",
+            "e6",
+            "e3"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e4"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    "10": {
+      "summary": {
+        "total_edges": 7,
+        "covered_edges": 6,
+        "reachable_variants": 6,
+        "covered_variants": 6,
+        "path_count": 2,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e6",
+            "e7"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e2"
+          ],
+          "end": "结束",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [
+        {
+          "id": "e5",
+          "code": "guard",
+          "reason": "已到达起点，但所有可达取值均不满足守卫"
+        }
+      ],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ]
+    },
+    "11": {
+      "summary": {
+        "total_edges": 8,
+        "covered_edges": 8,
+        "reachable_variants": 12,
+        "covered_variants": 12,
+        "path_count": 6,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e2",
+            "e3",
+            "e5",
+            "e1",
+            "e6",
+            "e7"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e8"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e2",
+            "e3",
+            "e4"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V004",
+          "edges": [
+            "e1",
+            "e2",
+            "e3",
+            "e5",
+            "e1",
+            "e8"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V005",
+          "edges": [
+            "e1",
+            "e2",
+            "e3",
+            "e5",
+            "e1",
+            "e6",
+            "e5",
+            "e1",
+            "e8"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        },
+        {
+          "id": "V006",
+          "edges": [
+            "e1",
+            "e2",
+            "e3",
+            "e7"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    },
+    "12": {
+      "summary": {
+        "total_edges": 8,
+        "covered_edges": 8,
+        "reachable_variants": 12,
+        "covered_variants": 12,
+        "path_count": 5,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 32,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V002",
+          "edges": [
+            "e1",
+            "e3",
+            "e8",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V003",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e7"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V004",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e1",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        },
+        {
+          "id": "V005",
+          "edges": [
+            "e1",
+            "e3",
+            "e4",
+            "e5",
+            "e6",
+            "e3",
+            "e4",
+            "e1",
+            "e2"
+          ],
+          "end": "完成",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "e3"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    }
+  },
+  "focus": {
+    "straight": {
+      "summary": {
+        "total_edges": 1,
+        "covered_edges": 1,
+        "reachable_variants": 1,
+        "covered_variants": 1,
+        "path_count": 1,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 1,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "hit",
+            "finish"
+          ],
+          "end": "Z",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": []
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "hit"
+      ]
+    },
+    "retry": {
+      "summary": {
+        "total_edges": 1,
+        "covered_edges": 1,
+        "reachable_variants": 2,
+        "covered_variants": 2,
+        "path_count": 1,
+        "executed": false,
+        "uncovered_requirements": [],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 1,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [
+        {
+          "id": "V001",
+          "edges": [
+            "p0",
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p5",
+            "p6",
+            "hit",
+            "error",
+            "reset",
+            "hit",
+            "finish"
+          ],
+          "end": "Z",
+          "terminal": true,
+          "assumptions": {},
+          "requirements": [
+            "R1"
+          ],
+          "failures": [
+            "error"
+          ]
+        }
+      ],
+      "uncovered": [],
+      "covered": [
+        "hit"
+      ]
+    },
+    "blocked": {
+      "summary": {
+        "total_edges": 1,
+        "covered_edges": 0,
+        "reachable_variants": 0,
+        "covered_variants": 0,
+        "path_count": 0,
+        "executed": false,
+        "uncovered_requirements": [
+          "R1"
+        ],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 12,
+        "max_paths": 1,
+        "time_ms": 1000
+      },
+      "stopped": [],
+      "paths": [],
+      "uncovered": [
+        {
+          "id": "hit",
+          "code": "guard",
+          "reason": "已到达起点，但所有可达取值均不满足守卫"
+        }
+      ],
+      "covered": []
+    },
+    "short": {
+      "summary": {
+        "total_edges": 1,
+        "covered_edges": 0,
+        "reachable_variants": 0,
+        "covered_variants": 0,
+        "path_count": 0,
+        "executed": false,
+        "uncovered_requirements": [
+          "R1"
+        ],
+        "note": "仅生成验证计划。变体按搜索范围内的前置赋值和边计。未实测，不改变台账裁决。"
+      },
+      "limits": {
+        "max_steps": 7,
+        "max_paths": 1,
+        "time_ms": 1000
+      },
+      "stopped": [
+        "max_steps"
+      ],
+      "paths": [],
+      "uncovered": [
+        {
+          "id": "hit",
+          "code": "max_steps",
+          "reason": "受单条路径步数限制，不能判定更长路径"
+        }
+      ],
+      "covered": []
+    }
+  }
+}

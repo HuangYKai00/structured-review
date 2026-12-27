@@ -1,0 +1,85 @@
+{
+  "queries": {
+    "legacy": {
+      "show": 1893,
+      "receipt": 83,
+      "summary": 147
+    },
+    "stopped": {
+      "show": 1338,
+      "receipt": 79,
+      "summary": 143
+    },
+    "mixed": {
+      "show": 2276,
+      "receipt": 97,
+      "summary": 163
+    },
+    "retry": {
+      "show": 1418,
+      "receipt": 80,
+      "summary": 144
+    },
+    "archive": {
+      "show": 1382,
+      "receipt": 73,
+      "summary": 131
+    },
+    "calibrated": {
+      "show": 1629,
+      "receipt": 81,
+      "summary": 144
+    },
+    "restored": {
+      "show": 1568,
+      "receipt": 74,
+      "summary": 131
+    },
+    "proven": {
+      "show": 2039,
+      "receipt": 82,
+      "summary": 134
+    },
+    "trace": {
+      "show": 1625,
+      "receipt": 81,
+      "summary": 138
+    },
+    "linked": {
+      "show": 1763,
+      "receipt": 76,
+      "summary": 129
+    },
+    "deferred": {
+      "show": 1395,
+      "receipt": 79,
+      "summary": 131
+    },
+    "blocked": {
+      "show": 1447,
+      "receipt": 80,
+      "summary": 136
+    },
+    "cancelled": {
+      "show": 2644,
+      "receipt": 87,
+      "summary": 133
+    },
+    "printproof": {
+      "show": 2508,
+      "receipt": 84,
+      "summary": 143
+    },
+    "large": {
+      "show": 24240,
+      "receipt": 486,
+      "summary": 347
+    }
+  },
+  "writes": {
+    "preview": 24155,
+    "short_preview": 486,
+    "record": 24240,
+    "short_record": 486
+  }
+}

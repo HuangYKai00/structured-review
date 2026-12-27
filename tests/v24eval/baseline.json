@@ -1,0 +1,57 @@
+{
+  "version": "2.3.0",
+  "count": 61,
+  "sha256": "db7ab1fcaa0b26e0cc6d0fdb13e572dc58b2a1b379a1a2ab22d7bda8c1f73011",
+  "ledger": {
+    "latepass": {
+      "issue": [
+        495,
+        "f6cda096ac28de6f9cf5ff6ef84df08158c6e9e0fbbe8755e2b0d4d40ef980ed"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "report": [
+        445,
+        "787c3a98d3e107ca310a5560243c29a8bfd5b3701fb33f5aef7c2123cc0387f8"
+      ],
+      "report --blocking": [
+        455,
+        "dcd5385875812711bbb62256ea9492fd5e1ea8a7ea773bf8dc367a18979da776"
+      ],
+      "retrospective": [
+        223,
+        "825200f7dfe6a2f44812f8acdda5b94da171c6bb19616c737219a07d03c66631"
+      ],
+      "scan": [
+        79,
+        "0bbbcc4e1eda04804405737a4140d73a32e49ca1c55eee017394260d1ea07cd8"
+      ],
+      "show": [
+        1319,
+        "830cbe4cbf63ecb1365bdf77a9d05a541a45c993b343ca815b3f2c1779147204"
+      ],
+      "summary": [
+        141,
+        "db10c517293e261af4df07e1a11ceade72a83bde9cf6b67e7d1392b1b7e149b9"
+      ]
+    }
+  },
+  "extra": {
+    "latepass": {
+      "receipt": [
+        82,
+        "4fc6b45f072c3a9bbbef0407649588f15c9783f879a17865de7f7f6af98db1cc"
+      ],
+      "receipt --since 1": [
+        151,
+        "77f3be4f3a8a3c2fc2e32ffb15f0fe00199d7895939e4949b28ff003aad4507a"
+      ],
+      "receipt --since 2": [
+        90,
+        "c835c82255f57e831e160e326e881a2a0ce207da037efc7871220308ff2db8b5"
+      ]
+    }
+  }
+}

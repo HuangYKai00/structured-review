@@ -1,0 +1,1435 @@
+{
+  "summary": {
+    "functions": 232,
+    "max": 10,
+    "mean": 5.405,
+    "p95": 10,
+    "over_10": 0
+  },
+  "sources": {
+    "history_events.py": "d13504a6a0e588788554cc47031604d31aab8af9fc4c17f6a95ea231eb035d25",
+    "history_patterns.py": "b03325e0db2c84eae0115d5fee06c9efacbc57003b92f69b43373e08947494d9",
+    "insights.py": "e32482a51bd892ded7d989625c9e95e154a2b6a5693e181cfcbadd5e6682018d",
+    "ledger.py": "c28f15732bee3a7da57892796d0f55997f3c8cd9f0e9436ae8c45e454eaa3b95",
+    "lifecycle.py": "59d715c9610803ebbf09498e8c7477419192717d2e3df5984c8756b1dd88c83b",
+    "model.py": "8fff53e834c0132472a63607a342ad778ffd552dada15cb30cdd3f29210f023f",
+    "model_pack.py": "3c63feb673f4e30fa49277686866895039d07955435afbe731ded278060f0908",
+    "model_schema.py": "c3589c2992c9382773f79dbeec65f63bc580ad03ef5fc5a2a530c2b41fa38ea8",
+    "path_brief.py": "17e3fa8786d21ddb8a9bccc48677e11309af216569e76525693f44f7d20b5123",
+    "path_pack.py": "597bbd644a746f0be267e8b5e31d55fd37188dd25155b6e4094d7ab8a1a6bbd8",
+    "path_pairs.py": "96d608c4fbe26e765d5dab3dac2ccec4ed4e416186ce1f1faca66929b514fd33",
+    "path_result.py": "bcd56d8cc30e4eddd22caa7fe8fa31a05a838720832ff30b1385296ce58817c2",
+    "path_search.py": "e5c6d289f3704c5af5e0635f22e59cbb955896c5ea48c771a171d68bfe8ccca0",
+    "path_selection.py": "2f63fbd1c63a323dec3abf2d92cdbf675939c42a332cdb2216f9fcbf88378520",
+    "path_target.py": "086014f859de3c5cf832023dd9b02f0f6e9973b36ff37bb28735b72f52ee8f1d",
+    "paths.py": "e0c44e91c790f0de07f7c6b35c9c527a310dae2480ef0090024494a45847da85",
+    "project_rules.py": "58a887d01a7a1494e3f57b2058125173925883538708200b9322f8d3cd460e13",
+    "queries.py": "5e63fca32e1a2660b5b3d886806b783f13c8f61338878e397eb094e18281ffd5",
+    "receipt.py": "a1c40374d58dd33c2e5e0371c16f039208647e5a84070bad534658ae5f129bb4",
+    "report.py": "940e662953a720f22141ba295c9a82dd8a569a561cf52e257300e2da9d5dac4d",
+    "retrospective.py": "44617c35d593fd4f83ddeaf229af2166b5048865d7b86581c0acc09b7a0bc402",
+    "review.py": "ffab28460964a05f2496d9e87dfc54eb29ca9480fe5753b2e0da8713f27b1bc2",
+    "review_args.py": "e57207f2ce8ee51d34abb606679d759823d75c921e29c9b16353dad4f63d2ea0",
+    "round_checks.py": "0bec1174e55de37aff1159f35f2d30e7bbee2ef7591022c75969bb44394de2f7",
+    "severity.py": "ed50dfb67f3d8d3f63cc63ccdac4e6340154393d72caa570d571e08c97970739",
+    "snapshot.py": "e5d586ee4d21bffe89c3c72b3d02111b8be2e4816c172472a22e11f2bc268510",
+    "source_model.py": "ba9fa9a63fa7a7c42273a355cc19573dde45178dda1377619a5866491e099c9b",
+    "validate.py": "54c51c9c685efe73ecc11d7885f5d333e7730c1936130fe4ce21ff42ba2686b8",
+    "verdict.py": "ae180ee0678e0759c6c79da38a6be5b66890a580c1ceb28bae4604a63acf0e84",
+    "visuals.py": "ac01500586fc10e0f3d4c98762ad9a2ca7a34e0655d2b4857fd6eba83868673d"
+  },
+  "functions": [
+    {
+      "file": "history_patterns.py",
+      "line": 10,
+      "name": "_identified",
+      "complexity": 10
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 33,
+      "name": "_events",
+      "complexity": 10
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 143,
+      "name": "transition",
+      "complexity": 10
+    },
+    {
+      "file": "model.py",
+      "line": 55,
+      "name": "_read_rows",
+      "complexity": 10
+    },
+    {
+      "file": "path_pack.py",
+      "line": 21,
+      "name": "pack_paths",
+      "complexity": 10
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 50,
+      "name": "_choose",
+      "complexity": 10
+    },
+    {
+      "file": "paths.py",
+      "line": 25,
+      "name": "_walk",
+      "complexity": 10
+    },
+    {
+      "file": "project_rules.py",
+      "line": 80,
+      "name": "_check_conflicts",
+      "complexity": 10
+    },
+    {
+      "file": "project_rules.py",
+      "line": 99,
+      "name": "compare_rules",
+      "complexity": 10
+    },
+    {
+      "file": "queries.py",
+      "line": 25,
+      "name": "conditions",
+      "complexity": 10
+    },
+    {
+      "file": "retrospective.py",
+      "line": 33,
+      "name": "_required",
+      "complexity": 10
+    },
+    {
+      "file": "retrospective.py",
+      "line": 112,
+      "name": "observe",
+      "complexity": 10
+    },
+    {
+      "file": "review.py",
+      "line": 45,
+      "name": "read_history",
+      "complexity": 10
+    },
+    {
+      "file": "source_model.py",
+      "line": 27,
+      "name": "parse_source",
+      "complexity": 10
+    },
+    {
+      "file": "history_events.py",
+      "line": 97,
+      "name": "_trace",
+      "complexity": 9
+    },
+    {
+      "file": "history_events.py",
+      "line": 120,
+      "name": "_identity_gaps",
+      "complexity": 9
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 70,
+      "name": "_trace",
+      "complexity": 9
+    },
+    {
+      "file": "insights.py",
+      "line": 88,
+      "name": "_affected_paths",
+      "complexity": 9
+    },
+    {
+      "file": "ledger.py",
+      "line": 23,
+      "name": "merge_findings",
+      "complexity": 9
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 21,
+      "name": "check_event",
+      "complexity": 9
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 162,
+      "name": "apply_events",
+      "complexity": 9
+    },
+    {
+      "file": "path_pack.py",
+      "line": 62,
+      "name": "_coverage",
+      "complexity": 9
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 21,
+      "name": "_pairs",
+      "complexity": 9
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 82,
+      "name": "_report",
+      "complexity": 9
+    },
+    {
+      "file": "path_search.py",
+      "line": 43,
+      "name": "corridor",
+      "complexity": 9
+    },
+    {
+      "file": "path_target.py",
+      "line": 6,
+      "name": "route",
+      "complexity": 9
+    },
+    {
+      "file": "paths.py",
+      "line": 12,
+      "name": "_options",
+      "complexity": 9
+    },
+    {
+      "file": "report.py",
+      "line": 29,
+      "name": "event_lines",
+      "complexity": 9
+    },
+    {
+      "file": "retrospective.py",
+      "line": 12,
+      "name": "_stop_ok",
+      "complexity": 9
+    },
+    {
+      "file": "retrospective.py",
+      "line": 128,
+      "name": "retrospective",
+      "complexity": 9
+    },
+    {
+      "file": "review.py",
+      "line": 155,
+      "name": "plan_view",
+      "complexity": 9
+    },
+    {
+      "file": "review_args.py",
+      "line": 10,
+      "name": "check_output_options",
+      "complexity": 9
+    },
+    {
+      "file": "review_args.py",
+      "line": 33,
+      "name": "parse_args",
+      "complexity": 9
+    },
+    {
+      "file": "round_checks.py",
+      "line": 137,
+      "name": "check_reuse",
+      "complexity": 9
+    },
+    {
+      "file": "validate.py",
+      "line": 22,
+      "name": "check_links",
+      "complexity": 9
+    },
+    {
+      "file": "verdict.py",
+      "line": 6,
+      "name": "issue_effect",
+      "complexity": 9
+    },
+    {
+      "file": "verdict.py",
+      "line": 21,
+      "name": "_unblocked_verdict",
+      "complexity": 9
+    },
+    {
+      "file": "history_events.py",
+      "line": 34,
+      "name": "history_conflicts",
+      "complexity": 8
+    },
+    {
+      "file": "history_events.py",
+      "line": 68,
+      "name": "_steps",
+      "complexity": 8
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 105,
+      "name": "_groups",
+      "complexity": 8
+    },
+    {
+      "file": "insights.py",
+      "line": 30,
+      "name": "_dependencies",
+      "complexity": 8
+    },
+    {
+      "file": "ledger.py",
+      "line": 56,
+      "name": "check_risk_links",
+      "complexity": 8
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 85,
+      "name": "repair_event",
+      "complexity": 8
+    },
+    {
+      "file": "model.py",
+      "line": 91,
+      "name": "parse_model",
+      "complexity": 8
+    },
+    {
+      "file": "model_pack.py",
+      "line": 11,
+      "name": "_row",
+      "complexity": 8
+    },
+    {
+      "file": "path_search.py",
+      "line": 128,
+      "name": "_Search.exits",
+      "complexity": 8
+    },
+    {
+      "file": "path_selection.py",
+      "line": 7,
+      "name": "_choose",
+      "complexity": 8
+    },
+    {
+      "file": "path_target.py",
+      "line": 33,
+      "name": "target_paths",
+      "complexity": 8
+    },
+    {
+      "file": "receipt.py",
+      "line": 76,
+      "name": "Receipt.view",
+      "complexity": 8
+    },
+    {
+      "file": "report.py",
+      "line": 9,
+      "name": "issue_lines",
+      "complexity": 8
+    },
+    {
+      "file": "report.py",
+      "line": 71,
+      "name": "render",
+      "complexity": 8
+    },
+    {
+      "file": "retrospective.py",
+      "line": 78,
+      "name": "_metrics",
+      "complexity": 8
+    },
+    {
+      "file": "review.py",
+      "line": 187,
+      "name": "_scan",
+      "complexity": 8
+    },
+    {
+      "file": "review.py",
+      "line": 229,
+      "name": "main",
+      "complexity": 8
+    },
+    {
+      "file": "review_args.py",
+      "line": 23,
+      "name": "path_options",
+      "complexity": 8
+    },
+    {
+      "file": "severity.py",
+      "line": 42,
+      "name": "classify",
+      "complexity": 8
+    },
+    {
+      "file": "source_model.py",
+      "line": 15,
+      "name": "_edge",
+      "complexity": 8
+    },
+    {
+      "file": "history_events.py",
+      "line": 47,
+      "name": "_event",
+      "complexity": 7
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 92,
+      "name": "_references",
+      "complexity": 7
+    },
+    {
+      "file": "insights.py",
+      "line": 58,
+      "name": "_affected_edges",
+      "complexity": 7
+    },
+    {
+      "file": "insights.py",
+      "line": 106,
+      "name": "impact",
+      "complexity": 7
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 126,
+      "name": "reopen",
+      "complexity": 7
+    },
+    {
+      "file": "model.py",
+      "line": 104,
+      "name": "missing_mappings",
+      "complexity": 7
+    },
+    {
+      "file": "path_brief.py",
+      "line": 9,
+      "name": "path_view",
+      "complexity": 7
+    },
+    {
+      "file": "path_brief.py",
+      "line": 22,
+      "name": "brief_paths",
+      "complexity": 7
+    },
+    {
+      "file": "path_pack.py",
+      "line": 11,
+      "name": "_extras",
+      "complexity": 7
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 100,
+      "name": "plan_pairs",
+      "complexity": 7
+    },
+    {
+      "file": "path_result.py",
+      "line": 15,
+      "name": "_describe",
+      "complexity": 7
+    },
+    {
+      "file": "path_result.py",
+      "line": 33,
+      "name": "_gap_reason",
+      "complexity": 7
+    },
+    {
+      "file": "path_search.py",
+      "line": 114,
+      "name": "_Search.walk",
+      "complexity": 7
+    },
+    {
+      "file": "path_selection.py",
+      "line": 38,
+      "name": "_variants",
+      "complexity": 7
+    },
+    {
+      "file": "paths.py",
+      "line": 49,
+      "name": "compact_paths",
+      "complexity": 7
+    },
+    {
+      "file": "project_rules.py",
+      "line": 34,
+      "name": "_validate",
+      "complexity": 7
+    },
+    {
+      "file": "project_rules.py",
+      "line": 65,
+      "name": "path_conflicts",
+      "complexity": 7
+    },
+    {
+      "file": "queries.py",
+      "line": 104,
+      "name": "_sparse_view",
+      "complexity": 7
+    },
+    {
+      "file": "queries.py",
+      "line": 118,
+      "name": "read_latest",
+      "complexity": 7
+    },
+    {
+      "file": "receipt.py",
+      "line": 15,
+      "name": "_signals",
+      "complexity": 7
+    },
+    {
+      "file": "receipt.py",
+      "line": 25,
+      "name": "_mark_unknown",
+      "complexity": 7
+    },
+    {
+      "file": "retrospective.py",
+      "line": 54,
+      "name": "_issue_fields",
+      "complexity": 7
+    },
+    {
+      "file": "review.py",
+      "line": 210,
+      "name": "run",
+      "complexity": 7
+    },
+    {
+      "file": "round_checks.py",
+      "line": 31,
+      "name": "check_round",
+      "complexity": 7
+    },
+    {
+      "file": "round_checks.py",
+      "line": 83,
+      "name": "compare_matrix",
+      "complexity": 7
+    },
+    {
+      "file": "snapshot.py",
+      "line": 51,
+      "name": "snapshot.visit",
+      "complexity": 7
+    },
+    {
+      "file": "validate.py",
+      "line": 14,
+      "name": "check_blocking",
+      "complexity": 7
+    },
+    {
+      "file": "validate.py",
+      "line": 55,
+      "name": "validate_finding",
+      "complexity": 7
+    },
+    {
+      "file": "verdict.py",
+      "line": 33,
+      "name": "verdict",
+      "complexity": 7
+    },
+    {
+      "file": "visuals.py",
+      "line": 27,
+      "name": "_unreachable",
+      "complexity": 7
+    },
+    {
+      "file": "visuals.py",
+      "line": 82,
+      "name": "flow",
+      "complexity": 7
+    },
+    {
+      "file": "history_events.py",
+      "line": 24,
+      "name": "_continues",
+      "complexity": 6
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 52,
+      "name": "check_risk_change",
+      "complexity": 6
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 75,
+      "name": "_linked_failures",
+      "complexity": 6
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 106,
+      "name": "history_evidence",
+      "complexity": 6
+    },
+    {
+      "file": "model.py",
+      "line": 112,
+      "name": "graph_view",
+      "complexity": 6
+    },
+    {
+      "file": "model_schema.py",
+      "line": 42,
+      "name": "transition",
+      "complexity": 6
+    },
+    {
+      "file": "model_schema.py",
+      "line": 63,
+      "name": "normalize",
+      "complexity": 6
+    },
+    {
+      "file": "path_brief.py",
+      "line": 32,
+      "name": "restore_brief",
+      "complexity": 6
+    },
+    {
+      "file": "path_search.py",
+      "line": 79,
+      "name": "_Search._index",
+      "complexity": 6
+    },
+    {
+      "file": "path_search.py",
+      "line": 152,
+      "name": "_Search.candidates",
+      "complexity": 6
+    },
+    {
+      "file": "path_search.py",
+      "line": 163,
+      "name": "_Search.frontier",
+      "complexity": 6
+    },
+    {
+      "file": "queries.py",
+      "line": 54,
+      "name": "pending",
+      "complexity": 6
+    },
+    {
+      "file": "receipt.py",
+      "line": 62,
+      "name": "Receipt.append",
+      "complexity": 6
+    },
+    {
+      "file": "review.py",
+      "line": 127,
+      "name": "rules_or_grade",
+      "complexity": 6
+    },
+    {
+      "file": "review.py",
+      "line": 139,
+      "name": "history_view",
+      "complexity": 6
+    },
+    {
+      "file": "round_checks.py",
+      "line": 50,
+      "name": "_check_method",
+      "complexity": 6
+    },
+    {
+      "file": "round_checks.py",
+      "line": 67,
+      "name": "check_matrix",
+      "complexity": 6
+    },
+    {
+      "file": "round_checks.py",
+      "line": 99,
+      "name": "_same_pass",
+      "complexity": 6
+    },
+    {
+      "file": "round_checks.py",
+      "line": 106,
+      "name": "_check_reused",
+      "complexity": 6
+    },
+    {
+      "file": "round_checks.py",
+      "line": 124,
+      "name": "ProofIndex.add",
+      "complexity": 6
+    },
+    {
+      "file": "snapshot.py",
+      "line": 46,
+      "name": "snapshot",
+      "complexity": 6
+    },
+    {
+      "file": "visuals.py",
+      "line": 54,
+      "name": "_diagram",
+      "complexity": 6
+    },
+    {
+      "file": "visuals.py",
+      "line": 67,
+      "name": "_draw_edges",
+      "complexity": 6
+    },
+    {
+      "file": "history_events.py",
+      "line": 87,
+      "name": "_matches",
+      "complexity": 5
+    },
+    {
+      "file": "history_events.py",
+      "line": 131,
+      "name": "issue_gaps",
+      "complexity": 5
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 58,
+      "name": "_miss",
+      "complexity": 5
+    },
+    {
+      "file": "insights.py",
+      "line": 50,
+      "name": "_dependency_gaps",
+      "complexity": 5
+    },
+    {
+      "file": "ledger.py",
+      "line": 13,
+      "name": "merge_observation",
+      "complexity": 5
+    },
+    {
+      "file": "ledger.py",
+      "line": 66,
+      "name": "advance",
+      "complexity": 5
+    },
+    {
+      "file": "model.py",
+      "line": 47,
+      "name": "_table_lines",
+      "complexity": 5
+    },
+    {
+      "file": "model.py",
+      "line": 81,
+      "name": "table",
+      "complexity": 5
+    },
+    {
+      "file": "model_pack.py",
+      "line": 41,
+      "name": "unpack_model",
+      "complexity": 5
+    },
+    {
+      "file": "model_schema.py",
+      "line": 23,
+      "name": "flags",
+      "complexity": 5
+    },
+    {
+      "file": "path_result.py",
+      "line": 64,
+      "name": "_stops",
+      "complexity": 5
+    },
+    {
+      "file": "path_result.py",
+      "line": 73,
+      "name": "coverage_summary",
+      "complexity": 5
+    },
+    {
+      "file": "path_result.py",
+      "line": 80,
+      "name": "_result",
+      "complexity": 5
+    },
+    {
+      "file": "path_search.py",
+      "line": 30,
+      "name": "_reachable",
+      "complexity": 5
+    },
+    {
+      "file": "queries.py",
+      "line": 81,
+      "name": "_issue",
+      "complexity": 5
+    },
+    {
+      "file": "receipt.py",
+      "line": 8,
+      "name": "_rows",
+      "complexity": 5
+    },
+    {
+      "file": "report.py",
+      "line": 47,
+      "name": "proof_lines",
+      "complexity": 5
+    },
+    {
+      "file": "retrospective.py",
+      "line": 24,
+      "name": "_snapshot_ok",
+      "complexity": 5
+    },
+    {
+      "file": "review.py",
+      "line": 106,
+      "name": "new_round",
+      "complexity": 5
+    },
+    {
+      "file": "review.py",
+      "line": 172,
+      "name": "_case_folder",
+      "complexity": 5
+    },
+    {
+      "file": "severity.py",
+      "line": 14,
+      "name": "check_reproduction",
+      "complexity": 5
+    },
+    {
+      "file": "severity.py",
+      "line": 27,
+      "name": "_check_facts",
+      "complexity": 5
+    },
+    {
+      "file": "snapshot.py",
+      "line": 34,
+      "name": "local",
+      "complexity": 5
+    },
+    {
+      "file": "validate.py",
+      "line": 43,
+      "name": "_check_basis",
+      "complexity": 5
+    },
+    {
+      "file": "validate.py",
+      "line": 74,
+      "name": "current_fields",
+      "complexity": 5
+    },
+    {
+      "file": "visuals.py",
+      "line": 100,
+      "name": "html_report",
+      "complexity": 5
+    },
+    {
+      "file": "history_events.py",
+      "line": 30,
+      "name": "_identified",
+      "complexity": 4
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 118,
+      "name": "patterns",
+      "complexity": 4
+    },
+    {
+      "file": "insights.py",
+      "line": 9,
+      "name": "_propagate",
+      "complexity": 4
+    },
+    {
+      "file": "insights.py",
+      "line": 77,
+      "name": "impact_scope",
+      "complexity": 4
+    },
+    {
+      "file": "ledger.py",
+      "line": 50,
+      "name": "statistics",
+      "complexity": 4
+    },
+    {
+      "file": "model.py",
+      "line": 34,
+      "name": "table_edge",
+      "complexity": 4
+    },
+    {
+      "file": "model_pack.py",
+      "line": 22,
+      "name": "_pack",
+      "complexity": 4
+    },
+    {
+      "file": "model_pack.py",
+      "line": 34,
+      "name": "_edge",
+      "complexity": 4
+    },
+    {
+      "file": "model_schema.py",
+      "line": 8,
+      "name": "name",
+      "complexity": 4
+    },
+    {
+      "file": "path_pack.py",
+      "line": 54,
+      "name": "_paths",
+      "complexity": 4
+    },
+    {
+      "file": "path_pack.py",
+      "line": 72,
+      "name": "_restore",
+      "complexity": 4
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 10,
+      "name": "_witness",
+      "complexity": 4
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 73,
+      "name": "_details",
+      "complexity": 4
+    },
+    {
+      "file": "path_result.py",
+      "line": 47,
+      "name": "_gaps",
+      "complexity": 4
+    },
+    {
+      "file": "path_result.py",
+      "line": 56,
+      "name": "_limits",
+      "complexity": 4
+    },
+    {
+      "file": "path_search.py",
+      "line": 9,
+      "name": "_bits",
+      "complexity": 4
+    },
+    {
+      "file": "path_search.py",
+      "line": 91,
+      "name": "_Search._moves",
+      "complexity": 4
+    },
+    {
+      "file": "path_search.py",
+      "line": 100,
+      "name": "_Search._advance",
+      "complexity": 4
+    },
+    {
+      "file": "project_rules.py",
+      "line": 12,
+      "name": "_parts",
+      "complexity": 4
+    },
+    {
+      "file": "project_rules.py",
+      "line": 21,
+      "name": "_validate_conditions",
+      "complexity": 4
+    },
+    {
+      "file": "queries.py",
+      "line": 44,
+      "name": "needs_verification",
+      "complexity": 4
+    },
+    {
+      "file": "queries.py",
+      "line": 63,
+      "name": "changes",
+      "complexity": 4
+    },
+    {
+      "file": "queries.py",
+      "line": 92,
+      "name": "query",
+      "complexity": 4
+    },
+    {
+      "file": "report.py",
+      "line": 63,
+      "name": "check_rows",
+      "complexity": 4
+    },
+    {
+      "file": "retrospective.py",
+      "line": 29,
+      "name": "_links_ok",
+      "complexity": 4
+    },
+    {
+      "file": "retrospective.py",
+      "line": 74,
+      "name": "_counts_ok",
+      "complexity": 4
+    },
+    {
+      "file": "retrospective.py",
+      "line": 98,
+      "name": "audit_round",
+      "complexity": 4
+    },
+    {
+      "file": "review.py",
+      "line": 29,
+      "name": "_validate",
+      "complexity": 4
+    },
+    {
+      "file": "review.py",
+      "line": 36,
+      "name": "_append_history",
+      "complexity": 4
+    },
+    {
+      "file": "round_checks.py",
+      "line": 18,
+      "name": "_check_cycle",
+      "complexity": 4
+    },
+    {
+      "file": "visuals.py",
+      "line": 17,
+      "name": "_add",
+      "complexity": 4
+    },
+    {
+      "file": "history_events.py",
+      "line": 14,
+      "name": "issues",
+      "complexity": 3
+    },
+    {
+      "file": "history_events.py",
+      "line": 19,
+      "name": "round_events",
+      "complexity": 3
+    },
+    {
+      "file": "history_patterns.py",
+      "line": 52,
+      "name": "_reference",
+      "complexity": 3
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 63,
+      "name": "reclassify",
+      "complexity": 3
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 119,
+      "name": "_finding_evidence",
+      "complexity": 3
+    },
+    {
+      "file": "lifecycle.py",
+      "line": 187,
+      "name": "_stop",
+      "complexity": 3
+    },
+    {
+      "file": "model.py",
+      "line": 9,
+      "name": "parts",
+      "complexity": 3
+    },
+    {
+      "file": "model.py",
+      "line": 13,
+      "name": "assignment",
+      "complexity": 3
+    },
+    {
+      "file": "model_schema.py",
+      "line": 14,
+      "name": "names",
+      "complexity": 3
+    },
+    {
+      "file": "model_schema.py",
+      "line": 32,
+      "name": "dependencies",
+      "complexity": 3
+    },
+    {
+      "file": "path_pack.py",
+      "line": 17,
+      "name": "_details",
+      "complexity": 3
+    },
+    {
+      "file": "path_pack.py",
+      "line": 40,
+      "name": "_replay",
+      "complexity": 3
+    },
+    {
+      "file": "path_pack.py",
+      "line": 85,
+      "name": "unpack_paths",
+      "complexity": 3
+    },
+    {
+      "file": "path_search.py",
+      "line": 73,
+      "name": "_Search.expired",
+      "complexity": 3
+    },
+    {
+      "file": "path_search.py",
+      "line": 145,
+      "name": "_Search.candidate",
+      "complexity": 3
+    },
+    {
+      "file": "path_selection.py",
+      "line": 30,
+      "name": "_record_variants",
+      "complexity": 3
+    },
+    {
+      "file": "path_target.py",
+      "line": 22,
+      "name": "_projection",
+      "complexity": 3
+    },
+    {
+      "file": "paths.py",
+      "line": 35,
+      "name": "generate_paths",
+      "complexity": 3
+    },
+    {
+      "file": "project_rules.py",
+      "line": 50,
+      "name": "load_rules",
+      "complexity": 3
+    },
+    {
+      "file": "queries.py",
+      "line": 12,
+      "name": "pick",
+      "complexity": 3
+    },
+    {
+      "file": "queries.py",
+      "line": 71,
+      "name": "issues",
+      "complexity": 3
+    },
+    {
+      "file": "queries.py",
+      "line": 73,
+      "name": "issues.matches",
+      "complexity": 3
+    },
+    {
+      "file": "receipt.py",
+      "line": 32,
+      "name": "_changed",
+      "complexity": 3
+    },
+    {
+      "file": "receipt.py",
+      "line": 39,
+      "name": "_delta",
+      "complexity": 3
+    },
+    {
+      "file": "review.py",
+      "line": 199,
+      "name": "_round_view",
+      "complexity": 3
+    },
+    {
+      "file": "snapshot.py",
+      "line": 74,
+      "name": "diff",
+      "complexity": 3
+    },
+    {
+      "file": "verdict.py",
+      "line": 29,
+      "name": "required_ids",
+      "complexity": 3
+    },
+    {
+      "file": "visuals.py",
+      "line": 46,
+      "name": "_label.safe",
+      "complexity": 3
+    },
+    {
+      "file": "history_events.py",
+      "line": 10,
+      "name": "strings",
+      "complexity": 2
+    },
+    {
+      "file": "insights.py",
+      "line": 22,
+      "name": "_chain",
+      "complexity": 2
+    },
+    {
+      "file": "model.py",
+      "line": 25,
+      "name": "columns",
+      "complexity": 2
+    },
+    {
+      "file": "path_search.py",
+      "line": 21,
+      "name": "_successor",
+      "complexity": 2
+    },
+    {
+      "file": "path_search.py",
+      "line": 59,
+      "name": "_Search.__init__",
+      "complexity": 2
+    },
+    {
+      "file": "path_selection.py",
+      "line": 54,
+      "name": "select_paths",
+      "complexity": 2
+    },
+    {
+      "file": "queries.py",
+      "line": 20,
+      "name": "effects",
+      "complexity": 2
+    },
+    {
+      "file": "report.py",
+      "line": 54,
+      "name": "check_evidence",
+      "complexity": 2
+    },
+    {
+      "file": "review.py",
+      "line": 68,
+      "name": "save",
+      "complexity": 2
+    },
+    {
+      "file": "review.py",
+      "line": 94,
+      "name": "read_input",
+      "complexity": 2
+    },
+    {
+      "file": "round_checks.py",
+      "line": 8,
+      "name": "nonempty",
+      "complexity": 2
+    },
+    {
+      "file": "round_checks.py",
+      "line": 12,
+      "name": "fields",
+      "complexity": 2
+    },
+    {
+      "file": "round_checks.py",
+      "line": 118,
+      "name": "ProofIndex.__init__",
+      "complexity": 2
+    },
+    {
+      "file": "snapshot.py",
+      "line": 8,
+      "name": "require",
+      "complexity": 2
+    },
+    {
+      "file": "snapshot.py",
+      "line": 13,
+      "name": "unique",
+      "complexity": 2
+    },
+    {
+      "file": "validate.py",
+      "line": 38,
+      "name": "fingerprint",
+      "complexity": 2
+    },
+    {
+      "file": "visuals.py",
+      "line": 13,
+      "name": "_text",
+      "complexity": 2
+    },
+    {
+      "file": "visuals.py",
+      "line": 77,
+      "name": "_cell",
+      "complexity": 2
+    },
+    {
+      "file": "model.py",
+      "line": 29,
+      "name": "_required",
+      "complexity": 1
+    },
+    {
+      "file": "model_pack.py",
+      "line": 30,
+      "name": "pack_model",
+      "complexity": 1
+    },
+    {
+      "file": "path_pairs.py",
+      "line": 45,
+      "name": "_score",
+      "complexity": 1
+    },
+    {
+      "file": "queries.py",
+      "line": 16,
+      "name": "header",
+      "complexity": 1
+    },
+    {
+      "file": "queries.py",
+      "line": 37,
+      "name": "summary",
+      "complexity": 1
+    },
+    {
+      "file": "queries.py",
+      "line": 49,
+      "name": "brief",
+      "complexity": 1
+    },
+    {
+      "file": "receipt.py",
+      "line": 53,
+      "name": "Receipt.__init__",
+      "complexity": 1
+    },
+    {
+      "file": "report.py",
+      "line": 5,
+      "name": "dump",
+      "complexity": 1
+    },
+    {
+      "file": "report.py",
+      "line": 59,
+      "name": "method_label",
+      "complexity": 1
+    },
+    {
+      "file": "retrospective.py",
+      "line": 107,
+      "name": "missing_fields",
+      "complexity": 1
+    },
+    {
+      "file": "review.py",
+      "line": 90,
+      "name": "check_conflicts",
+      "complexity": 1
+    },
+    {
+      "file": "review.py",
+      "line": 102,
+      "name": "request_data",
+      "complexity": 1
+    },
+    {
+      "file": "round_checks.py",
+      "line": 95,
+      "name": "evidence_key",
+      "complexity": 1
+    },
+    {
+      "file": "snapshot.py",
+      "line": 21,
+      "name": "parse_input",
+      "complexity": 1
+    },
+    {
+      "file": "snapshot.py",
+      "line": 23,
+      "name": "parse_input.invalid",
+      "complexity": 1
+    },
+    {
+      "file": "snapshot.py",
+      "line": 29,
+      "name": "digest",
+      "complexity": 1
+    },
+    {
+      "file": "snapshot.py",
+      "line": 40,
+      "name": "local.<lambda@69>",
+      "complexity": 1
+    },
+    {
+      "file": "visuals.py",
+      "line": 44,
+      "name": "_label",
+      "complexity": 1
+    }
+  ]
+}

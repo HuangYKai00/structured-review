@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FLsqVgexr5B2Aci/dXj/6D3SpzTQwgsjC9arAKy7tuQ='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>审查记录</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f8;color:#182940;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:1100px;margin:auto;padding:28px 24px 60px}
+header,nav,.heading,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.heading{justify-content:space-between}
+header{border-bottom:1px solid #cfd8e3;padding-bottom:20px;letter-spacing:.12em;font-weight:700}
+header span{color:#0b7668}
+nav{margin:20px 0}
+label,.note,dt,small{font-size:13px;color:#53637b}
+button,select{font:inherit;font-size:14px;background:white;border:1px solid #b7c5d5;color:#1a354c;padding:7px 11px;border-radius:6px;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:#007267}
+:focus-visible{outline:3px solid #2265c8;outline-offset:2px}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,4vw,34px);line-height:1.35;margin:6px 0 14px}
+h2{font-size:19px}
+.heading{margin:28px 0 12px}
+article,.panel{background:white;border:1px solid #d8e1eb;border-radius:10px;overflow:hidden}
+article{padding:24px;border-top:4px solid #0b7668}
+article p{margin-top:6px}
+strong{font-size:19px}
+summary{cursor:pointer;padding:15px 18px}
+summary:hover{background:#f3f8fb}
+summary.line:before{content:"＋";color:#0b7668;font-weight:700}
+details[open]>summary.line:before{content:"−"}
+details+details{border-top:1px solid #e1e7ef}
+summary b{flex:1;min-width:125px}
+.tag{background:#edf2f8;border-radius:5px;padding:2px 8px;font-size:13px;color:#334b67}
+.bad{background:#ffeae8;color:#9f3027}.ok{background:#def6ee;color:#066654}.wait{background:#fff1d4;color:#875303}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;min-width:680px}
+td,th{padding:12px 16px;vertical-align:top;border-bottom:1px solid #e1e7ef;min-width:100px}
+th{background:#eaf0f6;font-size:13px;color:#44546c}
+tr:last-child td{border:0}td .tag{display:inline-block}
+td small{display:block}
+dl{display:grid;grid-template-columns:110px 1fr;margin:0;padding:12px 22px;background:#f8fafc;gap:6px}
+dd{margin:0;white-space:pre-wrap}
+pre{padding:15px;margin:0;overflow:auto;background:#f3f7fa}
+.pad{padding:14px 18px}
+.edge{border-bottom:1px solid #e1e7ef}
+footer{margin-top:26px}
+@media(max-width:600px){main{padding:16px 12px}article{padding:17px}summary{padding:12px}
+dl{grid-template-columns:78px 1fr;padding:10px}.line{gap:6px}label{max-width:100%}}
+@media print{body{background:white}button{display:none}main{padding:0}table{min-width:0}td,th{padding:4px;min-width:0}}
+</style>
+<main>
+<header><span>结构化审查</span><label>记录轮次　<select id="revision"></select></label></header>
+<noscript>请启用本地 JavaScript 查看报告，或使用 report 命令读取 Markdown。</noscript>
+<article id="overview"></article>
+<div class="heading"><h2>问题台账</h2><span class="note" id="count" role="status"></span></div>
+<nav aria-label="筛选问题">
+<label>状态　<select id="state"></select></label>
+<label>等级　<select id="level"></select></label>
+<button id="clear">清除筛选</button>
+</nav>
+<div class="panel" id="issues"></div>
+<div class="heading"><h2>验收条件</h2><span id="checkCount" class="note"></span></div>
+<div class="panel scroll" id="checks" tabindex="0" aria-label="验收条件表"></div>
+<div class="heading"><h2>流程核对</h2></div>
+<div id="flow" class="panel"></div>
+<footer class="note">本地离线快照 · 结论沿用原记录。筛选仅影响问题列表，未记录的信息不会推定为通过。</footer>
+</main>
+<script type="application/json" id="data">{"rounds":[{"revision":1,"phase":"initial","standalone_acceptance":false,"verdict":"不通过","scope":"文件导入原型","basis":"需求文档 FR-1，原型 v1","stop":[],"time":"2026-12-27T08:04:52.323242+00:00","changes":["prototype.html","spec.md"],"checks":[{"id":"AC1","required":true,"method":"static","observed":"static","expected":"解析失败可在当前页重试","result":"fail","evidence":"prototype.html #error 只有关闭按钮"},{"id":"AC2","required":true,"expected":"窗口焦点恢复","method":"foreground","result":"pending","evidence":"未执行前台测试"}],"issues":[{"requirement":"FR-1","node":"parse-error","trigger":"invalid-file","cause":"missing-retry","title":"解析失败无法重试","level":"P1","grade":"E2","source":"首轮","evidence":"错误分支仅渲染关闭按钮","check_ids":["AC1"],"location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","fix":"保留重试入口","verify":"触发解析失败后重新提交","blocking":true,"id":"F-001","state":"open","failures":0,"fingerprint":"8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54","history":[{"round":1,"observation":{"requirement":"FR-1","check_ids":["AC1"],"node":"parse-error","trigger":"invalid-file","cause":"missing-retry","title":"解析失败无法重试","level":"P1","blocking":true,"grade":"E2","source":"首轮","location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","evidence":"错误分支仅渲染关闭按钮","fix":"保留重试入口","verify":"触发解析失败后重新提交"}}],"first":1},{"requirement":"FR-1","node":"focus","trigger":"invalid-file","cause":"focus-risk","title":"焦点恢复待核实","level":"R","grade":"E1","source":"首轮","evidence":"未获前台授权","check_ids":["AC2"],"blocking":false,"id":"F-002","state":"open","failures":0,"fingerprint":"50bc3f4ea75a44a8cf89acd42a8ad1da23f682d4901dfeabb0b5c9b88a2ad173","history":[{"round":1,"observation":{"requirement":"FR-1","check_ids":["AC2"],"node":"focus","trigger":"invalid-file","cause":"focus-risk","title":"焦点恢复待核实","level":"R","blocking":false,"grade":"E1","source":"首轮","location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","evidence":"未获前台授权","fix":"保留重试入口","verify":"触发解析失败后重新提交"}}],"first":1},{"requirement":"FR-1","node":"parse-error","trigger":"invalid-file","cause":"add-shortcut","title":"建议快捷键","level":"S","grade":"E2","source":"建议","evidence":"错误分支仅渲染关闭按钮","check_ids":[],"id":"F-003","state":"open","failures":0,"fingerprint":"a2afe4954aae483e120255145a0518e4b186ab2ab393226f59d570f9008b56f7","history":[{"round":1,"observation":{"requirement":"FR-1","check_ids":[],"node":"parse-error","trigger":"invalid-file","cause":"add-shortcut","title":"建议快捷键","level":"S","blocking":false,"grade":"E2","source":"建议","location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","evidence":"错误分支仅渲染关闭按钮","fix":"保留重试入口","verify":"触发解析失败后重新提交"}}],"first":1}]},{"revision":2,"phase":"supplement","standalone_acceptance":false,"verdict":"不通过","scope":"文件导入原型","basis":"需求文档 FR-1，原型 v1","stop":[],"time":"2026-12-27T08:04:52.473016+00:00","changes":["prototype.html"],"checks":[{"id":"AC1","required":true,"method":"static","expected":"解析失败可在当前页重试","result":"pending","evidence":"待重新核实新版本"},{"id":"AC2","required":true,"expected":"窗口焦点恢复","method":"foreground","result":"pending","evidence":"未执行前台测试"}],"issues":[{"requirement":"FR-1","node":"parse-error","trigger":"invalid-file","cause":"missing-retry","title":"解析失败无法重试","level":"P1","grade":"E2","source":"首轮","evidence":"错误分支仅渲染关闭按钮","check_ids":["AC1"],"location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","fix":"保留重试入口","verify":"触发解析失败后重新提交","blocking":true,"id":"F-001","state":"verifying","failures":0,"fingerprint":"8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54","history":[{"round":1,"observation":{"requirement":"FR-1","check_ids":["AC1"],"node":"parse-error","trigger":"invalid-file","cause":"missing-retry","title":"解析失败无法重试","level":"P1","blocking":true,"grade":"E2","source":"首轮","location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","evidence":"错误分支仅渲染关闭按钮","fix":"保留重试入口","verify":"触发解析失败后重新提交"}},{"id":"F-001","action":"fixed","evidence":"补丁补充重试入口","attempt":1,"round":2}],"first":1},{"requirement":"FR-1","node":"focus","trigger":"invalid-file","cause":"focus-risk","title":"焦点恢复待核实","level":"R","grade":"E1","source":"首轮","evidence":"未获前台授权","check_ids":["AC2"],"blocking":false,"id":"F-002","state":"open","failures":0,"fingerprint":"50bc3f4ea75a44a8cf89acd42a8ad1da23f682d4901dfeabb0b5c9b88a2ad173","history":[{"round":1,"observation":{"requirement":"FR-1","check_ids":["AC2"],"node":"focus","trigger":"invalid-file","cause":"focus-risk","title":"焦点恢复待核实","level":"R","blocking":false,"grade":"E1","source":"首轮","location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","evidence":"未获前台授权","fix":"保留重试入口","verify":"触发解析失败后重新提交"}}],"first":1},{"requirement":"FR-1","node":"parse-error","trigger":"invalid-file","cause":"add-shortcut","title":"建议快捷键","level":"S","grade":"E2","source":"建议","evidence":"错误分支仅渲染关闭按钮","check_ids":[],"id":"F-003","state":"rejected","failures":0,"fingerprint":"a2afe4954aae483e120255145a0518e4b186ab2ab393226f59d570f9008b56f7","history":[{"round":1,"observation":{"requirement":"FR-1","check_ids":[],"node":"parse-error","trigger":"invalid-file","cause":"add-shortcut","title":"建议快捷键","level":"S","blocking":false,"grade":"E2","source":"建议","location":"prototype.html #error","expected":"在当前页重试","actual":"只有关闭","impact":"失败路径中断","evidence":"错误分支仅渲染关闭按钮","fix":"保留重试入口","verify":"触发解析失败后重新提交"}},{"id":"F-003","action":"reject","decision":"不在需求内","evidence":"用户明确拒绝","round":2}],"first":1}]}],"graph":{"model":{"start":"选择文件","states":["选择文件","解析失败","导入完成","等待人工处理"],"edges":[{"from":"选择文件","to":"解析失败","action":"解析异常","failure":true,"evidence":"合成示例 FR-1"},{"from":"解析失败","to":"选择文件","action":"重试"},{"from":"选择文件","to":"导入完成","action":"解析成功"}]},"unreachable":["等待人工处理"],"source":"flowchart LR\n  S0[\"入口 · 选择文件\"]\n  S1[\"解析失败\"]\n  S2[\"导入完成\"]\n  S3[\"不可达 · 等待人工处理\"]\n  style S3 fill:#eef0f4,stroke:#687386,stroke-dasharray:4 3\n  S0 --\u003e|\"失败 · 解析异常\"| S1\n  S1 --\u003e|\"缺证据 · 重试\"| S0\n  S0 --\u003e|\"缺证据 · 解析成功\"| S2\n  linkStyle 0 stroke:#bf4037,stroke-width:2px\n  linkStyle 1 stroke:#a26601,stroke-width:2px\n  linkStyle 2 stroke:#a26601,stroke-width:2px"}}</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const {rounds, graph} = JSON.parse(byId("data").textContent);
+const missing = "未记录";
+const list = x => Array.isArray(x) ? x : [];
+const display = x => x == null || x === "" ? missing : typeof x === "boolean" ? (x ? "是" : "否") : String(x);
+const labels = new Map(Object.entries({
+  open:"开放",verifying:"待验证修复",accepted:"已接受",rejected:"已驳回",closed:"已关闭",deferred:"已延期",
+  pass:"通过",pending:"待验证",fail:"失败",excluded:"已排除",static:"静态材料",runtime:"运行实测",foreground:"真实前台",
+  initial:"首审",supplement:"补证",regression:"复审",acceptance:"验收",fixed:"提交修复",failed:"修复失败",
+  verified:"验证关闭",reject:"驳回",accept:"接受",defer:"延期",reopen:"重开",reclassify:"重分类"
+}));
+const label = x => labels.get(x) ?? display(x);
+function el(tag,text,cls){
+  const node = document.createElement(tag);
+  if(cls) node.className = cls;
+  if(arguments.length > 1) node.textContent = display(text);
+  return node;
+}
+function tone(v){
+  if(["不通过","失败","P0","P1"].includes(v)) return "bad";
+  if(["通过","已关闭"].includes(v)) return "ok";
+  return "wait";
+}
+function badge(v, style=""){return el("span",v,"tag "+style)}
+function panel(row){
+  const phase = row.standalone_acceptance ? "独立验收" : label(row.phase);
+  const bar = el("div"); bar.className="heading"; bar.style.marginTop=0;
+  bar.append(el("strong",row.verdict,tone(row.verdict)),el("small",phase+" · "+display(row.time)));
+  const info = byId("overview");
+  info.replaceChildren(bar,el("h1",row.scope),el("p","依据　"+display(row.basis)));
+  for(const [name,values] of [[row.revision===1?"基准":"变更",row.changes],["停止原因",row.stop]]){
+    if(list(values).length) info.append(el("p",name+"　"+values.join("、"),"note"));
+  }
+}
+function issue(i){
+  const card=el("details"), head=el("summary"), fields=el("dl");
+  head.className="line";
+  head.append(el("small",i.id),badge(display(i.level),tone(i.level)),el("b",i.title),badge(label(i.state)),el("small",i.grade));
+  function field(name,value){fields.append(el("dt",name),el("dd",value))}
+  field("阻塞标记",i.blocking);
+  if(i.severity_basis){
+    const b=i.severity_basis;
+    const impact={loss:"不可逆数据丢失",outage:"系统整体不可用",core:"核心操作受阻",local:"局部违约",minor:"轻微偏差",unknown:"待核实"};
+    field("定级依据", [impact[b.impact] || "未记录",b.evidence].filter(Boolean).join(" · "));
+    field("必要项失败", b.required_failed);
+  }
+  field("关联条件",list(i.check_ids).join("、"));
+  for(const [key,name] of Object.entries({source:"来源",requirement:"需求",node:"节点",location:"位置",trigger:"触发",
+    cause:"根因",expected:"预期",actual:"实际",impact:"影响",evidence:"初始或重分类证据",fix:"修复方向",verify:"复验方式"})){
+    if(i[key]!=null || key==="evidence") field(name,i[key]);
+  }
+  for(const h of list(i.history)){
+    const title="第 "+display(h.round)+" 轮 · "+(h.action?label(h.action):"观察")+
+      (h.attempt?" · 第 "+h.attempt+" 次修复":"");
+    field(title,h.observation?.evidence ?? h.evidence);
+    if(h.decision || h.reason) field("裁决与理由",[h.decision,h.reason].filter(Boolean).join(" · "));
+  }
+  card.append(head,fields);
+  return card;
+}
+function renderIssues(){
+  const entries=list(current().issues);
+  const matches=entries.filter(i=>["state","level"].every(key=>!byId(key).value||display(i[key])===byId(key).value));
+  byId("count").textContent="显示 "+matches.length+" / "+entries.length+" 项";
+  const box=byId("issues");
+  box.replaceChildren();
+  for(const item of matches) box.append(issue(item));
+  if(!matches.length) box.append(el("p",entries.length?"没有符合筛选条件的问题":current().issues?"本轮未记录问题":"未记录问题列表","pad"));
+}
+function checks(items){
+  const table=el("table"), title=el("tr");
+  for(const text of ["条件","预期","要求 / 实际","结果","证据"]) title.append(el("th",text));
+  table.append(title);
+  for(const c of list(items)){
+    const tr=el("tr"), id=el("td",c.id), method=el("td",label(c.method)+" / "+label(c.observed));
+    const evidence=el("td",c.evidence), result=el("td");
+    id.append(el("small",c.required===true?"必要":c.required===false?"可选":missing));
+    method.append(el("small","环境　"+display(c.environment)));
+    if(c.rechecked) evidence.append(el("small","重验　"+c.rechecked));
+    result.append(badge(label(c.result),tone(label(c.result))));
+    tr.append(id,el("td",c.expected),method,result,evidence);
+    table.append(tr);
+  }
+  byId("checks").replaceChildren(list(items).length?table:el("p","未记录条件","pad"));
+  byId("checkCount").textContent="共 "+list(items).length+" 项";
+}
+function renderGraph(){
+  const box=byId("flow");
+  if(!graph){box.append(el("p","未提供状态模型，保留上方条件表。","pad"));return}
+  box.append(el("p","附加模型独立于历史轮次。入口　"+graph.model.start,"pad"));
+  if(graph.unreachable.length) box.append(el("p","不可达　"+graph.unreachable.join("、"),"pad wait"));
+  for(const e of graph.model.edges){
+    const line=el("div"); line.className="line pad edge";
+    line.append(el("b",e.from),badge(e.action),"→",el("b",e.to));
+    if(e.failure) line.append(badge("失败","bad"));
+    line.append(e.evidence?.trim()?el("small",e.evidence):badge("缺证据","wait"));
+    box.append(line);
+  }
+  const source=el("details");
+  source.append(el("summary","查看 Mermaid 源码"),el("pre",graph.source));
+  box.append(source);
+}
+const current=()=>rounds[byId("revision").selectedIndex];
+function render(){
+  for(const key of ["state","level"]){
+    const select=byId(key);
+    select.replaceChildren(new Option("全部",""));
+    const values=new Set(list(current().issues).map(i=>display(i[key])));
+    for(const v of [...values].sort()) select.add(new Option(label(v),v));
+  }
+  panel(current()); renderIssues(); checks(current().checks);
+}
+for(const row of rounds) byId("revision").add(new Option("第 "+display(row.revision)+" 轮",display(row.revision)));
+byId("revision").selectedIndex=rounds.length-1;
+byId("revision").onchange=render;
+byId("state").onchange=byId("level").onchange=renderIssues;
+byId("clear").onclick=()=>{byId("state").value=byId("level").value="";renderIssues()};
+render(); renderGraph();
+</script>
+</html>
+

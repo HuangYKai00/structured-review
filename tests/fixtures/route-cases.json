@@ -1,0 +1,163 @@
+[
+  {
+    "prompt": "仅检查这段需求和流程的矛盾，只做第一轮。",
+    "owner": "structured-review",
+    "cues": [
+      "软件需求",
+      "业务流程"
+    ],
+    "route": [
+      "需求",
+      "流程"
+    ],
+    "skip": [
+      "协议",
+      "回归清单",
+      "查询",
+      "字段",
+      "事件"
+    ]
+  },
+  {
+    "prompt": "深度复查原型导入流程上次的修改，可查历史但不要写入。",
+    "owner": "structured-review",
+    "cues": [
+      "原型",
+      "复核修复"
+    ],
+    "route": [
+      "原型",
+      "流程",
+      "回归清单",
+      "增量规则",
+      "协议",
+      "查询",
+      "停止条件"
+    ],
+    "skip": [
+      "字段",
+      "请求模板",
+      "事件",
+      "验收清单"
+    ]
+  },
+  {
+    "prompt": "没有历史，快速核对当前验收证据，不扩大范围。",
+    "owner": "structured-review",
+    "cues": [
+      "验收证据"
+    ],
+    "route": [
+      "验收清单",
+      "裁决"
+    ],
+    "skip": [
+      "协议",
+      "查询",
+      "回归清单",
+      "增量规则",
+      "字段",
+      "事件"
+    ]
+  },
+  {
+    "prompt": "标准复审实现，核对修复，授权记录验证事件。",
+    "owner": "structured-review",
+    "cues": [
+      "实现",
+      "回归"
+    ],
+    "route": [
+      "实现",
+      "回归清单",
+      "增量规则",
+      "查询",
+      "字段",
+      "请求模板",
+      "事件",
+      "停止条件"
+    ],
+    "skip": [
+      "协议",
+      "验收清单"
+    ]
+  },
+  {
+    "prompt": "只为文件导入编写测试用例。",
+    "owner": "test-scenarios",
+    "cues": [
+      "编写测试用例"
+    ]
+  },
+  {
+    "prompt": "给这个 SKILL.md 做八维评分。",
+    "owner": "skill-judge",
+    "cues": [
+      "Skill 评分"
+    ]
+  },
+  {
+    "prompt": "只做界面设计美化，调整配色。",
+    "owner": "design",
+    "cues": [
+      "设计美化"
+    ]
+  },
+  {
+    "prompt": "用 $speckit-analyze 交叉检查 spec、plan、tasks。",
+    "owner": "speckit-analyze",
+    "cues": [
+      "已指定其他专项技能"
+    ]
+  },
+  {
+    "prompt": "用 $web-design-guidelines 检查网页可访问性。",
+    "owner": "web-design-guidelines",
+    "cues": [
+      "已指定其他专项技能"
+    ]
+  },
+  {
+    "owner": "codebase-design",
+    "prompt": "仅做模块设计，列接口边界。",
+    "cues": [
+      "模块设计"
+    ]
+  },
+  {
+    "owner": "improve-codebase-architecture",
+    "prompt": "用 $improve-codebase-architecture 只读梳理依赖。",
+    "cues": [
+      "已指定其他专项技能"
+    ]
+  },
+  {
+    "owner": "tdd",
+    "prompt": "用 $tdd 按 Spec Kit 测试先行。",
+    "cues": [
+      "已指定其他专项技能"
+    ]
+  },
+  {
+    "owner": "handoff",
+    "prompt": "只生成下一轮交接说明。",
+    "cues": [
+      "交接"
+    ]
+  },
+  {
+    "owner": "structured-review",
+    "prompt": "$structured-review 只读生成业务流程验证路径，未执行不要判通过。",
+    "cues": [
+      "验证路径"
+    ],
+    "route": [
+      "流程",
+      "路径"
+    ],
+    "skip": [
+      "字段",
+      "事件"
+    ]
+  }
+]

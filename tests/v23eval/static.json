@@ -1,0 +1,255 @@
+{
+  "environment": {
+    "system": "Windows",
+    "node": "24.24.0",
+    "python": "3.13.0",
+    "skillscheck": "0.9.7",
+    "plugin_eval": "0.1.2",
+    "tiktoken": "0.14.0",
+    "coverage": "7.18.1",
+    "sha256": {
+      "architect": "b79e8e5b990d2d5636911b86066066c354ecebe9bfc0e83280c4b24489c016c5",
+      "judge_entry": "5f0fcceded416bf56cfbdc082777d66fc51726c38926fc072634b3b9f5341177",
+      "plugin_cli": "6013d9b280e3ca76de00f6269937650867d991ae6455fdd8d853b38c2382c563"
+    }
+  },
+  "thresholds": {
+    "goodMax": 1436,
+    "moderateMax": 14440,
+    "heavyMax": 33816
+  },
+  "runs": [
+    {
+      "version": "2.2.0",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 30
+      },
+      "plugin_eval": {
+        "score": 81,
+        "active": 424,
+        "deferred": 38633,
+        "max_estimate": 65,
+        "failed": 1,
+        "warnings": 1
+      },
+      "tests": null,
+      "sha256": "45a7f1e40c01d6aaa48bd2ad3b31ed8d846eecb25443c7d71a52e412af9fc339"
+    },
+    {
+      "version": "2.2.1",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 30
+      },
+      "plugin_eval": {
+        "score": 81,
+        "active": 424,
+        "deferred": 38791,
+        "max_estimate": 64,
+        "failed": 1,
+        "warnings": 1
+      },
+      "tests": 380,
+      "sha256": "9ac227fd202400ba11ffa9e9cb3edc2d2c2eb7259499c06b2e01b2d4e723d493"
+    },
+    {
+      "version": "2.2.2",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 30
+      },
+      "plugin_eval": {
+        "score": 91,
+        "active": 424,
+        "deferred": 32971,
+        "max_estimate": 68,
+        "failed": 0,
+        "warnings": 2
+      },
+      "tests": 382,
+      "sha256": "e1229b3fdce717c4b72f25bc547098ef3948789f37a939bbb37ccf62b5764dfe"
+    },
+    {
+      "version": "2.2.3",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 31
+      },
+      "plugin_eval": {
+        "score": 91,
+        "active": 426,
+        "deferred": 33582,
+        "max_estimate": 79,
+        "failed": 0,
+        "warnings": 2
+      },
+      "tests": 389,
+      "sha256": "217d7e13af14c795ae40aae0696ca4c11c3095da90d2fb1fc436d4ddc04a499e"
+    },
+    {
+      "version": "2.3.0-rc",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 31
+      },
+      "plugin_eval": {
+        "score": 91,
+        "active": 426,
+        "deferred": 33582,
+        "max_estimate": 79,
+        "failed": 0,
+        "warnings": 2
+      },
+      "tests": 389,
+      "sha256": "853af19e185a9cdb50fad8c9b96a26336d7408ac4940a065ef93a4dbdac6653e"
+    },
+    {
+      "version": "2.3.0-audit",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 31
+      },
+      "plugin_eval": {
+        "score": 91,
+        "active": 427,
+        "deferred": 33634,
+        "max_estimate": 79,
+        "failed": 0,
+        "warnings": 2
+      },
+      "tests": 394,
+      "sha256": "fea8e9ca6304e0405e5da9b1d659c9f80ed9562864a3a879a15b552a5d9560eb"
+    },
+    {
+      "version": "2.3.0",
+      "architect_exit": 0,
+      "skillscheck": {
+        "errors": 0,
+        "warnings": 0,
+        "info": 31
+      },
+      "plugin_eval": {
+        "score": 91,
+        "active": 427,
+        "deferred": 33769,
+        "max_estimate": 80,
+        "failed": 0,
+        "warnings": 2
+      },
+      "tests": 395,
+      "sha256": "db7ab1fcaa0b26e0cc6d0fdb13e572dc58b2a1b379a1a2ab22d7bda8c1f73011"
+    }
+  ],
+  "judges": {
+    "scope": "同三位独立 AI 的八维配对复评，按 D1 到 D8 顺序。定稿对变更部分重评。",
+    "before": [
+      [
+        18,
+        14,
+        14,
+        15,
+        14,
+        13,
+        10,
+        12
+      ],
+      [
+        18,
+        14,
+        14,
+        15,
+        15,
+        12,
+        10,
+        12
+      ],
+      [
+        18,
+        14,
+        14,
+        15,
+        14,
+        13,
+        10,
+        12
+      ]
+    ],
+    "candidate": [
+      [
+        19,
+        15,
+        14,
+        15,
+        13,
+        14,
+        10,
+        13
+      ],
+      [
+        18,
+        15,
+        14,
+        15,
+        14,
+        14,
+        10,
+        12
+      ],
+      [
+        19,
+        15,
+        14,
+        15,
+        13,
+        14,
+        10,
+        13
+      ]
+    ],
+    "after": [
+      [
+        19,
+        15,
+        15,
+        15,
+        14,
+        14,
+        10,
+        14
+      ],
+      [
+        19,
+        15,
+        15,
+        15,
+        15,
+        14,
+        10,
+        14
+      ],
+      [
+        19,
+        15,
+        15,
+        15,
+        15,
+        14,
+        10,
+        14
+      ]
+    ]
+  }
+}

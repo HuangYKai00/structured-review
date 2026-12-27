@@ -1,0 +1,185 @@
+{
+  "64": {
+    "view": "ABCF,ADEDF assumptions={\"V001\":{\"a\":true},\"V002\":{\"a\":false}}",
+    "packed": {
+      "model": "ec089e3cfd109de4",
+      "executed": false,
+      "paths": [
+        [
+          "A",
+          "B",
+          "C",
+          "F"
+        ],
+        [
+          "A",
+          "D",
+          "E",
+          "D",
+          "F"
+        ]
+      ],
+      "variants": [
+        7,
+        7
+      ],
+      "assumptions": {
+        "V001": {
+          "a": true
+        },
+        "V002": {
+          "a": false
+        }
+      },
+      "check": "6eaf9f5a1b6f8b94"
+    },
+    "model_hash": "2dab4562c35f4a4e178a5fd21a6bc9ec75a05fb9245385719b1dfe7eb2c7ef26"
+  },
+  "62": {
+    "view": "ABFG,ABCD,AEFG,ABCDB,ABCDBC partial_end={\"V002\":\"1\",\"V004\":\"2\",\"V005\":\"3\"}",
+    "packed": {
+      "model": "793020292cd1b848",
+      "executed": false,
+      "paths": [
+        [
+          "A",
+          "B",
+          "F",
+          "G"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "A",
+          "E",
+          "F",
+          "G"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "B"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "B",
+          "C"
+        ]
+      ],
+      "variants": [
+        9,
+        9
+      ],
+      "partial_end": {
+        "V002": "1",
+        "V004": "2",
+        "V005": "3"
+      },
+      "check": "02d16e57dfa57eb2"
+    },
+    "model_hash": "1748d19473554b2833da9802d0f1bdc61583676026b41c4e91fde439bf4b9363"
+  },
+  "63": {
+    "view": "ABCDEFGI,ABH,ABCDBCDEFGI",
+    "packed": {
+      "model": "04b10c4d376e2851",
+      "executed": false,
+      "paths": [
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I"
+        ],
+        [
+          "A",
+          "B",
+          "H"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "I"
+        ]
+      ],
+      "variants": [
+        12,
+        12
+      ],
+      "check": "2ee201b3a99ac5e8"
+    },
+    "model_hash": "3cef946c9c50270ee5dd51e731bfc844f97098628edd5d6ae44ea840231680f6"
+  },
+  "61": {
+    "view": "ABCDEFG,ABCDBFG,ABCDBCDBFG,ABFG",
+    "packed": {
+      "model": "119dfc69996d0373",
+      "executed": false,
+      "paths": [
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "B",
+          "F",
+          "G"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "B",
+          "C",
+          "D",
+          "B",
+          "F",
+          "G"
+        ],
+        [
+          "A",
+          "B",
+          "F",
+          "G"
+        ]
+      ],
+      "variants": [
+        11,
+        11
+      ],
+      "check": "8bfcb75bf287069f"
+    },
+    "model_hash": "99ed29b28e35e99fa2ac494427c8caaa67e6b6ceedce7c446aa248c951f1c56f"
+  }
+}

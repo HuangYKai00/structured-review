@@ -1,0 +1,352 @@
+{
+  "ledger": {
+    "stopped": {
+      "show": [
+        1338,
+        "f0d2e49fbcd11f1c42b9144dc2dcd4170bef27dd329bd8e01dfbf92836522103"
+      ],
+      "summary": [
+        143,
+        "234cc6ad252757a252e78b8ffefe972324c16c459341511b58f02965d0024838"
+      ],
+      "report": [
+        436,
+        "1e7fbd56d3a2d6e69edc24dec5e0a6c5ce58faa9efeded5eca0f733fb6722030"
+      ],
+      "report --blocking": [
+        446,
+        "4f13886f101840e587627fa1a512c77579fae2c174f8fd3c095c124e3f568204"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        194,
+        "93b674c06396323506638519057faeb3a5d09c4d1864f2181556b85201c70ed8"
+      ],
+      "scan": [
+        96,
+        "c0e963fcb80e6038e9b415c209e34055775492fba2cf0b0403f76ddef097f90c"
+      ],
+      "issue": [
+        475,
+        "09502f4314a55bfcd01e8e01993f72500de534525e7897486a6511c28b3130a0"
+      ]
+    },
+    "legacy": {
+      "show": [
+        1893,
+        "cc43363b90cab54ff703fee44ccba7b7bf3e5cf1df73e13a8e205812dce10257"
+      ],
+      "summary": [
+        147,
+        "b2e00c67910b076157fa20e821e900d0fba4e38f5b97a5f1de07e7270c09e43f"
+      ],
+      "report": [
+        717,
+        "de4e1323c3203ea7b08bfcba75f6bc2ae7f6ef141e0d1e51ff39beb8c5fc433b"
+      ],
+      "report --blocking": [
+        737,
+        "0ba8b175ab1b1347bfd2a345c0317da8ab5318063b6e723a9203672b781ecd5f"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        257,
+        "14b23b0d6268ee3fe25bd2c4f4f15f74dd44e70cc80b82dded1f873dd1cc4e3d"
+      ],
+      "scan": [
+        85,
+        "7fa37a1c39c82b573f3deb29b470b2898d715bfb58a19df01885888ac0473c30"
+      ],
+      "issue": [
+        511,
+        "603beacac7e29839c44c0e8daf2d242f49918da0745e2a701abf7d38e7aec3a4"
+      ]
+    },
+    "mixed": {
+      "show": [
+        2276,
+        "0444db8c6ff60d5c1b11b0e4db82202d8050e8710c610c044fd1869359694e3f"
+      ],
+      "summary": [
+        163,
+        "e54ffe783dba2947e9026040ef281bec385b53b72acda8054930876e3ff4af4c"
+      ],
+      "report": [
+        754,
+        "cc045df05277fdfba26da12d0285373304a05edbde62b0fb27e3e7e8a91c93d2"
+      ],
+      "report --blocking": [
+        785,
+        "646d767c38e5544c4f532e651b6c601de81c0f562e771083ba652f626494bc83"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        264,
+        "0b272dc7b63d14081daa3095e081bce8627812a2ec8a21eeb73608fcf41f5ae5"
+      ],
+      "scan": [
+        84,
+        "9148f7a1d1400e990c031e953cd307970c7fba823d71bb812a5c29ff01adbdb4"
+      ],
+      "issue": [
+        554,
+        "0f0dd6ca46f543fa2086ed9cae24665e312ea1228a313085f5fa673cd494e536"
+      ]
+    },
+    "retry": {
+      "show": [
+        1418,
+        "0a938c1c267546982a65c3269ea346f040e65e579b2fdc359e0abc4543b64d21"
+      ],
+      "summary": [
+        144,
+        "1acbc6176bf7473ecc44308c8b04fde568bfdf0f64001d874a067b27cbe25b80"
+      ],
+      "report": [
+        464,
+        "50e4080d46abdf0964fcce8654a3cc8cbc49010d83ff51b790675a1d0467164a"
+      ],
+      "report --blocking": [
+        474,
+        "1233db49ac58927e2ec387f9b636804ac5a68c26951af445451a757bcecbf00e"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        183,
+        "35f5cf36e16ebcad7c35b0f414c8b874d3c0366b9f4b657768a763bbeb812b8e"
+      ],
+      "scan": [
+        85,
+        "1a4646f9f58f2828a1dae2a6fb734357555458d40502e98a9694d2bdc7f32ee9"
+      ],
+      "issue": [
+        501,
+        "104c2b0843873f9a3e9cd3d8f0dd82eb92869eeda085345765c673154f47810a"
+      ]
+    },
+    "archive": {
+      "show": [
+        1382,
+        "0fe9f052779bfcc301e814a8299b593570e7e1331f9571d2b87a8c8a559e948b"
+      ],
+      "summary": [
+        131,
+        "31daef1579ab2a5d13fbb14c0cddb5e4f4146ccee1820452e1aae12895179f47"
+      ],
+      "report": [
+        505,
+        "50634853f3ce4fe646487873685708a9b5e19b9543f26d2149e84477b6b88feb"
+      ],
+      "report --blocking": [
+        515,
+        "b75e779242383696492f2b0b24ac161e2406323f712284f0ffa78c74de8312b7"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        239,
+        "34fb768b4514c0ea344a981aa29d43393e28578cefd17ff73a96ea4d881bf9b4"
+      ],
+      "scan": [
+        87,
+        "1f543b12c39a3f9e1564fa88a5cdd72d2e0c75b3ea714be9662421baafa89f36"
+      ],
+      "issue": [
+        599,
+        "2498d50add74449beaea1c9821f0dc8d67b22703320a6b9c55e38c6aac2b43be"
+      ]
+    },
+    "calibrated": {
+      "show": [
+        1629,
+        "36812ca14abcd1a871ff54871b9199f2f5d06b9910403aa74f22150fed3773fb"
+      ],
+      "summary": [
+        144,
+        "d0e796ddff7f52f807a5ff2beb18f6e5fcaddfb28d395d436dde241185f92c0c"
+      ],
+      "report": [
+        510,
+        "a730a1e89e918d6ba9c6c795ee1909df629856c201362e63acf9b2c30135bb29"
+      ],
+      "report --blocking": [
+        520,
+        "4260d26fd00893a30f8f5bb970ffee81ca9fbe4bf65b32601ccffc56c78e4869"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        183,
+        "35f5cf36e16ebcad7c35b0f414c8b874d3c0366b9f4b657768a763bbeb812b8e"
+      ],
+      "scan": [
+        85,
+        "1a4646f9f58f2828a1dae2a6fb734357555458d40502e98a9694d2bdc7f32ee9"
+      ],
+      "issue": [
+        613,
+        "a5879a786171b363de2e2a96f22b7b4bd87e5de318d86802e297a29d101dbd81"
+      ]
+    },
+    "restored": {
+      "show": [
+        1568,
+        "bd7d62bf765509b95197efeff15b3eb7a5a817a7fbb09ad14f53facd36696510"
+      ],
+      "summary": [
+        131,
+        "e877ddb71efd2555a8e5983be5a46559885eeb172249f888e8fa1ee2a7c1a520"
+      ],
+      "report": [
+        570,
+        "be53fde6bbdc9b9023eb18288da05fba52ccd4fcf5d33d3ce3649c8beaa7619f"
+      ],
+      "report --blocking": [
+        580,
+        "6a1403bf4f0a77f80076c05d978a1995eab5e41cbf9060e1cca5b7dcb197554b"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        239,
+        "34fb768b4514c0ea344a981aa29d43393e28578cefd17ff73a96ea4d881bf9b4"
+      ],
+      "scan": [
+        82,
+        "e26401428767137469b2d64253c9b35348d83ab5efe5f58a45a232ed72e11eb5"
+      ],
+      "issue": [
+        715,
+        "e73fd3143e27ff4dfa8c5184523f11c9aa8965559624c5ecb7bb5a19eedd83e2"
+      ]
+    },
+    "proven": {
+      "show": [
+        2039,
+        "2f37af25f64a4cb85ffa64c264aca932087c7e1eb60393e33c3cddbc0e96432f"
+      ],
+      "summary": [
+        134,
+        "df48baf4964dfd6f70970862856f8ae3f91249307ce4954ce3e20d43bc2936a4"
+      ],
+      "report": [
+        581,
+        "92d80aadf6975ade7a3a7d142418519543eae442be0d7fbb601927d0b84d2780"
+      ],
+      "report --blocking": [
+        591,
+        "887b39946010c6def7612f0d5c9c837441d9c9ebe461aebe025741be53df9d3e"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        234,
+        "605861af4aa109e172a0e46c16f88cfe3ac15b7acca01fee8190a9dffae01f65"
+      ],
+      "scan": [
+        92,
+        "d81f810c5a27f41997556b12368a3fa67f16d7f088d76a3ebc0709dbd44c29bf"
+      ],
+      "issue": [
+        924,
+        "f4cf926cdd8a979b9c3ab67c145b75211a65ed759d7dc9c1c535da04fd65911a"
+      ]
+    },
+    "trace": {
+      "show": [
+        1625,
+        "fa5c1de7e81bb3b09efcecc10bcfd159eb2330f16696b4215999443289b9dbc2"
+      ],
+      "summary": [
+        138,
+        "1967c004593c67b9c678a2d9fb23a1e329e70bb61cc158dfd191b60c46b96046"
+      ],
+      "report": [
+        617,
+        "eb2fd4ce4e1115288ad53eb220edcdd681a2f2f74f4da526a51a9601cd62350c"
+      ],
+      "report --blocking": [
+        627,
+        "d36e12804556f4217b79b24af9fe7c0dbdebd2713578ea3e3acb6f01ee9c0867"
+      ],
+      "patterns": [
+        290,
+        "e81695542e2469cad17374639d036a5d2253dfef5f14b0332eced69fccbe3107"
+      ],
+      "retrospective": [
+        297,
+        "c9aec657729c151c044c6b423d325bd1bc26db262ab4745efac2a9b8f43a53b4"
+      ],
+      "scan": [
+        80,
+        "47c658c46577327543c1c78f30547481e57bc49fcc10b69ea6b504c6a002ac11"
+      ],
+      "issue": [
+        793,
+        "a172941ff6d6717a8b1242cb0b78313973fc9c17309ab85d6257705800f2b3ef"
+      ]
+    },
+    "linked": {
+      "show": [
+        1763,
+        "16eef4cfa404a702245e43e832a67c4bf3843387859728d660e1b63af3ce5280"
+      ],
+      "summary": [
+        129,
+        "e2248a5b6af4f1886ea7656e7266ffd5bd397b32b7a78b4e0c0f748fceeff33e"
+      ],
+      "report": [
+        400,
+        "b95480e2c6888a5f8ead82757a3cf21591608b56ec8e7d072742ef276031e804"
+      ],
+      "report --blocking": [
+        431,
+        "52e3ba5c6ffa8494deb7b1f0b105775fba0760d0a04fb0eb421b1941e6c6dda2"
+      ],
+      "patterns": [
+        74,
+        "5219516da6bfc43bf96aa91263697053ce255ae3ba455104dbbc85e82a64a487"
+      ],
+      "retrospective": [
+        227,
+        "bead1fec0f9d06b4c842bf04965f1022e1da7e79d73fd76a79d85ed791b95e01"
+      ],
+      "scan": [
+        81,
+        "fb92d0b7c25875f129302ac8e943583e89effe25267fedb77209a5fb846a22f1"
+      ],
+      "issue": [
+        861,
+        "5c616eff608024774bf0a1704b98168abc6a519fc895e9e96501978404919e2a"
+      ]
+    }
+  },
+  "linked": {
+    "sha256": "16eef4cfa404a702245e43e832a67c4bf3843387859728d660e1b63af3ce5280",
+    "show": 1763,
+    "summary": 129,
+    "summary+issue": 990,
+    "report_sha256": "b95480e2c6888a5f8ead82757a3cf21591608b56ec8e7d072742ef276031e804"
+  },
+  "docs": "9a8b67dcd86808ac232a351b1fc31058837c14616baac427c012d4fda690f9d4"
+}

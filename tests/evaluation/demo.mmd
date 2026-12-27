@@ -1,0 +1,12 @@
+flowchart LR
+  S0["入口 · 选择文件"]
+  S1["解析失败"]
+  S2["导入完成"]
+  S3["不可达 · 等待人工处理"]
+  style S3 fill:#eef0f4,stroke:#687386,stroke-dasharray:4 3
+  S0 -->|"失败 · 解析异常"| S1
+  S1 -->|"缺证据 · 重试"| S0
+  S0 -->|"缺证据 · 解析成功"| S2
+  linkStyle 0 stroke:#bf4037,stroke-width:2px
+  linkStyle 1 stroke:#a26601,stroke-width:2px
+  linkStyle 2 stroke:#a26601,stroke-width:2px

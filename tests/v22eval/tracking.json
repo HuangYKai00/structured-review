@@ -1,0 +1,22 @@
+{
+  "scope": "structured-review",
+  "source": "workspace",
+  "version": "2.2.0",
+  "development": [
+    {
+      "id": "receipt-sparse-checks",
+      "metadata_version": "2.1.3",
+      "evidence": "test_receipt22.ReceiptTests.test_sparse_identity_and_missing_checks",
+      "before": {"test_exit": 1, "cli_exit": 2, "signals": ["checks-key-error"]},
+      "after": {"test_exit": 0, "cli_exit": 0, "signals": ["null-verdict", "checks-unavailable", "blocking-id-preserved"]}
+    },
+    {
+      "id": "model-schema-cycle",
+      "metadata_version": "2.2.0",
+      "evidence": "test_architecture22.Contracts22.test_acyclic_imports_including_function_local_imports",
+      "before": {"test_exit": 1, "cli_exit": null, "signals": ["model-model-pack-cycle"]},
+      "after": {"test_exit": 0, "cli_exit": null, "signals": ["acyclic-script-imports"]}
+    }
+  ],
+  "blind": []
+}

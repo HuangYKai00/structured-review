@@ -1,0 +1,88 @@
+{
+  "ledgers": 120,
+  "copied": 15,
+  "fixed": [
+    39,
+    39,
+    39
+  ],
+  "prior": {
+    "b": 31,
+    "o": 36,
+    "t": 36,
+    "r": 59,
+    "h": 60
+  },
+  "trials": {
+    "a": 360,
+    "b": 360,
+    "c": 360,
+    "d": 360
+  },
+  "cli": 80,
+  "budget": 33769,
+  "tracking": {
+    "scope": "structured-review",
+    "version": "2.2.1",
+    "source": "workspace",
+    "development": 7,
+    "blind": 0,
+    "verified": 0,
+    "guide": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "miss_rate": null,
+      "false_positive_rate": null,
+      "false_share": null
+    },
+    "modeled": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "miss_rate": null,
+      "false_positive_rate": null,
+      "false_share": null
+    },
+    "gain": null
+  },
+  "final": {
+    "scope": "structured-review",
+    "version": "2.3.0",
+    "source": "workspace",
+    "development": 1,
+    "blind": 0,
+    "verified": 0,
+    "guide": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "miss_rate": null,
+      "false_positive_rate": null,
+      "false_share": null
+    },
+    "modeled": {
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 0,
+      "miss_rate": null,
+      "false_positive_rate": null,
+      "false_share": null
+    },
+    "gain": null
+  },
+  "judges": {
+    "before": 110,
+    "candidate": 113,
+    "after": 117
+  },
+  "repeated": {
+    "h": 60,
+    "t": 36,
+    "s": 36
+  }
+}

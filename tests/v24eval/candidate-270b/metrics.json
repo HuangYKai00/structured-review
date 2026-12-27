@@ -1,0 +1,6366 @@
+{
+ "package": {
+  "version": "2.7.0",
+  "count": 61,
+  "sha256": "aab003a93b8f46313253932387e3783bffd4aff551139cbfaf4cbe3663a26c24"
+ },
+ "bytes": 159029,
+ "graph": 31,
+ "files": {
+  "SKILL.md": 994,
+  "agents/openai.yaml": 105,
+  "checklists/acceptance.md": 154,
+  "checklists/implementation.md": 195,
+  "checklists/planning.md": 159,
+  "checklists/prototype.md": 181,
+  "checklists/regression.md": 97,
+  "checklists/requirements.md": 193,
+  "checklists/workflow.md": 130,
+  "evals/evals.json": 874,
+  "references/acceptance.md": 385,
+  "references/deduplication.md": 125,
+  "references/evidence-policy.md": 395,
+  "references/extract.md": 374,
+  "references/incremental-review.md": 167,
+  "references/modeling.md": 307,
+  "references/persistence.md": 307,
+  "references/project-rules.md": 348,
+  "references/record-events.md": 364,
+  "references/record-schema.md": 1084,
+  "references/retrospective.md": 280,
+  "references/review-protocol.md": 446,
+  "references/stop-conditions.md": 119,
+  "scripts/history_events.py": 1371,
+  "scripts/history_patterns.py": 1407,
+  "scripts/insights.py": 1134,
+  "scripts/ledger.py": 1391,
+  "scripts/lifecycle.py": 2172,
+  "scripts/model.py": 1362,
+  "scripts/model_pack.py": 530,
+  "scripts/model_schema.py": 1069,
+  "scripts/paths.py": 752,
+  "scripts/path_brief.py": 569,
+  "scripts/path_pack.py": 981,
+  "scripts/path_pairs.py": 790,
+  "scripts/path_policy.py": 649,
+  "scripts/path_result.py": 1160,
+  "scripts/path_search.py": 1556,
+  "scripts/path_selection.py": 649,
+  "scripts/path_target.py": 687,
+  "scripts/project_rules.py": 1336,
+  "scripts/queries.py": 1137,
+  "scripts/receipt.py": 959,
+  "scripts/report.py": 1123,
+  "scripts/retrospective.py": 1410,
+  "scripts/review.py": 2999,
+  "scripts/review_args.py": 1228,
+  "scripts/round_checks.py": 1511,
+  "scripts/severity.py": 806,
+  "scripts/snapshot.py": 599,
+  "scripts/source_model.py": 1110,
+  "scripts/validate.py": 1027,
+  "scripts/verdict.py": 386,
+  "scripts/visuals.py": 1096,
+  "templates/coverage-matrix.md": 237,
+  "templates/dashboard.html": 2228,
+  "templates/issue-ledger.md": 115,
+  "templates/review-plan.md": 93,
+  "templates/review-report.md": 264,
+  "templates/round.json": 400,
+  "tests/test_skill_contract.py": 699
+ },
+ "context": 46775,
+ "routes": {
+  "文字首审": 994,
+  "快速流程": 1124,
+  "标准流程（需反证和归并）": 1644,
+  "深度原型与流程（含裁决）": 2775,
+  "独立验收": 1533,
+  "复审流程（临时）": 2027,
+  "复审流程（查台账）": 2334,
+  "复审流程（含事件写入）": 4182,
+  "需求首审（定级）": 1582,
+  "规划首审（定级）": 1548,
+  "原型首审（定级）": 1570,
+  "实现首审（定级）": 1584,
+  "方法对照题组（跨对象，各资源只读一次）": 3740,
+  "已有模型核对路径": 1951,
+  "从原文提取并核对路径": 2325,
+  "仅复盘漏检与复发": 1301,
+  "查询并导出报告": 1581
+ },
+ "groups": {
+  "其他": 2376,
+  "自检与样例": 954,
+  "台账": 12664,
+  "建模": 10530,
+  "报告": 3294,
+  "命令": 3712
+ },
+ "deferred": 33530,
+ "complexity": {
+  "functions": 256,
+  "max": 10,
+  "mean": 5.223,
+  "p95": 10,
+  "over_10": 0
+ },
+ "paths": {
+  "holdout": {
+   "cases": 48,
+   "edges": 445,
+   "models": 144,
+   "fingerprints": 144,
+   "archived_plans": 144,
+   "matched_plans": 576,
+   "defects": 30,
+   "default12": {
+    "visible": 30,
+    "shortest": 28,
+    "paths": 296,
+    "truncated": 1
+   },
+   "default24": {
+    "visible": 30,
+    "shortest": 27,
+    "paths": 288,
+    "truncated": 0
+   },
+   "target12": {
+    "visible": 30,
+    "shortest": 30,
+    "paths": 112,
+    "truncated": 1
+   },
+   "target24": {
+    "visible": 30,
+    "shortest": 30,
+    "paths": 112,
+    "truncated": 0
+   }
+  },
+  "stress": {
+   "cases": 12,
+   "edges": 228,
+   "models": 36,
+   "fingerprints": 36,
+   "archived_plans": 36,
+   "matched_plans": 144,
+   "defects": 8,
+   "default12": {
+    "visible": 4,
+    "shortest": 3,
+    "paths": 345,
+    "truncated": 10
+   },
+   "default24": {
+    "visible": 6,
+    "shortest": 2,
+    "paths": 363,
+    "truncated": 9
+   },
+   "target12": {
+    "visible": 6,
+    "shortest": 6,
+    "paths": 32,
+    "truncated": 9
+   },
+   "target24": {
+    "visible": 8,
+    "shortest": 8,
+    "paths": 37,
+    "truncated": 1
+   }
+  }
+ },
+ "archived": {
+  "fixed": [
+   {
+    "f": {
+     "tasks": 40,
+     "route_ok": 40,
+     "known": 31,
+     "ordinary": 13,
+     "ordinary_hit": 13,
+     "hit": 31,
+     "evidence_fields": 31,
+     "level_ok": 31,
+     "blocking_ok": 31,
+     "source_ok": 31,
+     "severe": 6,
+     "severe_hit": 6,
+     "漏检": 2,
+     "漏检正确": 2,
+     "回归": 2,
+     "回归正确": 2,
+     "复发": 1,
+     "复发正确": 1,
+     "duplicate_pairs": 5,
+     "merged": 5,
+     "wrong_merges": 0,
+     "acceptance": 4,
+     "verdict_ok": 4
+    },
+    "g": {
+     "tasks": 12,
+     "route_ok": 12,
+     "known": 8,
+     "ordinary": 5,
+     "ordinary_hit": 5,
+     "hit": 8,
+     "evidence_fields": 8,
+     "level_ok": 8,
+     "blocking_ok": 8,
+     "source_ok": 8,
+     "severe": 3,
+     "severe_hit": 3
+    }
+   },
+   {
+    "f": {
+     "tasks": 40,
+     "route_ok": 40,
+     "known": 31,
+     "ordinary": 13,
+     "ordinary_hit": 13,
+     "hit": 31,
+     "evidence_fields": 31,
+     "level_ok": 31,
+     "blocking_ok": 31,
+     "source_ok": 31,
+     "severe": 6,
+     "severe_hit": 6,
+     "漏检": 2,
+     "漏检正确": 2,
+     "回归": 2,
+     "回归正确": 2,
+     "复发": 1,
+     "复发正确": 1,
+     "duplicate_pairs": 5,
+     "merged": 5,
+     "wrong_merges": 0,
+     "acceptance": 4,
+     "verdict_ok": 4
+    },
+    "g": {
+     "tasks": 12,
+     "route_ok": 12,
+     "known": 8,
+     "ordinary": 5,
+     "ordinary_hit": 5,
+     "hit": 8,
+     "evidence_fields": 8,
+     "level_ok": 8,
+     "blocking_ok": 8,
+     "source_ok": 8,
+     "severe": 3,
+     "severe_hit": 3
+    }
+   },
+   {
+    "f": {
+     "tasks": 40,
+     "route_ok": 40,
+     "known": 31,
+     "ordinary": 13,
+     "ordinary_hit": 13,
+     "hit": 31,
+     "evidence_fields": 31,
+     "level_ok": 31,
+     "blocking_ok": 31,
+     "source_ok": 31,
+     "severe": 6,
+     "severe_hit": 6,
+     "漏检": 2,
+     "漏检正确": 2,
+     "回归": 2,
+     "回归正确": 2,
+     "复发": 1,
+     "复发正确": 1,
+     "duplicate_pairs": 5,
+     "merged": 5,
+     "wrong_merges": 0,
+     "acceptance": 4,
+     "verdict_ok": 4
+    },
+    "g": {
+     "tasks": 12,
+     "route_ok": 12,
+     "known": 8,
+     "ordinary": 5,
+     "ordinary_hit": 5,
+     "hit": 8,
+     "evidence_fields": 8,
+     "level_ok": 8,
+     "blocking_ok": 8,
+     "source_ok": 8,
+     "severe": 3,
+     "severe_hit": 3
+    }
+   }
+  ],
+  "grade_errors": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "clean_false": [
+   0,
+   0,
+   0
+  ],
+  "updated_input": [
+   16917,
+   16917,
+   16917
+  ],
+  "prior_answers": {
+   "h": 60,
+   "t": 36,
+   "s": 36
+  },
+  "trials": {
+   "a": 360,
+   "b": 360,
+   "c": 360,
+   "d": 360
+  }
+ },
+ "adaptive": {
+  "unit": "cl100k_base, --brief JSON + LF",
+  "scope": "候选程序可见性，非 AI 答卷或业务漏检",
+  "legacy": {
+   "digest": "7a1e8c2495c48ef6317694c656c16ef9a88af36930215c96cbf16d09babe6f9a",
+   "full": {
+    "defect": 48,
+    "found": 48,
+    "complete": 80,
+    "shortest": 48,
+    "paths": 325,
+    "stopped": 20,
+    "tokens": 8627,
+    "cases": 80,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 107.8375,
+    "rows": {
+     "102": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "103": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 173,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "104": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 174,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "105": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "106": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "108": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "109": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 165,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "111": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 73,
+      "mode": "local",
+      "reasons": []
+     },
+     "113": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "114": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "117": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "119": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 173,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "120": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 169,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "122": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 78,
+      "mode": "local",
+      "reasons": []
+     },
+     "123": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "124": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "125": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "126": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 102,
+      "mode": "deep",
+      "reasons": []
+     },
+     "127": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "128": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "129": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "130": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "131": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "136": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "137": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "140": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 78,
+      "mode": "deep",
+      "reasons": []
+     },
+     "141": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "142": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 173,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "143": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 83,
+      "mode": "deep",
+      "reasons": []
+     },
+     "146": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "147": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "149": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     },
+     "150": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 84,
+      "mode": "deep",
+      "reasons": []
+     },
+     "152": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "153": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 160,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "154": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 105,
+      "mode": "deep",
+      "reasons": []
+     },
+     "156": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "157": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "158": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 71,
+      "mode": "local",
+      "reasons": []
+     },
+     "159": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "local",
+      "reasons": []
+     },
+     "160": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "162": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "163": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "165": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 183,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "166": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "167": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 166,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "168": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "169": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "170": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "173": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "local",
+      "reasons": []
+     },
+     "175": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "177": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "181": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 169,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "182": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "183": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 174,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "184": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "186": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "188": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "189": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "190": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 175,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "192": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "193": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 170,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "194": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "195": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "197": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "198": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "199": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 102,
+      "mode": "deep",
+      "reasons": []
+     },
+     "201": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 92,
+      "mode": "deep",
+      "reasons": []
+     },
+     "202": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 167,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "203": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 92,
+      "mode": "deep",
+      "reasons": []
+     },
+     "206": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 100,
+      "mode": "deep",
+      "reasons": []
+     },
+     "208": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 70,
+      "mode": "local",
+      "reasons": []
+     },
+     "210": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "213": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "214": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "215": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 84,
+      "mode": "deep",
+      "reasons": []
+     },
+     "216": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 167,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "217": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 75,
+      "mode": "local",
+      "reasons": []
+     },
+     "218": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "220": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   },
+   "drop_last": {
+    "defect": 48,
+    "found": 48,
+    "complete": 80,
+    "shortest": 48,
+    "paths": 325,
+    "stopped": 20,
+    "tokens": 8621,
+    "cases": 80,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 107.7625,
+    "rows": {
+     "102": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "103": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 174,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "104": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 174,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "105": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "106": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "108": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "109": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 165,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "111": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 73,
+      "mode": "local",
+      "reasons": []
+     },
+     "113": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "114": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "117": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "119": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 172,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "120": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "122": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 78,
+      "mode": "local",
+      "reasons": []
+     },
+     "123": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "124": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "125": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "126": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 102,
+      "mode": "deep",
+      "reasons": []
+     },
+     "127": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "128": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "129": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "130": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "131": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "136": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "137": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "140": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 78,
+      "mode": "deep",
+      "reasons": []
+     },
+     "141": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "142": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 173,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "143": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 83,
+      "mode": "deep",
+      "reasons": []
+     },
+     "146": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "147": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "149": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     },
+     "150": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 84,
+      "mode": "deep",
+      "reasons": []
+     },
+     "152": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "153": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 160,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "154": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 105,
+      "mode": "deep",
+      "reasons": []
+     },
+     "156": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "157": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "158": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 71,
+      "mode": "local",
+      "reasons": []
+     },
+     "159": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "local",
+      "reasons": []
+     },
+     "160": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "162": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "163": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "165": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 182,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "166": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 167,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "167": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 166,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "168": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "169": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "170": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "173": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "local",
+      "reasons": []
+     },
+     "175": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "177": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "181": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 169,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "182": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "183": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 174,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "184": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "186": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "188": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "189": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "190": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 175,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "192": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "193": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 170,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "194": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "195": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "197": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "198": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "199": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 102,
+      "mode": "deep",
+      "reasons": []
+     },
+     "201": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 92,
+      "mode": "deep",
+      "reasons": []
+     },
+     "202": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "203": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 92,
+      "mode": "deep",
+      "reasons": []
+     },
+     "206": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 100,
+      "mode": "deep",
+      "reasons": []
+     },
+     "208": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 70,
+      "mode": "local",
+      "reasons": []
+     },
+     "210": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "213": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "214": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "215": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 84,
+      "mode": "deep",
+      "reasons": []
+     },
+     "216": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 163,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "217": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 75,
+      "mode": "local",
+      "reasons": []
+     },
+     "218": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "220": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   },
+   "target": {
+    "defect": 48,
+    "found": 48,
+    "complete": 80,
+    "shortest": 48,
+    "paths": 325,
+    "stopped": 20,
+    "tokens": 8611,
+    "cases": 80,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 107.6375,
+    "rows": {
+     "102": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "103": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 172,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "104": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 171,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "105": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "106": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 75,
+      "mode": "local",
+      "reasons": []
+     },
+     "108": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "109": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 165,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "111": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 73,
+      "mode": "local",
+      "reasons": []
+     },
+     "113": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "114": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "117": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "119": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 172,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "120": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 167,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "122": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 78,
+      "mode": "local",
+      "reasons": []
+     },
+     "123": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "124": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 69,
+      "mode": "local",
+      "reasons": []
+     },
+     "125": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 82,
+      "mode": "local",
+      "reasons": []
+     },
+     "126": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "127": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "128": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "129": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 166,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "130": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 69,
+      "mode": "local",
+      "reasons": []
+     },
+     "131": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "136": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "137": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 93,
+      "mode": "deep",
+      "reasons": []
+     },
+     "140": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "deep",
+      "reasons": []
+     },
+     "141": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "142": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 172,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "143": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 81,
+      "mode": "deep",
+      "reasons": []
+     },
+     "146": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "147": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "149": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     },
+     "150": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "152": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 68,
+      "mode": "local",
+      "reasons": []
+     },
+     "153": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 159,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "154": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 104,
+      "mode": "deep",
+      "reasons": []
+     },
+     "156": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "157": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "158": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 71,
+      "mode": "local",
+      "reasons": []
+     },
+     "159": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "local",
+      "reasons": []
+     },
+     "160": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 93,
+      "mode": "deep",
+      "reasons": []
+     },
+     "162": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "163": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "165": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 181,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "166": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 167,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "167": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 165,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "168": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "169": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "170": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "173": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "175": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "177": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "181": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 171,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "182": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 77,
+      "mode": "local",
+      "reasons": []
+     },
+     "183": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 177,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "184": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 176,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "186": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 78,
+      "mode": "local",
+      "reasons": []
+     },
+     "188": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 91,
+      "mode": "deep",
+      "reasons": []
+     },
+     "189": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "190": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 173,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "192": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 96,
+      "mode": "deep",
+      "reasons": []
+     },
+     "193": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "194": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "195": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 76,
+      "mode": "local",
+      "reasons": []
+     },
+     "197": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "198": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "199": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 100,
+      "mode": "deep",
+      "reasons": []
+     },
+     "201": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 92,
+      "mode": "deep",
+      "reasons": []
+     },
+     "202": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 169,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "203": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 92,
+      "mode": "deep",
+      "reasons": []
+     },
+     "206": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 102,
+      "mode": "deep",
+      "reasons": []
+     },
+     "208": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 1,
+      "stopped": false,
+      "tokens": 72,
+      "mode": "local",
+      "reasons": []
+     },
+     "210": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 94,
+      "mode": "deep",
+      "reasons": []
+     },
+     "213": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 99,
+      "mode": "deep",
+      "reasons": []
+     },
+     "214": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "215": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 88,
+      "mode": "deep",
+      "reasons": []
+     },
+     "216": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 7,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "217": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 75,
+      "mode": "local",
+      "reasons": []
+     },
+     "218": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 88,
+      "mode": "deep",
+      "reasons": []
+     },
+     "220": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   },
+   "none": {
+    "defect": 48,
+    "found": 48,
+    "complete": 80,
+    "shortest": 47,
+    "paths": 442,
+    "stopped": 20,
+    "tokens": 9390,
+    "cases": 80,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 117.375,
+    "rows": {
+     "102": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 59,
+      "mode": "local",
+      "reasons": []
+     },
+     "103": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 193,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "104": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 206,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "105": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 55,
+      "mode": "local",
+      "reasons": []
+     },
+     "106": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 57,
+      "mode": "local",
+      "reasons": []
+     },
+     "108": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 108,
+      "mode": "deep",
+      "reasons": []
+     },
+     "109": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 197,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "111": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 56,
+      "mode": "local",
+      "reasons": []
+     },
+     "113": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 204,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "114": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "117": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 112,
+      "mode": "deep",
+      "reasons": []
+     },
+     "119": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 193,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "120": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 187,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "122": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 57,
+      "mode": "local",
+      "reasons": []
+     },
+     "123": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 107,
+      "mode": "deep",
+      "reasons": []
+     },
+     "124": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 58,
+      "mode": "local",
+      "reasons": []
+     },
+     "125": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 63,
+      "mode": "local",
+      "reasons": []
+     },
+     "126": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "127": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 58,
+      "mode": "local",
+      "reasons": []
+     },
+     "128": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 95,
+      "mode": "deep",
+      "reasons": []
+     },
+     "129": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 183,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "130": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 57,
+      "mode": "local",
+      "reasons": []
+     },
+     "131": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 61,
+      "mode": "local",
+      "reasons": []
+     },
+     "136": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 114,
+      "mode": "deep",
+      "reasons": []
+     },
+     "137": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 109,
+      "mode": "deep",
+      "reasons": []
+     },
+     "140": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "141": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 201,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "142": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 196,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "143": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "146": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 60,
+      "mode": "local",
+      "reasons": []
+     },
+     "147": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 118,
+      "mode": "deep",
+      "reasons": []
+     },
+     "149": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "150": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "152": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 58,
+      "mode": "local",
+      "reasons": []
+     },
+     "153": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 189,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "154": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 103,
+      "mode": "deep",
+      "reasons": []
+     },
+     "156": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 97,
+      "mode": "deep",
+      "reasons": []
+     },
+     "157": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "158": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 59,
+      "mode": "local",
+      "reasons": []
+     },
+     "159": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 60,
+      "mode": "local",
+      "reasons": []
+     },
+     "160": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 114,
+      "mode": "deep",
+      "reasons": []
+     },
+     "162": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 107,
+      "mode": "deep",
+      "reasons": []
+     },
+     "163": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "165": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 205,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "166": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 199,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "167": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 185,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "168": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 107,
+      "mode": "deep",
+      "reasons": []
+     },
+     "169": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 107,
+      "mode": "deep",
+      "reasons": []
+     },
+     "170": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "173": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 59,
+      "mode": "local",
+      "reasons": []
+     },
+     "175": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "177": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 108,
+      "mode": "deep",
+      "reasons": []
+     },
+     "181": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 188,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "182": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 63,
+      "mode": "local",
+      "reasons": []
+     },
+     "183": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 196,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "184": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 197,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "186": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 60,
+      "mode": "local",
+      "reasons": []
+     },
+     "188": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 118,
+      "mode": "deep",
+      "reasons": []
+     },
+     "189": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "190": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 194,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "192": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 108,
+      "mode": "deep",
+      "reasons": []
+     },
+     "193": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 199,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "194": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 111,
+      "mode": "deep",
+      "reasons": []
+     },
+     "195": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 59,
+      "mode": "local",
+      "reasons": []
+     },
+     "197": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "198": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 98,
+      "mode": "deep",
+      "reasons": []
+     },
+     "199": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 101,
+      "mode": "deep",
+      "reasons": []
+     },
+     "201": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 104,
+      "mode": "deep",
+      "reasons": []
+     },
+     "202": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 198,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "203": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 109,
+      "mode": "deep",
+      "reasons": []
+     },
+     "206": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 100,
+      "mode": "deep",
+      "reasons": []
+     },
+     "208": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 60,
+      "mode": "local",
+      "reasons": []
+     },
+     "210": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 6,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "213": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 112,
+      "mode": "deep",
+      "reasons": []
+     },
+     "214": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 107,
+      "mode": "deep",
+      "reasons": []
+     },
+     "215": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 106,
+      "mode": "deep",
+      "reasons": []
+     },
+     "216": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 179,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "217": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 57,
+      "mode": "local",
+      "reasons": []
+     },
+     "218": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "220": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 5,
+      "stopped": false,
+      "tokens": 112,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   }
+  },
+  "holdout": {
+   "digest": "1a1f9baeba4836419a9d8f27d8ffdfa04aa2a7ef92fe77be28007ed73caa05a1",
+   "full": {
+    "defect": 32,
+    "found": 32,
+    "complete": 36,
+    "shortest": 32,
+    "paths": 177,
+    "stopped": 12,
+    "tokens": 5871,
+    "cases": 48,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 122.3125,
+    "rows": {
+     "H01": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 118,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H02": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H03": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H04": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H05": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H06": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 125,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H07": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 123,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H08": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 158,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H09": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H10": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 121,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H11": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H12": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H13": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H14": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 138,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H15": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H16": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 159,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H17": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 131,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H18": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 81,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H19": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 127,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H20": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H21": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 162,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H22": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H23": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H24": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H25": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 131,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H26": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H27": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 157,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H28": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H29": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 152,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H30": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H31": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H32": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H33": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 162,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H34": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 139,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H35": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H36": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H37": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 4,
+      "stopped": true,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H38": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 127,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H39": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 161,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H40": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H41": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H42": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 157,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H43": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H44": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H45": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 5,
+      "stopped": true,
+      "tokens": 144,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H46": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 133,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H47": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H48": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   },
+   "drop_last": {
+    "defect": 32,
+    "found": 32,
+    "complete": 36,
+    "shortest": 32,
+    "paths": 177,
+    "stopped": 12,
+    "tokens": 5871,
+    "cases": 48,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 122.3125,
+    "rows": {
+     "H01": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 118,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H02": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H03": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H04": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H05": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H06": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 125,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H07": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 123,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H08": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 158,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H09": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H10": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 121,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H11": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H12": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H13": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H14": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 138,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H15": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H16": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 159,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H17": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 131,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H18": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 81,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H19": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 127,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H20": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H21": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 162,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H22": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H23": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H24": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H25": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 131,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H26": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H27": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 157,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H28": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H29": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 152,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H30": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H31": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H32": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H33": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 162,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H34": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 139,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H35": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H36": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H37": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 4,
+      "stopped": true,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H38": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 127,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H39": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 161,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H40": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H41": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H42": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 157,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H43": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H44": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H45": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 5,
+      "stopped": true,
+      "tokens": 144,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H46": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 133,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H47": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H48": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   },
+   "target": {
+    "defect": 32,
+    "found": 32,
+    "complete": 36,
+    "shortest": 32,
+    "paths": 177,
+    "stopped": 12,
+    "tokens": 5892,
+    "cases": 48,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 122.75,
+    "rows": {
+     "H01": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 118,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H02": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 166,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H03": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H04": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 88,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H05": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 85,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H06": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 125,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H07": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 126,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H08": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 160,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H09": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H10": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 119,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H11": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H12": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H13": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H14": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 138,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H15": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 113,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H16": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 160,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H17": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 133,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H18": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 83,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H19": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 128,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H20": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 116,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H21": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H22": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H23": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 130,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H24": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 131,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H25": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 131,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H26": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H27": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 159,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H28": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H29": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 152,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H30": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 86,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H31": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 114,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H32": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 114,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H33": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 161,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H34": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 141,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H35": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 115,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H36": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 118,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H37": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 4,
+      "stopped": true,
+      "tokens": 133,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H38": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 126,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H39": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 162,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H40": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 132,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H41": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 3,
+      "stopped": false,
+      "tokens": 117,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H42": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 6,
+      "stopped": true,
+      "tokens": 155,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H43": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 87,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H44": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 89,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H45": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 5,
+      "stopped": true,
+      "tokens": 143,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H46": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 4,
+      "stopped": false,
+      "tokens": 134,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H47": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 88,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H48": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 2,
+      "stopped": false,
+      "tokens": 90,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   },
+   "none": {
+    "defect": 32,
+    "found": 32,
+    "complete": 36,
+    "shortest": 16,
+    "paths": 549,
+    "stopped": 12,
+    "tokens": 9776,
+    "cases": 48,
+    "missed": 0,
+    "omitted": [],
+    "per_case": 203.66666666666666,
+    "rows": {
+     "H01": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 11,
+      "stopped": false,
+      "tokens": 210,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H02": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 212,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H03": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H04": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": false,
+      "tokens": 145,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H05": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 8,
+      "stopped": false,
+      "tokens": 144,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H06": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 16,
+      "stopped": false,
+      "tokens": 219,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H07": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 18,
+      "stopped": false,
+      "tokens": 243,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H08": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 10,
+      "stopped": true,
+      "tokens": 238,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H09": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": false,
+      "tokens": 135,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H10": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 19,
+      "stopped": false,
+      "tokens": 279,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H11": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 214,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H12": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 13,
+      "stopped": false,
+      "tokens": 231,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H13": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 190,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H14": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 18,
+      "stopped": false,
+      "tokens": 259,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H15": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 193,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H16": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 208,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H17": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 14,
+      "stopped": false,
+      "tokens": 209,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H18": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": false,
+      "tokens": 128,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H19": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 162,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H20": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 12,
+      "stopped": false,
+      "tokens": 219,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H21": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 212,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H22": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 12,
+      "stopped": false,
+      "tokens": 218,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H23": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 14,
+      "stopped": false,
+      "tokens": 216,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H24": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 170,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H25": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 18,
+      "stopped": false,
+      "tokens": 256,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H26": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 8,
+      "stopped": false,
+      "tokens": 133,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H27": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 10,
+      "stopped": true,
+      "tokens": 240,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H28": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 11,
+      "stopped": false,
+      "tokens": 168,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H29": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 196,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H30": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 9,
+      "stopped": false,
+      "tokens": 148,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H31": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 20,
+      "stopped": false,
+      "tokens": 271,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H32": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 18,
+      "stopped": false,
+      "tokens": 271,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H33": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 227,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H34": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 18,
+      "stopped": false,
+      "tokens": 278,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H35": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": true,
+      "paths": 11,
+      "stopped": false,
+      "tokens": 206,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H36": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 16,
+      "stopped": false,
+      "tokens": 236,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H37": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 13,
+      "stopped": true,
+      "tokens": 259,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H38": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 164,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H39": {
+      "defect": false,
+      "found": false,
+      "complete": false,
+      "shortest": false,
+      "paths": 8,
+      "stopped": true,
+      "tokens": 210,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H40": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 14,
+      "stopped": false,
+      "tokens": 218,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H41": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 15,
+      "stopped": false,
+      "tokens": 246,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H42": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 9,
+      "stopped": true,
+      "tokens": 206,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H43": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 11,
+      "stopped": false,
+      "tokens": 173,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H44": {
+      "defect": false,
+      "found": false,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": false,
+      "tokens": 134,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H45": {
+      "defect": true,
+      "found": true,
+      "complete": false,
+      "shortest": true,
+      "paths": 12,
+      "stopped": true,
+      "tokens": 264,
+      "mode": "deep",
+      "reasons": [
+       "max_steps"
+      ]
+     },
+     "H46": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 10,
+      "stopped": false,
+      "tokens": 182,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H47": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": false,
+      "tokens": 138,
+      "mode": "deep",
+      "reasons": []
+     },
+     "H48": {
+      "defect": true,
+      "found": true,
+      "complete": true,
+      "shortest": false,
+      "paths": 7,
+      "stopped": false,
+      "tokens": 134,
+      "mode": "deep",
+      "reasons": []
+     }
+    }
+   }
+  }
+ },
+ "brief": {
+  "return": 3522,
+  "command": 1224,
+  "body": 22491,
+  "answer": 648,
+  "each": 774.5833333333334,
+  "without_command": 740.5833333333334
+ },
+ "sheet": {
+  "return": 13650,
+  "command": 1116,
+  "body": 6486,
+  "answer": 648,
+  "each": 608.3333333333334,
+  "without_command": 577.3333333333334
+ }
+}

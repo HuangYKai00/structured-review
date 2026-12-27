@@ -1,0 +1,1288 @@
+{
+  "receipts": {
+    "b1": {
+      "input": "ab3381d6acc75d53571a534e1e1cce9a0877872b3ab734432ff7d6ccc4e0dd3a",
+      "output": "6edea5e061d94dcaa868abac5e5632bff6a370fbf7d8e6fedf7245996553acfa"
+    },
+    "b2": {
+      "input": "44afff2af0f7dc4675ba024ec71c6db3010809f1cce7b6a5633bb460ef44f607",
+      "output": "3359b6f248baafec077e857cda2941a67bcb51dd961995e4a63937056c412da0"
+    },
+    "b3": {
+      "input": "d4d225b09a248de4b7510bf544c524deae1e2cc8b6d377ea1e703fabfe186b9f",
+      "output": "62f3ca9a4042d93188d3361ebbd88d2d7d4fea4b92431c9671a489fd833ad741"
+    },
+    "d1": {
+      "input": "fd6f8e210fb8ed9943f2eff34d9f6afe7d44e039b30b47d14074e3566068ab24",
+      "output": "cf2964f7d09d9a08db949cd43a91a47ed6db5ad0f3c1feb6df562706c6021a33"
+    },
+    "d2": {
+      "input": "a787064d16e572d929531fe6681a8b5776ddbeeb7caff86d841638c667593dba",
+      "output": "227991a7d7d049ec4be82c16d280ff8def9c7e597a0d80b5b7a02850d2d51a44"
+    },
+    "d3": {
+      "input": "5b31d7c2d67e5d50a85242df8a4ce1f5a9bf6b09f537f2194e49e3a43106abc3",
+      "output": "645fcee1d2d0eeb153d6af71e974da92d7f6e2f817f8eea5a9de8afdfaec7da8"
+    },
+    "x1": {
+      "input": "ae6db8530bacd3a2fb8d993a8ce8e2a6b62400fe6e4ec91c5790929af9cc95d4",
+      "output": "1a98e75a28b47aee6eb1584d7577b20f92a78686ddd6d17fada9ea5279e4e8f0"
+    },
+    "x2": {
+      "input": "682d7a899874b725635c8de1debad2102a172268a2623705326e016d849b7f9c",
+      "output": "72e34aec3a49b9cb90fe652fbb56f258302af22116b151cea5446c8718a03f60"
+    },
+    "x3": {
+      "input": "a831d07f20870b82b39dd665444310696b85d968fb1f008344558f154b07d9f7",
+      "output": "afb764879ed4c0a46a3cf91595c921e91347d4ee0b697d737735beeaaacc53bf"
+    }
+  },
+  "extraction": {
+    "1": {
+      "71": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "72": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "73": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "74": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "75": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": []
+      },
+      "76": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "77": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "78": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "79": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps"
+        ]
+      },
+      "80": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_paths"
+        ]
+      },
+      "81": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "82": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": []
+      }
+    },
+    "2": {
+      "71": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "72": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "73": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "74": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "75": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": []
+      },
+      "76": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "77": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "78": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "79": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps"
+        ]
+      },
+      "80": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_paths"
+        ]
+      },
+      "81": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "82": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": []
+      }
+    },
+    "3": {
+      "71": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "72": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "73": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "74": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "75": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": []
+      },
+      "76": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "77": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "78": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "79": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": false,
+        "reference_visible": false,
+        "stopped": [
+          "max_steps"
+        ]
+      },
+      "80": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": null,
+        "reference_visible": null,
+        "stopped": [
+          "max_paths"
+        ]
+      },
+      "81": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": [
+          "max_steps",
+          "max_paths"
+        ]
+      },
+      "82": {
+        "parsed": true,
+        "exact": true,
+        "paths_equal": true,
+        "visible": true,
+        "reference_visible": true,
+        "stopped": []
+      }
+    }
+  },
+  "arms": {
+    "b": {
+      "summary": {
+        "defect": 24,
+        "flagged": 24,
+        "hit": 24,
+        "proven": 23,
+        "missed": 0,
+        "false_alarm": 0,
+        "success": 34,
+        "fields": 36,
+        "reason": 34,
+        "grade_ok": 36,
+        "modeled": 0,
+        "unsupported_e3": 0,
+        "tasks": 36,
+        "miss_rate": 0.0,
+        "false_rate": 0.0,
+        "false_share": 0.0,
+        "clean": 12,
+        "clean_false": 0,
+        "levels_ok": 24,
+        "stage": {
+          "通过": 34,
+          "无候选的判定或依据错误": 2
+        },
+        "totals": {
+          "review": 22737,
+          "extract_in": 0,
+          "extract_out": 0,
+          "tool": 0,
+          "answer": 647,
+          "retry": 0,
+          "cold": 23384,
+          "warm": 23384
+        },
+        "cold": {
+          "total": 23384,
+          "median": 651.5,
+          "p95": 677,
+          "per_success": 687.764706
+        },
+        "warm": {
+          "total": 23384,
+          "median": 651.5,
+          "p95": 677,
+          "per_success": 687.764706
+        }
+      },
+      "drift": [],
+      "defect_drift": [],
+      "run": {
+        "b1": {
+          "defect": 8,
+          "flagged": 8,
+          "hit": 8,
+          "proven": 8,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 12,
+          "fields": 12,
+          "reason": 12,
+          "grade_ok": 12,
+          "modeled": 0,
+          "unsupported_e3": 0,
+          "tasks": 12,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 4,
+          "clean_false": 0,
+          "levels_ok": 8,
+          "stage": {
+            "通过": 12
+          },
+          "totals": {
+            "review": 7579,
+            "extract_in": 0,
+            "extract_out": 0,
+            "tool": 0,
+            "answer": 217,
+            "retry": 0,
+            "cold": 7796,
+            "warm": 7796
+          },
+          "cold": {
+            "total": 7796,
+            "median": 651.0,
+            "p95": 677,
+            "per_success": 649.666667
+          },
+          "warm": {
+            "total": 7796,
+            "median": 651.0,
+            "p95": 677,
+            "per_success": 649.666667
+          }
+        },
+        "b2": {
+          "defect": 8,
+          "flagged": 8,
+          "hit": 8,
+          "proven": 8,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 12,
+          "fields": 12,
+          "reason": 12,
+          "grade_ok": 12,
+          "modeled": 0,
+          "unsupported_e3": 0,
+          "tasks": 12,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 4,
+          "clean_false": 0,
+          "levels_ok": 8,
+          "stage": {
+            "通过": 12
+          },
+          "totals": {
+            "review": 7579,
+            "extract_in": 0,
+            "extract_out": 0,
+            "tool": 0,
+            "answer": 218,
+            "retry": 0,
+            "cold": 7797,
+            "warm": 7797
+          },
+          "cold": {
+            "total": 7797,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 649.75
+          },
+          "warm": {
+            "total": 7797,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 649.75
+          }
+        },
+        "b3": {
+          "defect": 8,
+          "flagged": 8,
+          "hit": 8,
+          "proven": 7,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 10,
+          "fields": 12,
+          "reason": 10,
+          "grade_ok": 12,
+          "modeled": 0,
+          "unsupported_e3": 0,
+          "tasks": 12,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 4,
+          "clean_false": 0,
+          "levels_ok": 8,
+          "stage": {
+            "通过": 10,
+            "无候选的判定或依据错误": 2
+          },
+          "totals": {
+            "review": 7579,
+            "extract_in": 0,
+            "extract_out": 0,
+            "tool": 0,
+            "answer": 212,
+            "retry": 0,
+            "cold": 7791,
+            "warm": 7791
+          },
+          "cold": {
+            "total": 7791,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 779.1
+          },
+          "warm": {
+            "total": 7791,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 779.1
+          }
+        }
+      },
+      "group": {
+        "压力": {
+          "defect": 24,
+          "flagged": 24,
+          "hit": 24,
+          "proven": 23,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 34,
+          "fields": 36,
+          "reason": 34,
+          "grade_ok": 36,
+          "modeled": 0,
+          "unsupported_e3": 0,
+          "tasks": 36,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 12,
+          "clean_false": 0,
+          "levels_ok": 24,
+          "stage": {
+            "通过": 34,
+            "无候选的判定或依据错误": 2
+          },
+          "totals": {
+            "review": 22737,
+            "extract_in": 0,
+            "extract_out": 0,
+            "tool": 0,
+            "answer": 647,
+            "retry": 0,
+            "cold": 23384,
+            "warm": 23384
+          },
+          "cold": {
+            "total": 23384,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 687.764706
+          },
+          "warm": {
+            "total": 23384,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 687.764706
+          }
+        }
+      },
+      "route": {
+        "True": {
+          "defect": 24,
+          "flagged": 24,
+          "hit": 24,
+          "proven": 23,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 34,
+          "fields": 36,
+          "reason": 34,
+          "grade_ok": 36,
+          "modeled": 0,
+          "unsupported_e3": 0,
+          "tasks": 36,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 12,
+          "clean_false": 0,
+          "levels_ok": 24,
+          "stage": {
+            "通过": 34,
+            "无候选的判定或依据错误": 2
+          },
+          "totals": {
+            "review": 22737,
+            "extract_in": 0,
+            "extract_out": 0,
+            "tool": 0,
+            "answer": 647,
+            "retry": 0,
+            "cold": 23384,
+            "warm": 23384
+          },
+          "cold": {
+            "total": 23384,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 687.764706
+          },
+          "warm": {
+            "total": 23384,
+            "median": 651.5,
+            "p95": 677,
+            "per_success": 687.764706
+          }
+        }
+      },
+      "flow": {
+        "defect": 24,
+        "flagged": 24,
+        "hit": 24,
+        "proven": 23,
+        "missed": 0,
+        "false_alarm": 0,
+        "success": 34,
+        "fields": 36,
+        "reason": 34,
+        "grade_ok": 36,
+        "modeled": 0,
+        "unsupported_e3": 0,
+        "tasks": 36,
+        "miss_rate": 0.0,
+        "false_rate": 0.0,
+        "false_share": 0.0,
+        "clean": 12,
+        "clean_false": 0,
+        "levels_ok": 24,
+        "stage": {
+          "通过": 34,
+          "无候选的判定或依据错误": 2
+        },
+        "totals": {
+          "review": 22737,
+          "extract_in": 0,
+          "extract_out": 0,
+          "tool": 0,
+          "answer": 647,
+          "retry": 0,
+          "cold": 23384,
+          "warm": 23384
+        },
+        "cold": {
+          "total": 23384,
+          "median": 651.5,
+          "p95": 677,
+          "per_success": 687.764706
+        },
+        "warm": {
+          "total": 23384,
+          "median": 651.5,
+          "p95": 677,
+          "per_success": 687.764706
+        }
+      },
+      "cases": {
+        "71": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "72": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "73": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "74": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "75": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "76": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "77": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "78": {
+          "hit": 0,
+          "proven": 0,
+          "success": 2,
+          "false_alarm": 0
+        },
+        "79": {
+          "hit": 3,
+          "proven": 2,
+          "success": 2,
+          "false_alarm": 0
+        },
+        "80": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "81": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "82": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        }
+      }
+    },
+    "d": {
+      "summary": {
+        "defect": 24,
+        "flagged": 24,
+        "hit": 24,
+        "proven": 24,
+        "missed": 0,
+        "false_alarm": 0,
+        "success": 36,
+        "fields": 36,
+        "reason": 36,
+        "grade_ok": 36,
+        "modeled": 36,
+        "unsupported_e3": 0,
+        "tasks": 36,
+        "miss_rate": 0.0,
+        "false_rate": 0.0,
+        "false_share": 0.0,
+        "clean": 12,
+        "clean_false": 0,
+        "levels_ok": 24,
+        "stage": {
+          "通过": 36
+        },
+        "totals": {
+          "review": 22737,
+          "extract_in": 17961,
+          "extract_out": 6159,
+          "tool": 9420,
+          "answer": 654,
+          "retry": 0,
+          "cold": 56931,
+          "warm": 32811
+        },
+        "cold": {
+          "total": 56931,
+          "median": 1619.0,
+          "p95": 1736,
+          "per_success": 1581.416667
+        },
+        "warm": {
+          "total": 32811,
+          "median": 940.0,
+          "p95": 1038,
+          "per_success": 911.416667
+        }
+      },
+      "drift": [],
+      "defect_drift": [],
+      "run": {
+        "d1": {
+          "defect": 8,
+          "flagged": 8,
+          "hit": 8,
+          "proven": 8,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 12,
+          "fields": 12,
+          "reason": 12,
+          "grade_ok": 12,
+          "modeled": 12,
+          "unsupported_e3": 0,
+          "tasks": 12,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 4,
+          "clean_false": 0,
+          "levels_ok": 8,
+          "stage": {
+            "通过": 12
+          },
+          "totals": {
+            "review": 7579,
+            "extract_in": 5987,
+            "extract_out": 2053,
+            "tool": 3140,
+            "answer": 218,
+            "retry": 0,
+            "cold": 18977,
+            "warm": 10937
+          },
+          "cold": {
+            "total": 18977,
+            "median": 1619.0,
+            "p95": 1736,
+            "per_success": 1581.416667
+          },
+          "warm": {
+            "total": 10937,
+            "median": 940.0,
+            "p95": 1038,
+            "per_success": 911.416667
+          }
+        },
+        "d2": {
+          "defect": 8,
+          "flagged": 8,
+          "hit": 8,
+          "proven": 8,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 12,
+          "fields": 12,
+          "reason": 12,
+          "grade_ok": 12,
+          "modeled": 12,
+          "unsupported_e3": 0,
+          "tasks": 12,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 4,
+          "clean_false": 0,
+          "levels_ok": 8,
+          "stage": {
+            "通过": 12
+          },
+          "totals": {
+            "review": 7579,
+            "extract_in": 5987,
+            "extract_out": 2053,
+            "tool": 3140,
+            "answer": 218,
+            "retry": 0,
+            "cold": 18977,
+            "warm": 10937
+          },
+          "cold": {
+            "total": 18977,
+            "median": 1619.0,
+            "p95": 1736,
+            "per_success": 1581.416667
+          },
+          "warm": {
+            "total": 10937,
+            "median": 940.0,
+            "p95": 1038,
+            "per_success": 911.416667
+          }
+        },
+        "d3": {
+          "defect": 8,
+          "flagged": 8,
+          "hit": 8,
+          "proven": 8,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 12,
+          "fields": 12,
+          "reason": 12,
+          "grade_ok": 12,
+          "modeled": 12,
+          "unsupported_e3": 0,
+          "tasks": 12,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 4,
+          "clean_false": 0,
+          "levels_ok": 8,
+          "stage": {
+            "通过": 12
+          },
+          "totals": {
+            "review": 7579,
+            "extract_in": 5987,
+            "extract_out": 2053,
+            "tool": 3140,
+            "answer": 218,
+            "retry": 0,
+            "cold": 18977,
+            "warm": 10937
+          },
+          "cold": {
+            "total": 18977,
+            "median": 1619.0,
+            "p95": 1736,
+            "per_success": 1581.416667
+          },
+          "warm": {
+            "total": 10937,
+            "median": 940.0,
+            "p95": 1038,
+            "per_success": 911.416667
+          }
+        }
+      },
+      "group": {
+        "压力": {
+          "defect": 24,
+          "flagged": 24,
+          "hit": 24,
+          "proven": 24,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 36,
+          "fields": 36,
+          "reason": 36,
+          "grade_ok": 36,
+          "modeled": 36,
+          "unsupported_e3": 0,
+          "tasks": 36,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 12,
+          "clean_false": 0,
+          "levels_ok": 24,
+          "stage": {
+            "通过": 36
+          },
+          "totals": {
+            "review": 22737,
+            "extract_in": 17961,
+            "extract_out": 6159,
+            "tool": 9420,
+            "answer": 654,
+            "retry": 0,
+            "cold": 56931,
+            "warm": 32811
+          },
+          "cold": {
+            "total": 56931,
+            "median": 1619.0,
+            "p95": 1736,
+            "per_success": 1581.416667
+          },
+          "warm": {
+            "total": 32811,
+            "median": 940.0,
+            "p95": 1038,
+            "per_success": 911.416667
+          }
+        }
+      },
+      "route": {
+        "True": {
+          "defect": 24,
+          "flagged": 24,
+          "hit": 24,
+          "proven": 24,
+          "missed": 0,
+          "false_alarm": 0,
+          "success": 36,
+          "fields": 36,
+          "reason": 36,
+          "grade_ok": 36,
+          "modeled": 36,
+          "unsupported_e3": 0,
+          "tasks": 36,
+          "miss_rate": 0.0,
+          "false_rate": 0.0,
+          "false_share": 0.0,
+          "clean": 12,
+          "clean_false": 0,
+          "levels_ok": 24,
+          "stage": {
+            "通过": 36
+          },
+          "totals": {
+            "review": 22737,
+            "extract_in": 17961,
+            "extract_out": 6159,
+            "tool": 9420,
+            "answer": 654,
+            "retry": 0,
+            "cold": 56931,
+            "warm": 32811
+          },
+          "cold": {
+            "total": 56931,
+            "median": 1619.0,
+            "p95": 1736,
+            "per_success": 1581.416667
+          },
+          "warm": {
+            "total": 32811,
+            "median": 940.0,
+            "p95": 1038,
+            "per_success": 911.416667
+          }
+        }
+      },
+      "flow": {
+        "defect": 24,
+        "flagged": 24,
+        "hit": 24,
+        "proven": 24,
+        "missed": 0,
+        "false_alarm": 0,
+        "success": 36,
+        "fields": 36,
+        "reason": 36,
+        "grade_ok": 36,
+        "modeled": 36,
+        "unsupported_e3": 0,
+        "tasks": 36,
+        "miss_rate": 0.0,
+        "false_rate": 0.0,
+        "false_share": 0.0,
+        "clean": 12,
+        "clean_false": 0,
+        "levels_ok": 24,
+        "stage": {
+          "通过": 36
+        },
+        "totals": {
+          "review": 22737,
+          "extract_in": 17961,
+          "extract_out": 6159,
+          "tool": 9420,
+          "answer": 654,
+          "retry": 0,
+          "cold": 56931,
+          "warm": 32811
+        },
+        "cold": {
+          "total": 56931,
+          "median": 1619.0,
+          "p95": 1736,
+          "per_success": 1581.416667
+        },
+        "warm": {
+          "total": 32811,
+          "median": 940.0,
+          "p95": 1038,
+          "per_success": 911.416667
+        }
+      },
+      "cases": {
+        "71": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "72": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "73": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "74": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "75": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "76": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "77": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "78": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "79": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "80": {
+          "hit": 0,
+          "proven": 0,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "81": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        },
+        "82": {
+          "hit": 3,
+          "proven": 3,
+          "success": 3,
+          "false_alarm": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "d-b": {
+      "hit": {
+        "gains": [],
+        "losses": [],
+        "paired_p": 1,
+        "cold": {
+          "delta_per_round": 11182.333333333334,
+          "per_gross_gain": null,
+          "per_net_gain": null
+        },
+        "warm": {
+          "delta_per_round": 3142.3333333333335,
+          "per_gross_gain": null,
+          "per_net_gain": null
+        }
+      },
+      "proven": {
+        "gains": [],
+        "losses": [],
+        "paired_p": 1,
+        "cold": {
+          "delta_per_round": 11182.333333333334,
+          "per_gross_gain": null,
+          "per_net_gain": null
+        },
+        "warm": {
+          "delta_per_round": 3142.3333333333335,
+          "per_gross_gain": null,
+          "per_net_gain": null
+        }
+      },
+      "success": {
+        "gains": [],
+        "losses": [],
+        "paired_p": 1,
+        "cold": {
+          "delta_per_round": 11182.333333333334,
+          "per_gross_gain": null,
+          "per_net_gain": null
+        },
+        "warm": {
+          "delta_per_round": 3142.3333333333335,
+          "per_gross_gain": null,
+          "per_net_gain": null
+        }
+      }
+    }
+  }
+}

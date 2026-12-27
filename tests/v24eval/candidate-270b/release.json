@@ -1,0 +1,51 @@
+{
+  "sources": {
+    "workspace": {
+      "version": "2.7.0",
+      "count": 61,
+      "sha256": "aab003a93b8f46313253932387e3783bffd4aff551139cbfaf4cbe3663a26c24",
+      "path": "G:\\AI\\审查skill\\structured-review",
+      "kind": "directory"
+    },
+    "cc-switch": {
+      "version": "1.1.0",
+      "count": 39,
+      "sha256": "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9",
+      "path": "C:\\Users\\qaz59\\.cc-switch\\skills\\structured-review",
+      "kind": "directory"
+    },
+    "agents": {
+      "version": "2.7.0",
+      "count": 61,
+      "sha256": "aab003a93b8f46313253932387e3783bffd4aff551139cbfaf4cbe3663a26c24",
+      "path": "C:\\Users\\qaz59\\.agents\\skills\\structured-review",
+      "kind": "junction",
+      "target": "G:\\AI\\审查skill\\structured-review",
+      "link": "\\\\?\\G:\\AI\\审查skill\\structured-review"
+    },
+    "codex": {
+      "version": "1.1.0",
+      "count": 39,
+      "sha256": "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9",
+      "path": "C:\\Users\\qaz59\\.codex\\skills\\structured-review",
+      "kind": "symlink",
+      "target": "C:\\Users\\qaz59\\.cc-switch\\skills\\structured-review",
+      "link": "\\\\?\\C:\\Users\\qaz59\\.cc-switch\\skills\\structured-review"
+    }
+  },
+  "manifest_sha256": "8cf3062576a7a36c3b8b2e695383ce38dafd9c86c64901078023f172b4d5f228",
+  "verified_backup": "C:\\Users\\qaz59\\AppData\\Local\\CodexSkillTools\\verified-v270-1798386476668",
+  "rehearsal": {
+    "scope": "temporary-copy",
+    "links": {
+      "agents": "junction",
+      "codex": "junction"
+    },
+    "codex_sha256": [
+      "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9",
+      "aab003a93b8f46313253932387e3783bffd4aff551139cbfaf4cbe3663a26c24",
+      "f70afb5d5b2a83ffeb18375e251fbca090527ceeae6a23099f535f495575baf9"
+    ],
+    "restored": true
+  }
+}

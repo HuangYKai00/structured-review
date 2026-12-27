@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang=zh-CN>
+<meta charset=utf-8>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@DIGEST@@'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>审查记录</title>
+<style>
+body{margin:auto;padding:2vw;max-width:66em;background:#f3f5f8;color:#182940;font:15px/1.7 system-ui;overflow-wrap:anywhere}
+header,nav,h2{display:flex;align-items:center;gap:1vw;flex-wrap:wrap;margin-bottom:1em}
+header,h2{justify-content:space-between}
+small,dt,footer,label{color:#53637b}
+button,select{font:inherit;padding:6px;max-width:100%}
+button,select,summary{cursor:pointer}
+article,section{background:white;padding:1%;overflow:auto}
+article{border-top:4px solid #076}
+summary,td,th{padding:12px}
+summary:hover,dl,pre,th{background:#edf2f8}
+summary>*{margin-right:1vw}
+td,details{border-top:1px solid #e1e7ef}
+span{padding:3px}
+.bad{color:#9f3027}.ok{color:#066654}.wait{color:#875303}
+table{width:100%;text-align:left;min-width:680px}
+td small{display:block}
+dl{display:grid;grid-template-columns:20% 1fr}
+dl,pre{margin:0;padding:2%;overflow:auto}
+dd{margin:0;white-space:pre-wrap}
+@media print{button{display:none}table{min-width:0}td,th{padding:4px}}
+</style>
+<header><b>结构化审查</b><label>轮次<select id=revision></select></label></header>
+<noscript>请启用 JS 或执行 report。</noscript>
+<article id=overview></article>
+<h2>问题台账<small id=count role=status></small></h2>
+<nav aria-label=筛选>
+<label>状态<select id=state></select></label>
+<label>等级<select id=level></select></label>
+<button id=clear>重置筛选</button>
+</nav>
+<section id=issues></section>
+<h2>验收条件<small id=checkCount></small></h2>
+<section id=checks tabindex=0 aria-label=验收条件></section>
+<h2>流程核对</h2>
+<section id=flow></section>
+<footer>离线快照沿用原裁决。仅筛问题，缺记录不算通过。</footer>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), {rounds,graph,titles}=JSON.parse($("data").textContent);
+const list=x=>Array.isArray(x)?x.map(v=>v??{}):[];
+const text=x=>x==null||x===""?"未记录":x===true?"是":x===false?"否":String(x);
+const labels={__proto__:null,
+ open:"开放",verifying:"待验证修复",accepted:"已接受",rejected:"已驳回",closed:"已关闭",deferred:"已延期",
+ pass:"通过",pending:"待验证",fail:"失败",excluded:"已排除",static:"静态材料",runtime:"运行实测",foreground:"真实前台",
+ initial:"首审",supplement:"补证",regression:"复审",acceptance:"验收",fixed:"提交修复",failed:"修复失败",
+ verified:"验证关闭",reject:"驳回",accept:"接受",defer:"延期",reopen:"重开",reclassify:"重分类",
+ loss:"不可逆数据丢失",outage:"系统整体不可用",core:"核心操作受阻",local:"局部违约",minor:"轻微偏差",unknown:"待核实",
+ 
+};
+const label=x=>labels[x]??text(x);
+function el(name,...items){
+ const e=document.createElement(name);
+ for(const v of items)e.append(v instanceof Node?v:text(v));
+ return e;
+}
+function tag(v){
+ const e=el("span",v);
+ e.className=["不通过","失败","P0","P1"].includes(v)?"bad":["通过","已关闭"].includes(v)?"ok":"wait";
+ return e;
+}
+const small=v=>el("small",v);
+function panel(r){
+ const phase=r.standalone_acceptance?"独立验收":label(r.phase), info=$("overview");
+ info.replaceChildren(el("header",tag(r.verdict),small(phase+" · "+text(r.time))),
+   el("h1",r.scope),el("p","依据　"+text(r.basis)));
+ for(const [items,name] of [[r.unavailable,"旧记录有缺口，保留原裁决。"],[r.changes,r.revision===1?"基准　":"变更　"],[r.stop,"停止原因　"]]){
+  if(list(items).length)info.append(el("p",name+items.join("、")));
+ }
+}
+function issue(i){
+ const head=el("summary",small(i.id),tag(i.level),el("b",i.title),el("span",label(i.state)),small(i.grade));
+ const dl=el("dl"), field=(k,v)=>dl.append(el("dt",k),el("dd",v));
+ function proof(name,r){
+  if(r)field(name+"实测记录",[r.origin==="provided"?"所给记录":r.origin==="executed"?"本轮实测":"来源未明",
+   r.environment,r.steps,r.result].join(" · "));
+ }
+ field("阻塞标记",i.blocking);
+ proof("",i.reproduction);
+ const b=i.severity_basis;
+ if(b){
+  field("定级依据",[label(b.impact),b.evidence].filter(Boolean).join(" · "));
+  field("必要项失败",b.required_failed);
+ }
+ field("关联条件",list(i.check_ids).join("、"));
+ for(const k in titles)if(i[k]!=null||k==="evidence")field(titles[k],i[k]);
+ for(const h of list(i.history)){
+  field("第 "+text(h.round)+" 轮 · "+(h.action?label(h.action):"观察")+(h.attempt?" · 第 "+h.attempt+" 次修复":""),
+   h.observation?.evidence??h.evidence);
+  const f=h.observation??h.finding;
+  if(f)proof(text(f.grade)+" ",f.reproduction);
+  if(h.decision||h.reason)field("裁决与理由",[h.decision,h.reason].filter(Boolean).join(" · "));
+  if(h.caused_by)field("关联问题",h.caused_by);
+ }
+ return el("details",head,dl);
+}
+function checks(rows){
+ const table=el("table",el("tr",...["条件","预期","要求/实际","结果","证据"].map(v=>el("th",v))));
+ for(const c of rows){
+  const td=el("td",c.evidence);
+  if(c.counterexample)td.append(small("静态证伪依据　"+c.counterexample));
+  if(c.rechecked)td.append(small("重验　"+c.rechecked));
+  table.append(el("tr",el("td",c.id,small(c.required===true?"必要":c.required===false?"可选":"未记录")),
+   el("td",c.expected),el("td",label(c.method??"static")+" / "+label(c.observed),small("环境　"+text(c.environment))),
+   el("td",tag(label(c.result))),td));
+ }
+ $("checks").replaceChildren(rows.length?table:el("p","未记录条件"));
+ $("checkCount").textContent="共 "+rows.length+" 项";
+}
+function flow(box,{model,unreachable,source}){
+ if(!model)return box.append(el("p","无模型，请查看条件表。"));
+ box.append(el("p","独立模型，入口　"+model.start));
+ if(unreachable.length)box.append(el("p","不可达　"+unreachable.join("、")));
+ for(const e of model.edges){
+  box.append(el("div",e.from+" "+e.action+" → "+e.to+" ",e.failure?tag("失败"):" ",
+   e.evidence?.trim()?small(e.evidence):tag("缺证据")));
+ }
+ box.append(el("details",el("summary","查看 Mermaid 源码"),el("pre",source)));
+}
+const rev=$("revision"), menus=[$("state"),$("level")];
+function render(){
+ const r=rounds[rev.selectedIndex], all=list(r.issues);
+ function filter(){
+  const rows=all.filter(i=>menus.every(s=>!s.value||text(i[s.id])===s.value));
+  $("count").textContent="显示 "+rows.length+" / "+all.length+" 项";
+  const box=$("issues");
+  box.replaceChildren();
+  for(const i of rows)box.append(issue(i));
+  if(!rows.length)box.append(el("p",all.length?"没有符合筛选条件的问题":r.issues?"本轮未记录问题":"未记录问题列表"));
+ }
+ for(const s of menus){
+  s.replaceChildren(new Option("全部",""));
+  for(const v of [...new Set(all.map(i=>text(i[s.id])))].sort())s.add(new Option(label(v),v));
+  s.onchange=filter;
+ }
+ $("clear").onclick=()=>{for(const s of menus)s.value="";filter()};
+ panel(r); filter(); checks(list(r.checks));
+}
+for(const r of rounds)rev.add(new Option("第 "+text(r.revision)+" 轮",r.revision));
+rev.selectedIndex=rounds.length-1;
+rev.onchange=render;
+render(); flow($("flow"),graph??{});
+</script>
+</html>

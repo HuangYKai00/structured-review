@@ -1,0 +1,113 @@
+{
+  "version": "2.1.2",
+  "source": "bd054764c9628458a670590d63f1e3d9e541903cf4a7478055adffe0369e44c6",
+  "agent_skill_architect": {
+    "exit": 0
+  },
+  "skillscheck": {
+    "strict": true,
+    "agents": "codex",
+    "errors": 0,
+    "warnings": 0,
+    "info": 22
+  },
+  "plugin_eval": {
+    "score": 91,
+    "grade": "B",
+    "fail": 0,
+    "warnings": 2,
+    "info": 2,
+    "active": 434,
+    "deferred": 33783,
+    "python_complexity": 77
+  },
+  "skill_judge": {
+    "method": "同三位 AI 评审按 D1–D8 分别对照两版技能包，逐人配对",
+    "baseline": "2.1.1",
+    "baseline_source": "00de7779131e50236f2d9b0d9981a17bd965290cc5f89ed2fbddc3a289e1982e",
+    "paired_before": [
+      [
+        19,
+        15,
+        14,
+        15,
+        15,
+        14,
+        10,
+        13
+      ],
+      [
+        19,
+        14,
+        14,
+        15,
+        14,
+        14,
+        10,
+        13
+      ],
+      [
+        18,
+        14,
+        14,
+        15,
+        14,
+        14,
+        10,
+        13
+      ]
+    ],
+    "final": [
+      [
+        19,
+        15,
+        14,
+        15,
+        15,
+        14,
+        10,
+        13
+      ],
+      [
+        19,
+        14,
+        14,
+        15,
+        14,
+        14,
+        10,
+        13
+      ],
+      [
+        18,
+        14,
+        14,
+        15,
+        14,
+        14,
+        10,
+        13
+      ]
+    ],
+    "paired_totals": [
+      [
+        115,
+        115
+      ],
+      [
+        113,
+        113
+      ],
+      [
+        112,
+        112
+      ]
+    ],
+    "paired_medians": [
+      113,
+      113
+    ],
+    "prior_published_median": 117,
+    "grade": "A"
+  }
+}

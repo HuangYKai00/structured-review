@@ -1,0 +1,227 @@
+{
+  "revision": 1,
+  "time": "2026-12-27T07:55:01.478300+00:00",
+  "stats": {
+    "覆盖项": 2,
+    "检查结果": {
+      "fail": 1,
+      "pending": 1
+    },
+    "问题总数": 2,
+    "分级": {
+      "P1": 1,
+      "S": 1
+    },
+    "状态": {
+      "open": 2
+    }
+  },
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "initial",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "expected": "解析失败可在当前页重试",
+      "result": "fail",
+      "evidence": "prototype.html #error 只有关闭按钮"
+    },
+    {
+      "id": "AC2",
+      "required": true,
+      "expected": "原生窗口焦点恢复",
+      "method": "foreground",
+      "result": "pending",
+      "evidence": "尚未获得前台授权"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "00eedfa72905dda36c5306f0121a60f2da4f5f16fbad1f34d6ceb706fd992ead",
+      "prototype.html": "e39bf37c833463cea3968b9f87b814ed8a9b049979c918755247c0dfd5f2d34a"
+    },
+    "token": "7282741439b7b9b222da62b1b13c70be2a8aeed1db36da07880d96dd2dab111b"
+  },
+  "changes": [
+    "prototype.html",
+    "spec.md"
+  ],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "解析失败无法重试",
+      "level": "P1",
+      "blocking": true,
+      "grade": "E2",
+      "source": "首轮",
+      "location": "prototype.html #error",
+      "expected": "在当前页重试",
+      "actual": "只有关闭",
+      "impact": "失败路径中断",
+      "evidence": "错误分支仅渲染关闭按钮",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "id": "F-001",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "P1",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "prototype.html #error",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "错误分支仅渲染关闭按钮",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        }
+      ],
+      "first": 1
+    },
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "optional-shortcut",
+      "title": "增加快捷键",
+      "level": "S",
+      "blocking": false,
+      "grade": "E1",
+      "source": "建议",
+      "location": "prototype.html #error",
+      "expected": "在当前页重试",
+      "actual": "只有关闭",
+      "impact": "失败路径中断",
+      "evidence": "错误分支仅渲染关闭按钮",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "id": "F-002",
+      "state": "open",
+      "failures": 0,
+      "fingerprint": "0342807a04132af5ebaa4fb65ec702aeb16bf93569bffdeaa67ba0a699c97aff",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "optional-shortcut",
+            "title": "增加快捷键",
+            "level": "S",
+            "blocking": false,
+            "grade": "E1",
+            "source": "建议",
+            "location": "prototype.html #error",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "错误分支仅渲染关闭按钮",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "新增缺陷": 1,
+    "来源-首轮": 1,
+    "S": 1,
+    "来源-建议": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "不通过",
+  "missing_input": false,
+  "request": {
+    "revision": 0,
+    "phase": "initial",
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "7282741439b7b9b222da62b1b13c70be2a8aeed1db36da07880d96dd2dab111b",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "expected": "解析失败可在当前页重试",
+        "result": "fail",
+        "evidence": "prototype.html #error 只有关闭按钮"
+      },
+      {
+        "id": "AC2",
+        "required": true,
+        "expected": "原生窗口焦点恢复",
+        "method": "foreground",
+        "result": "pending",
+        "evidence": "尚未获得前台授权"
+      }
+    ],
+    "findings": [
+      {
+        "requirement": "FR-1",
+        "node": "parse-error",
+        "trigger": "invalid-file",
+        "cause": "missing-retry",
+        "title": "解析失败无法重试",
+        "level": "P1",
+        "blocking": true,
+        "grade": "E2",
+        "source": "首轮",
+        "location": "prototype.html #error",
+        "expected": "在当前页重试",
+        "actual": "只有关闭",
+        "impact": "失败路径中断",
+        "evidence": "错误分支仅渲染关闭按钮",
+        "fix": "保留重试入口",
+        "verify": "触发解析失败后重新提交"
+      },
+      {
+        "requirement": "FR-1",
+        "node": "parse-error",
+        "trigger": "invalid-file",
+        "cause": "optional-shortcut",
+        "title": "增加快捷键",
+        "level": "S",
+        "blocking": false,
+        "grade": "E1",
+        "source": "建议",
+        "location": "prototype.html #error",
+        "expected": "在当前页重试",
+        "actual": "只有关闭",
+        "impact": "失败路径中断",
+        "evidence": "错误分支仅渲染关闭按钮",
+        "fix": "保留重试入口",
+        "verify": "触发解析失败后重新提交"
+      }
+    ],
+    "events": []
+  },
+  "previous": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "checksum": "622ded9fbfc69c1523a505a933f332acedc00eb77574a44833c031823f039736"
+}

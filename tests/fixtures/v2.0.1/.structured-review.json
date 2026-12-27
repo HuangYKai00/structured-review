@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "required_checks": [
+    {
+      "id": "AC1",
+      "method": "static",
+      "expected": "解析失败可在当前页重试"
+    }
+  ]
+}

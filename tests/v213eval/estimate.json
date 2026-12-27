@@ -1,0 +1,40 @@
+{
+  "holdout": {
+    "previous": {
+      "review": 40590,
+      "extract_in": 25791,
+      "extract_out": 8358,
+      "tool": 5556,
+      "answer": 2496,
+      "retry": 0,
+      "cold": 82791,
+      "warm": 48642
+    },
+    "fixed_success": 180,
+    "review": 40629,
+    "tool": 4527,
+    "cold": 81801,
+    "warm": 47652,
+    "per_success": 454.45,
+    "reused": 264.73333333333335
+  },
+  "stress": {
+    "previous": {
+      "review": 22737,
+      "extract_in": 17961,
+      "extract_out": 6159,
+      "tool": 9420,
+      "answer": 654,
+      "retry": 0,
+      "cold": 56931,
+      "warm": 32811
+    },
+    "fixed_success": 36,
+    "review": 22776,
+    "tool": 1371,
+    "cold": 48921,
+    "warm": 24801,
+    "per_success": 1358.9166666666667,
+    "reused": 688.9166666666666
+  }
+}

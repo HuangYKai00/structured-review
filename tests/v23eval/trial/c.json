@@ -1,0 +1,942 @@
+{
+ "102": {
+  "options": {
+   "max_steps": 12,
+   "target": "F",
+   "observe": [
+    "y",
+    "x"
+   ]
+  },
+  "view": "LF,LPIF@10,11"
+ },
+ "103": {
+  "options": {
+   "max_steps": 24,
+   "target": "Q",
+   "observe": [
+    "z",
+    "q",
+    "y"
+   ]
+  },
+  "view": "SQ,SPTSPHJSQ,SPTSPHJSPTSPHNISQ,SPTSPHJSPTSPHNISPTSPHJSQ@010,011,110,111!max_steps"
+ },
+ "104": {
+  "options": {
+   "max_steps": 24,
+   "target": "P",
+   "observe": [
+    "x",
+    "q",
+    "y"
+   ]
+  },
+  "view": "P,URGURMTP,URGURMTURGURMAFP,URGURMTURGURMAFURGURMTP@011,010,111,110!max_steps"
+ },
+ "105": {
+  "options": {
+   "max_steps": 12,
+   "target": "B",
+   "observe": [
+    "x",
+    "p"
+   ]
+  },
+  "view": "NB,NMCB@11,10"
+ },
+ "106": {
+  "options": {
+   "max_steps": 12,
+   "target": "L",
+   "observe": [
+    "z",
+    "r"
+   ]
+  },
+  "view": "IL,IPNL@11,01"
+ },
+ "108": {
+  "options": {
+   "max_steps": 24,
+   "target": "G",
+   "observe": [
+    "q",
+    "y",
+    "x"
+   ]
+  },
+  "view": "PG,JTG,EDG,PNDG@100,000,111,110"
+ },
+ "109": {
+  "options": {
+   "max_steps": 24,
+   "target": "S",
+   "observe": [
+    "p",
+    "q",
+    "s"
+   ]
+  },
+  "view": "S,CLNCLRJS,CLNCLRJCLNCLRIFS,CLNCLRJCLNCLRIFCLNCLRJS@111,110,011,010!max_steps"
+ },
+ "111": {
+  "options": {
+   "max_steps": 12,
+   "target": "I",
+   "observe": [
+    "p",
+    "z"
+   ]
+  },
+  "view": "DI,DPRI@00,10"
+ },
+ "113": {
+  "options": {
+   "max_steps": 24,
+   "target": "D",
+   "observe": [
+    "y",
+    "s",
+    "p"
+   ]
+  },
+  "view": "JD,JPSJPIQJD,JPSJPIQJPSJPIBAJD,JPSJPIQJPSJPIBAJPSJPIQJD@010,011,110,111!max_steps"
+ },
+ "114": {
+  "options": {
+   "max_steps": 24,
+   "target": "M",
+   "observe": [
+    "s",
+    "r",
+    "x"
+   ]
+  },
+  "view": "EM,PBM,SAM,EHAM,PBHBM@000,100,001,010,110"
+ },
+ "117": {
+  "options": {
+   "max_steps": 24,
+   "target": "Q",
+   "observe": [
+    "p",
+    "x",
+    "z"
+   ]
+  },
+  "view": "HQ,DCQ,VSQ@100,101,001"
+ },
+ "119": {
+  "options": {
+   "max_steps": 24,
+   "target": "F",
+   "observe": [
+    "x",
+    "z",
+    "s"
+   ]
+  },
+  "view": "HF,HQMHF,HQMHQDSHQMHQDURHF,HQMHQDSHQMHQDURHQMHF@101,100,001,000!max_steps"
+ },
+ "120": {
+  "options": {
+   "max_steps": 24,
+   "target": "S",
+   "observe": [
+    "z",
+    "r",
+    "q"
+   ]
+  },
+  "view": "PS,PITPS,PITPINHPITPINRLPS,PITPINHPITPINRLPITPS@011,010,111,110!max_steps"
+ },
+ "122": {
+  "options": {
+   "max_steps": 12,
+   "target": "P",
+   "observe": [
+    "q",
+    "s"
+   ]
+  },
+  "view": "NP,NUQP@00,10"
+ },
+ "123": {
+  "options": {
+   "max_steps": 24,
+   "target": "T",
+   "observe": [
+    "q",
+    "s",
+    "p"
+   ]
+  },
+  "view": "LT,KRT,KRART@001,100,110"
+ },
+ "124": {
+  "options": {
+   "max_steps": 12,
+   "target": "S",
+   "observe": [
+    "x",
+    "p"
+   ]
+  },
+  "view": "US@00"
+ },
+ "125": {
+  "options": {
+   "max_steps": 12,
+   "target": "E",
+   "observe": [
+    "y",
+    "p"
+   ]
+  },
+  "view": "KE,KJCE@11,10"
+ },
+ "126": {
+  "options": {
+   "max_steps": 24,
+   "target": "I",
+   "observe": [
+    "x",
+    "s",
+    "q"
+   ]
+  },
+  "view": "LI,RAI,GFI,LKFI,RAKAI@110,111,010,100,101"
+ },
+ "127": {
+  "options": {
+   "max_steps": 12,
+   "target": "J",
+   "observe": [
+    "s",
+    "r"
+   ]
+  },
+  "view": "SJ@01"
+ },
+ "128": {
+  "options": {
+   "max_steps": 24,
+   "target": "E",
+   "observe": [
+    "s",
+    "p",
+    "x"
+   ]
+  },
+  "view": "CE,LAE,VQE,CGQE@010,000,100,001"
+ },
+ "129": {
+  "options": {
+   "max_steps": 24,
+   "target": "C",
+   "observe": [
+    "q",
+    "s",
+    "x"
+   ]
+  },
+  "view": "UC,UBLUC,UBLUBNVUBLUBNFMUC,UBLUBNVUBLUBNFMUBLUC@011,010,111,110!max_steps"
+ },
+ "130": {
+  "options": {
+   "max_steps": 12,
+   "target": "A",
+   "observe": [
+    "r",
+    "q"
+   ]
+  },
+  "view": "EA@11"
+ },
+ "131": {
+  "options": {
+   "max_steps": 12,
+   "target": "G",
+   "observe": [
+    "q",
+    "x"
+   ]
+  },
+  "view": "EG@10"
+ },
+ "136": {
+  "options": {
+   "max_steps": 24,
+   "target": "G",
+   "observe": [
+    "y",
+    "r",
+    "z"
+   ]
+  },
+  "view": "QG,BLG,PEG,QILG@011,110,010,000"
+ },
+ "137": {
+  "options": {
+   "max_steps": 24,
+   "target": "F",
+   "observe": [
+    "q",
+    "x",
+    "r"
+   ]
+  },
+  "view": "MF,IPF,TVF,IPSPF@011,110,101,100"
+ },
+ "140": {
+  "options": {
+   "max_steps": 24,
+   "target": "K",
+   "observe": [
+    "x",
+    "z",
+    "s"
+   ]
+  },
+  "view": "FK,TLK@111,001"
+ },
+ "141": {
+  "options": {
+   "max_steps": 24,
+   "target": "J",
+   "observe": [
+    "q",
+    "y",
+    "s"
+   ]
+  },
+  "view": "KJ,KIBKIGVKJ,KIBKIGVKIBKIGHPKJ,KIBKIGVKIBKIGHPKIBKIGVKJ@100,101,000,001!max_steps"
+ },
+ "142": {
+  "options": {
+   "max_steps": 24,
+   "target": "P",
+   "observe": [
+    "q",
+    "y",
+    "z"
+   ]
+  },
+  "view": "HP,HIBHIUDHP,HIBHIUDHIBHIUARHP,HIBHIUDHIBHIUARHIBHIUDHP@100,101,000,001!max_steps"
+ },
+ "143": {
+  "options": {
+   "max_steps": 24,
+   "target": "V",
+   "observe": [
+    "x",
+    "y",
+    "p"
+   ]
+  },
+  "view": "FV,CNV@111,001"
+ },
+ "146": {
+  "options": {
+   "max_steps": 12,
+   "target": "K",
+   "observe": [
+    "p",
+    "s"
+   ]
+  },
+  "view": "MK@01"
+ },
+ "147": {
+  "options": {
+   "max_steps": 24,
+   "target": "C",
+   "observe": [
+    "p",
+    "r",
+    "z"
+   ]
+  },
+  "view": "LC,IPC,NDC@010,011,001"
+ },
+ "149": {
+  "options": {
+   "max_steps": 24,
+   "target": "S",
+   "observe": [
+    "r",
+    "x",
+    "z"
+   ]
+  },
+  "view": "AS,BIS,LGS@001,011,111"
+ },
+ "150": {
+  "options": {
+   "max_steps": 24,
+   "target": "M",
+   "observe": [
+    "z",
+    "s",
+    "r"
+   ]
+  },
+  "view": "LM,AVM,HUM@010,001,100"
+ },
+ "152": {
+  "options": {
+   "max_steps": 12,
+   "target": "V",
+   "observe": [
+    "s",
+    "q"
+   ]
+  },
+  "view": "AV@10"
+ },
+ "153": {
+  "options": {
+   "max_steps": 24,
+   "target": "C",
+   "observe": [
+    "s",
+    "p",
+    "x"
+   ]
+  },
+  "view": "C,EQSC,EQSEQIGEQSEQIMHC,EQSEQIGEQSEQIMHEQSC@001,000,101,100!max_steps"
+ },
+ "154": {
+  "options": {
+   "max_steps": 24,
+   "target": "J",
+   "observe": [
+    "r",
+    "x",
+    "s"
+   ]
+  },
+  "view": "UJ,DPJ,CVJ,UMVJ,DPMPJ@000,001,110,010,011"
+ },
+ "156": {
+  "options": {
+   "max_steps": 24,
+   "target": "F",
+   "observe": [
+    "x",
+    "s",
+    "q"
+   ]
+  },
+  "view": "BF,CTF,SAF,BNTF@001,110,011,010"
+ },
+ "157": {
+  "options": {
+   "max_steps": 24,
+   "target": "U",
+   "observe": [
+    "x",
+    "y",
+    "q"
+   ]
+  },
+  "view": "NU,JFU,DSU,NISU@000,001,111,101"
+ },
+ "158": {
+  "options": {
+   "max_steps": 12,
+   "target": "H",
+   "observe": [
+    "p",
+    "r"
+   ]
+  },
+  "view": "UH@00"
+ },
+ "159": {
+  "options": {
+   "max_steps": 12,
+   "target": "V",
+   "observe": [
+    "s",
+    "x"
+   ]
+  },
+  "view": "HV,HAQV@01,11"
+ },
+ "160": {
+  "options": {
+   "max_steps": 24,
+   "target": "F",
+   "observe": [
+    "p",
+    "z",
+    "s"
+   ]
+  },
+  "view": "HF,AEF,UIF,HSIF@111,011,001,010"
+ },
+ "162": {
+  "options": {
+   "max_steps": 24,
+   "target": "P",
+   "observe": [
+    "z",
+    "y",
+    "q"
+   ]
+  },
+  "view": "TP,LCP,ERP,ERQRP@111,001,010,000"
+ },
+ "163": {
+  "options": {
+   "max_steps": 24,
+   "target": "K",
+   "observe": [
+    "y",
+    "s",
+    "r"
+   ]
+  },
+  "view": "FK,RMK,DAK,FNMK@110,001,100,000"
+ },
+ "165": {
+  "options": {
+   "max_steps": 24,
+   "target": "C",
+   "observe": [
+    "z",
+    "s",
+    "x"
+   ]
+  },
+  "view": "JC,JLSJLVTJC,JLSJLVTJLSJLVDRJC,JLSJLVTJLSJLVDRJLSJLVTJC@000,001,100,101!max_steps"
+ },
+ "166": {
+  "options": {
+   "max_steps": 24,
+   "target": "N",
+   "observe": [
+    "p",
+    "r",
+    "y"
+   ]
+  },
+  "view": "N,JKRJKLDN,JKRJKLDJKRJKLATN,JKRJKLDJKRJKLATJKRJKLDN@001,000,101,100!max_steps"
+ },
+ "167": {
+  "options": {
+   "max_steps": 24,
+   "target": "E",
+   "observe": [
+    "y",
+    "x",
+    "q"
+   ]
+  },
+  "view": "SE,SAQSE,SAQSALRSAQSALKGSE,SAQSALRSAQSALKGSAQSE@011,010,111,110!max_steps"
+ },
+ "168": {
+  "options": {
+   "max_steps": 24,
+   "target": "T",
+   "observe": [
+    "z",
+    "p",
+    "q"
+   ]
+  },
+  "view": "QT,HVT,GBT,QLBT@001,011,101,000"
+ },
+ "169": {
+  "options": {
+   "max_steps": 24,
+   "target": "P",
+   "observe": [
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  "view": "IP,UKP,GTP,IQTP,UKQKP@111,101,110,011,001"
+ },
+ "170": {
+  "options": {
+   "max_steps": 24,
+   "target": "U",
+   "observe": [
+    "q",
+    "x",
+    "y"
+   ]
+  },
+  "view": "HU,JRU,NMU,HCRU@011,000,001,101"
+ },
+ "173": {
+  "options": {
+   "max_steps": 12,
+   "target": "T",
+   "observe": [
+    "y",
+    "p"
+   ]
+  },
+  "view": "JT,JUST@01,11"
+ },
+ "175": {
+  "options": {
+   "max_steps": 24,
+   "target": "C",
+   "observe": [
+    "q",
+    "r",
+    "x"
+   ]
+  },
+  "view": "NC,BGC,FLC,NDGC,FLDLC@010,011,110,000,100"
+ },
+ "177": {
+  "options": {
+   "max_steps": 24,
+   "target": "M",
+   "observe": [
+    "z",
+    "q",
+    "r"
+   ]
+  },
+  "view": "SM,ABM,ILM,ILNLM@010,110,001,101"
+ },
+ "181": {
+  "options": {
+   "max_steps": 24,
+   "target": "K",
+   "observe": [
+    "y",
+    "x",
+    "r"
+   ]
+  },
+  "view": "MK,MGHMGPBMK,MGHMGPBMGHMGPDFMK,MGHMGPBMGHMGPDFMGHMGPBMK@101,100,001,000!max_steps"
+ },
+ "182": {
+  "options": {
+   "max_steps": 12,
+   "target": "V",
+   "observe": [
+    "y",
+    "x"
+   ]
+  },
+  "view": "DV,DUJV@10,11"
+ },
+ "183": {
+  "options": {
+   "max_steps": 24,
+   "target": "P",
+   "observe": [
+    "r",
+    "y",
+    "q"
+   ]
+  },
+  "view": "AP,ABQABRNAP,ABQABRNABQABRMEAP,ABQABRNABQABRMEABQABRNAP@000,001,100,101!max_steps"
+ },
+ "184": {
+  "options": {
+   "max_steps": 24,
+   "target": "K",
+   "observe": [
+    "z",
+    "r",
+    "q"
+   ]
+  },
+  "view": "PK,PTDPTUFPK,PTDPTUFPTDPTURVPK,PTDPTUFPTDPTURVPTDPTUFPK@101,100,001,000!max_steps"
+ },
+ "186": {
+  "options": {
+   "max_steps": 12,
+   "target": "K",
+   "observe": [
+    "y",
+    "r"
+   ]
+  },
+  "view": "LK,LGDK@01,11"
+ },
+ "188": {
+  "options": {
+   "max_steps": 24,
+   "target": "U",
+   "observe": [
+    "z",
+    "p",
+    "x"
+   ]
+  },
+  "view": "PU,MVU,ATU@011,101,010"
+ },
+ "189": {
+  "options": {
+   "max_steps": 24,
+   "target": "Q",
+   "observe": [
+    "z",
+    "p",
+    "r"
+   ]
+  },
+  "view": "GQ,ILQ,FBQ,GEBQ@100,110,011,010"
+ },
+ "190": {
+  "options": {
+   "max_steps": 24,
+   "target": "P",
+   "observe": [
+    "s",
+    "q",
+    "p"
+   ]
+  },
+  "view": "NP,NAMNAHRNP,NAMNAHRNAMNAHKJNP,NAMNAHRNAMNAHKJNAMNAHRNP@101,100,001,000!max_steps"
+ },
+ "192": {
+  "options": {
+   "max_steps": 24,
+   "target": "V",
+   "observe": [
+    "x",
+    "p",
+    "r"
+   ]
+  },
+  "view": "IV,AMV,FSV,FSBSV@000,010,101,111"
+ },
+ "193": {
+  "options": {
+   "max_steps": 24,
+   "target": "L",
+   "observe": [
+    "p",
+    "s",
+    "r"
+   ]
+  },
+  "view": "L,BDEBDIKL,BDEBDIKBDEBDICRL,BDEBDIKBDEBDICRBDEBDIKL@111,110,011,010!max_steps"
+ },
+ "194": {
+  "options": {
+   "max_steps": 24,
+   "target": "A",
+   "observe": [
+    "s",
+    "p",
+    "y"
+   ]
+  },
+  "view": "HA,IKA,EMA@111,101,010"
+ },
+ "195": {
+  "options": {
+   "max_steps": 12,
+   "target": "F",
+   "observe": [
+    "r",
+    "x"
+   ]
+  },
+  "view": "BF,BGEF@00,10"
+ },
+ "197": {
+  "options": {
+   "max_steps": 24,
+   "target": "H",
+   "observe": [
+    "q",
+    "r",
+    "z"
+   ]
+  },
+  "view": "VH,LBH,MCH,VKBH@011,101,111,110"
+ },
+ "198": {
+  "options": {
+   "max_steps": 24,
+   "target": "M",
+   "observe": [
+    "s",
+    "r",
+    "z"
+   ]
+  },
+  "view": "PM,VCM,UQM,PSQM@000,010,110,011"
+ },
+ "199": {
+  "options": {
+   "max_steps": 24,
+   "target": "U",
+   "observe": [
+    "z",
+    "p",
+    "r"
+   ]
+  },
+  "view": "BU,EQU,RGU,BAQU,RGAGU@110,111,010,100,000"
+ },
+ "201": {
+  "options": {
+   "max_steps": 24,
+   "target": "S",
+   "observe": [
+    "p",
+    "r",
+    "x"
+   ]
+  },
+  "view": "FS,UJS,DTS,FAJS@001,010,101,011"
+ },
+ "202": {
+  "options": {
+   "max_steps": 24,
+   "target": "U",
+   "observe": [
+    "z",
+    "r",
+    "y"
+   ]
+  },
+  "view": "U,CAICAJFU,CAICAJFCAICAJSNU,CAICAJFCAICAJSNCAICAJFU@000,001,100,101!max_steps"
+ },
+ "203": {
+  "options": {
+   "max_steps": 24,
+   "target": "T",
+   "observe": [
+    "p",
+    "z",
+    "q"
+   ]
+  },
+  "view": "MT,LJT,HNT,MGJT@110,111,100,010"
+ },
+ "206": {
+  "options": {
+   "max_steps": 24,
+   "target": "I",
+   "observe": [
+    "r",
+    "x",
+    "q"
+   ]
+  },
+  "view": "MI,UHI,JGI,MTGI,UHTHI@111,110,001,011,010"
+ },
+ "208": {
+  "options": {
+   "max_steps": 12,
+   "target": "L",
+   "observe": [
+    "x",
+    "q"
+   ]
+  },
+  "view": "QL@01"
+ },
+ "210": {
+  "options": {
+   "max_steps": 24,
+   "target": "I",
+   "observe": [
+    "y",
+    "p",
+    "r"
+   ]
+  },
+  "view": "VI,NMI,GSI,VKSI@100,110,011,111"
+ },
+ "213": {
+  "options": {
+   "max_steps": 24,
+   "target": "N",
+   "observe": [
+    "s",
+    "p",
+    "z"
+   ]
+  },
+  "view": "VN,HRN,BLN,VFLN@101,100,011,111"
+ },
+ "214": {
+  "options": {
+   "max_steps": 24,
+   "target": "A",
+   "observe": [
+    "r",
+    "y",
+    "z"
+   ]
+  },
+  "view": "LA,TKA,TKDKA@001,111,110"
+ },
+ "215": {
+  "options": {
+   "max_steps": 24,
+   "target": "N",
+   "observe": [
+    "x",
+    "z",
+    "y"
+   ]
+  },
+  "view": "DN,GCN,GCMCN@110,000,001"
+ },
+ "216": {
+  "options": {
+   "max_steps": 24,
+   "target": "K",
+   "observe": [
+    "p",
+    "y",
+    "r"
+   ]
+  },
+  "view": "AK,ARSARULAK,ARSARULARSARUQBAK,ARSARULARSARUQBARSARULAK@011,010,111,110!max_steps"
+ },
+ "217": {
+  "options": {
+   "max_steps": 12,
+   "target": "J",
+   "observe": [
+    "y",
+    "s"
+   ]
+  },
+  "view": "UJ,UIVJ@01,00"
+ },
+ "218": {
+  "options": {
+   "max_steps": 24,
+   "target": "Q",
+   "observe": [
+    "x",
+    "p",
+    "q"
+   ]
+  },
+  "view": "EQ,RTQ,AVQ@101,100,011"
+ },
+ "220": {
+  "options": {
+   "max_steps": 24,
+   "target": "R",
+   "observe": [
+    "p",
+    "z",
+    "r"
+   ]
+  },
+  "view": "CR,QFR,BNR,QFGFR@111,001,110,000"
+ }
+}

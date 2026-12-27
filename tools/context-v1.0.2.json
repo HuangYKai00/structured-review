@@ -1,0 +1,211 @@
+{
+  "encoding": "cl100k_base",
+  "files": {
+    "SKILL.md": 1153,
+    "agents/openai.yaml": 111,
+    "checklists/acceptance.md": 137,
+    "checklists/implementation.md": 156,
+    "checklists/planning.md": 154,
+    "checklists/prototype.md": 144,
+    "checklists/regression.md": 128,
+    "checklists/requirements.md": 145,
+    "checklists/workflow.md": 152,
+    "evals/evals.json": 578,
+    "references/acceptance.md": 442,
+    "references/deduplication.md": 193,
+    "references/evidence-policy.md": 339,
+    "references/incremental-review.md": 297,
+    "references/persistence.md": 438,
+    "references/record-events.md": 415,
+    "references/record-schema.md": 1308,
+    "references/review-protocol.md": 441,
+    "references/stop-conditions.md": 283,
+    "scripts/ledger.py": 914,
+    "scripts/lifecycle.py": 1320,
+    "scripts/queries.py": 889,
+    "scripts/report.py": 914,
+    "scripts/review.py": 1277,
+    "scripts/snapshot.py": 518,
+    "scripts/validate.py": 1807,
+    "scripts/verdict.py": 341,
+    "templates/coverage-matrix.md": 176,
+    "templates/issue-ledger.md": 103,
+    "templates/review-plan.md": 93,
+    "templates/review-report.md": 201,
+    "templates/round.json": 352
+  },
+  "routes": {
+    "文字首审": {
+      "tokens": 1153,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    "快速流程": {
+      "tokens": 1305,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md"
+      ]
+    },
+    "标准流程（需反证和归并）": {
+      "tokens": 1837,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md"
+      ]
+    },
+    "深度原型与流程（含裁决）": {
+      "tokens": 3147,
+      "files": [
+        "SKILL.md",
+        "checklists/prototype.md",
+        "checklists/workflow.md",
+        "references/review-protocol.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/acceptance.md"
+      ]
+    },
+    "独立验收": {
+      "tokens": 1732,
+      "files": [
+        "SKILL.md",
+        "checklists/acceptance.md",
+        "references/acceptance.md"
+      ]
+    },
+    "复审流程（临时）": {
+      "tokens": 2545,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md"
+      ]
+    },
+    "复审流程（查台账）": {
+      "tokens": 2983,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/persistence.md"
+      ]
+    },
+    "复审流程（含事件写入）": {
+      "tokens": 5058,
+      "files": [
+        "SKILL.md",
+        "checklists/workflow.md",
+        "checklists/regression.md",
+        "references/incremental-review.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/stop-conditions.md",
+        "references/persistence.md",
+        "templates/round.json",
+        "references/record-schema.md",
+        "references/record-events.md"
+      ]
+    },
+    "需求首审（定级）": {
+      "tokens": 1637,
+      "files": [
+        "SKILL.md",
+        "checklists/requirements.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "规划首审（定级）": {
+      "tokens": 1646,
+      "files": [
+        "SKILL.md",
+        "checklists/planning.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "原型首审（定级）": {
+      "tokens": 1636,
+      "files": [
+        "SKILL.md",
+        "checklists/prototype.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "实现首审（定级）": {
+      "tokens": 1648,
+      "files": [
+        "SKILL.md",
+        "checklists/implementation.md",
+        "references/evidence-policy.md"
+      ]
+    },
+    "方法对照题组（跨对象，各资源只读一次）": {
+      "tokens": 4164,
+      "files": [
+        "SKILL.md",
+        "checklists/requirements.md",
+        "checklists/planning.md",
+        "checklists/prototype.md",
+        "checklists/workflow.md",
+        "checklists/implementation.md",
+        "checklists/regression.md",
+        "checklists/acceptance.md",
+        "references/review-protocol.md",
+        "references/evidence-policy.md",
+        "references/deduplication.md",
+        "references/incremental-review.md",
+        "references/stop-conditions.md",
+        "references/acceptance.md"
+      ]
+    }
+  },
+  "records": {
+    "stopped": {
+      "sha256": "f0d2e49fbcd11f1c42b9144dc2dcd4170bef27dd329bd8e01dfbf92836522103",
+      "show": 1338,
+      "summary": 143,
+      "summary+issue": 618,
+      "report_sha256": "1e7fbd56d3a2d6e69edc24dec5e0a6c5ce58faa9efeded5eca0f733fb6722030"
+    },
+    "legacy": {
+      "sha256": "cc43363b90cab54ff703fee44ccba7b7bf3e5cf1df73e13a8e205812dce10257",
+      "show": 1893,
+      "summary": 147,
+      "summary+issue": 658,
+      "report_sha256": "de4e1323c3203ea7b08bfcba75f6bc2ae7f6ef141e0d1e51ff39beb8c5fc433b"
+    },
+    "mixed": {
+      "sha256": "0444db8c6ff60d5c1b11b0e4db82202d8050e8710c610c044fd1869359694e3f",
+      "show": 2276,
+      "summary": 163,
+      "summary+issue": 717,
+      "report_sha256": "cc045df05277fdfba26da12d0285373304a05edbde62b0fb27e3e7e8a91c93d2"
+    },
+    "retry": {
+      "sha256": "0a938c1c267546982a65c3269ea346f040e65e579b2fdc359e0abc4543b64d21",
+      "show": 1418,
+      "summary": 144,
+      "summary+issue": 645,
+      "report_sha256": "50e4080d46abdf0964fcce8654a3cc8cbc49010d83ff51b790675a1d0467164a"
+    },
+    "large": {
+      "sha256": "02bfd901a10ca2bc9c3ab833ebd2d10f685b84a2928e4cf36dca58ac92682afa",
+      "show": 24240,
+      "summary": 347,
+      "summary+issue": 853,
+      "report_sha256": "37b1342b292bb6cbf32db60944827213042c9ffa0c2261ce95683a5afd3e3429"
+    }
+  }
+}

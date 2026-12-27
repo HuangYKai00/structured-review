@@ -1,0 +1,9 @@
+{
+  "tests": 5,
+  "exit": 1,
+  "failures": {
+    "test_e3_placeholders": "ValueError not raised",
+    "test_raise_requires_new_proof": "ValueError not raised",
+    "test_shortcut_and_longer_exit": "terminal=False"
+  }
+}

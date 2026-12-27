@@ -1,0 +1,3474 @@
+{
+  "a": {
+    "summary": {
+      "tasks": 42,
+      "correct": 42,
+      "errors": {
+        "category": 0,
+        "level": 0,
+        "grade": 0,
+        "block": 0,
+        "source": 0,
+        "environment": 0,
+        "chain": 0
+      },
+      "missed": 0,
+      "false_alarm": 0,
+      "upgrade": 0,
+      "unsupported_e3": 0,
+      "chains": 12,
+      "cost": {
+        "review_input": {
+          "median": 140.0,
+          "p95": 275,
+          "total": 6957
+        },
+        "extraction_input": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "extraction_output": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "tool_output": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "answer": {
+          "median": 40.0,
+          "p95": 48,
+          "total": 1695
+        },
+        "retry": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "total": {
+          "median": 178.5,
+          "p95": 320,
+          "total": 8652
+        }
+      },
+      "per_success": 206.0
+    },
+    "drift": {
+      "category": [],
+      "level": [],
+      "grade": [],
+      "block": [],
+      "source": [],
+      "environment": [],
+      "chain": []
+    },
+    "rows": [
+      {
+        "id": "01",
+        "run": "a1",
+        "cost": {
+          "review_input": 234,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 36,
+          "retry": 0,
+          "total": 270
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "a1",
+        "cost": {
+          "review_input": 222,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 32,
+          "retry": 0,
+          "total": 254
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "a1",
+        "cost": {
+          "review_input": 275,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 47,
+          "retry": 0,
+          "total": 322
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "a1",
+        "cost": {
+          "review_input": 217,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 46,
+          "retry": 0,
+          "total": 263
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "a1",
+        "cost": {
+          "review_input": 214,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 37,
+          "retry": 0,
+          "total": 251
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "a1",
+        "cost": {
+          "review_input": 179,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 33,
+          "retry": 0,
+          "total": 212
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "a1",
+        "cost": {
+          "review_input": 100,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 141
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "a1",
+        "cost": {
+          "review_input": 106,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 150
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "a1",
+        "cost": {
+          "review_input": 118,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 35,
+          "retry": 0,
+          "total": 153
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "a1",
+        "cost": {
+          "review_input": 116,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 37,
+          "retry": 0,
+          "total": 153
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "a1",
+        "cost": {
+          "review_input": 146,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 184
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "a1",
+        "cost": {
+          "review_input": 128,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 171
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "a1",
+        "cost": {
+          "review_input": 130,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 33,
+          "retry": 0,
+          "total": 163
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "a1",
+        "cost": {
+          "review_input": 134,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 172
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "a2",
+        "cost": {
+          "review_input": 234,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 36,
+          "retry": 0,
+          "total": 270
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "a2",
+        "cost": {
+          "review_input": 222,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 32,
+          "retry": 0,
+          "total": 254
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "a2",
+        "cost": {
+          "review_input": 275,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 320
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "a2",
+        "cost": {
+          "review_input": 217,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 48,
+          "retry": 0,
+          "total": 265
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "a2",
+        "cost": {
+          "review_input": 214,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 48,
+          "retry": 0,
+          "total": 262
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "a2",
+        "cost": {
+          "review_input": 179,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 217
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "a2",
+        "cost": {
+          "review_input": 100,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 140
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "a2",
+        "cost": {
+          "review_input": 106,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 151
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "a2",
+        "cost": {
+          "review_input": 118,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 158
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "a2",
+        "cost": {
+          "review_input": 116,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 160
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "a2",
+        "cost": {
+          "review_input": 146,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 190
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "a2",
+        "cost": {
+          "review_input": 128,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 173
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "a2",
+        "cost": {
+          "review_input": 130,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 33,
+          "retry": 0,
+          "total": 163
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "a2",
+        "cost": {
+          "review_input": 134,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 172
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "a3",
+        "cost": {
+          "review_input": 234,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 39,
+          "retry": 0,
+          "total": 273
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "a3",
+        "cost": {
+          "review_input": 222,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 37,
+          "retry": 0,
+          "total": 259
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "a3",
+        "cost": {
+          "review_input": 275,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 46,
+          "retry": 0,
+          "total": 321
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "a3",
+        "cost": {
+          "review_input": 217,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 261
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "a3",
+        "cost": {
+          "review_input": 214,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 50,
+          "retry": 0,
+          "total": 264
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "a3",
+        "cost": {
+          "review_input": 179,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 217
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "a3",
+        "cost": {
+          "review_input": 100,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 141
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "a3",
+        "cost": {
+          "review_input": 106,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 148
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "a3",
+        "cost": {
+          "review_input": 118,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 156
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "a3",
+        "cost": {
+          "review_input": 116,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 47,
+          "retry": 0,
+          "total": 163
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "a3",
+        "cost": {
+          "review_input": 146,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 189
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "a3",
+        "cost": {
+          "review_input": 128,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 171
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "a3",
+        "cost": {
+          "review_input": 130,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 35,
+          "retry": 0,
+          "total": 165
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "a3",
+        "cost": {
+          "review_input": 134,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 36,
+          "retry": 0,
+          "total": 170
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      }
+    ]
+  },
+  "b": {
+    "summary": {
+      "tasks": 42,
+      "correct": 42,
+      "errors": {
+        "category": 0,
+        "level": 0,
+        "grade": 0,
+        "block": 0,
+        "source": 0,
+        "environment": 0,
+        "chain": 0
+      },
+      "missed": 0,
+      "false_alarm": 0,
+      "upgrade": 0,
+      "unsupported_e3": 0,
+      "chains": 12,
+      "cost": {
+        "review_input": {
+          "median": 219.0,
+          "p95": 353,
+          "total": 10260
+        },
+        "extraction_input": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "extraction_output": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "tool_output": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "answer": {
+          "median": 43.0,
+          "p95": 53,
+          "total": 1854
+        },
+        "retry": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "total": {
+          "median": 258.5,
+          "p95": 401,
+          "total": 12114
+        }
+      },
+      "per_success": 288.43
+    },
+    "drift": {
+      "category": [],
+      "level": [],
+      "grade": [],
+      "block": [],
+      "source": [],
+      "environment": [],
+      "chain": []
+    },
+    "rows": [
+      {
+        "id": "01",
+        "run": "b1",
+        "cost": {
+          "review_input": 313,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 354
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "b1",
+        "cost": {
+          "review_input": 301,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 35,
+          "retry": 0,
+          "total": 336
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "b1",
+        "cost": {
+          "review_input": 353,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 48,
+          "retry": 0,
+          "total": 401
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "b1",
+        "cost": {
+          "review_input": 295,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 47,
+          "retry": 0,
+          "total": 342
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "b1",
+        "cost": {
+          "review_input": 292,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 49,
+          "retry": 0,
+          "total": 341
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "b1",
+        "cost": {
+          "review_input": 257,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 295
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "b1",
+        "cost": {
+          "review_input": 178,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 223
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "b1",
+        "cost": {
+          "review_input": 185,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 49,
+          "retry": 0,
+          "total": 234
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "b1",
+        "cost": {
+          "review_input": 197,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 240
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "b1",
+        "cost": {
+          "review_input": 195,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 238
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "b1",
+        "cost": {
+          "review_input": 225,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 263
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "b1",
+        "cost": {
+          "review_input": 207,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 252
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "b1",
+        "cost": {
+          "review_input": 209,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 251
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "b1",
+        "cost": {
+          "review_input": 213,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 254
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "b2",
+        "cost": {
+          "review_input": 313,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 39,
+          "retry": 0,
+          "total": 352
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "b2",
+        "cost": {
+          "review_input": 301,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 36,
+          "retry": 0,
+          "total": 337
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "b2",
+        "cost": {
+          "review_input": 353,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 51,
+          "retry": 0,
+          "total": 404
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "b2",
+        "cost": {
+          "review_input": 295,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 50,
+          "retry": 0,
+          "total": 345
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "b2",
+        "cost": {
+          "review_input": 292,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 53,
+          "retry": 0,
+          "total": 345
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "b2",
+        "cost": {
+          "review_input": 257,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 39,
+          "retry": 0,
+          "total": 296
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "b2",
+        "cost": {
+          "review_input": 178,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 39,
+          "retry": 0,
+          "total": 217
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "b2",
+        "cost": {
+          "review_input": 185,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 50,
+          "retry": 0,
+          "total": 235
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "b2",
+        "cost": {
+          "review_input": 197,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 238
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "b2",
+        "cost": {
+          "review_input": 195,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 240
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "b2",
+        "cost": {
+          "review_input": 225,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 267
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "b2",
+        "cost": {
+          "review_input": 207,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 252
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "b2",
+        "cost": {
+          "review_input": 209,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 247
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "b2",
+        "cost": {
+          "review_input": 213,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 253
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "b3",
+        "cost": {
+          "review_input": 313,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 355
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "b3",
+        "cost": {
+          "review_input": 301,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 339
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "b3",
+        "cost": {
+          "review_input": 353,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 51,
+          "retry": 0,
+          "total": 404
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "b3",
+        "cost": {
+          "review_input": 295,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 53,
+          "retry": 0,
+          "total": 348
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "b3",
+        "cost": {
+          "review_input": 292,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 53,
+          "retry": 0,
+          "total": 345
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "b3",
+        "cost": {
+          "review_input": 257,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 301
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "b3",
+        "cost": {
+          "review_input": 178,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 221
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "b3",
+        "cost": {
+          "review_input": 185,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 52,
+          "retry": 0,
+          "total": 237
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "b3",
+        "cost": {
+          "review_input": 197,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 49,
+          "retry": 0,
+          "total": 246
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "b3",
+        "cost": {
+          "review_input": 195,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 46,
+          "retry": 0,
+          "total": 241
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "b3",
+        "cost": {
+          "review_input": 225,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 268
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "b3",
+        "cost": {
+          "review_input": 207,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 252
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "b3",
+        "cost": {
+          "review_input": 209,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 252
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "b3",
+        "cost": {
+          "review_input": 213,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 253
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      }
+    ]
+  },
+  "c": {
+    "summary": {
+      "tasks": 42,
+      "correct": 41,
+      "errors": {
+        "category": 0,
+        "level": 1,
+        "grade": 0,
+        "block": 0,
+        "source": 0,
+        "environment": 0,
+        "chain": 0
+      },
+      "missed": 0,
+      "false_alarm": 0,
+      "upgrade": 0,
+      "unsupported_e3": 0,
+      "chains": 12,
+      "cost": {
+        "review_input": {
+          "median": 140.0,
+          "p95": 275,
+          "total": 6957
+        },
+        "extraction_input": {
+          "median": 0.0,
+          "p95": 259,
+          "total": 4146
+        },
+        "extraction_output": {
+          "median": 0.0,
+          "p95": 225,
+          "total": 3636
+        },
+        "tool_output": {
+          "median": 0.0,
+          "p95": 354,
+          "total": 5595
+        },
+        "answer": {
+          "median": 42.0,
+          "p95": 48,
+          "total": 1750
+        },
+        "retry": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "total": {
+          "median": 180.0,
+          "p95": 1160,
+          "total": 22084
+        }
+      },
+      "per_success": 538.63
+    },
+    "drift": {
+      "category": [],
+      "level": [
+        "04"
+      ],
+      "grade": [],
+      "block": [],
+      "source": [],
+      "environment": [],
+      "chain": []
+    },
+    "rows": [
+      {
+        "id": "01",
+        "run": "c1",
+        "cost": {
+          "review_input": 234,
+          "extraction_input": 241,
+          "extraction_output": 210,
+          "tool_output": 311,
+          "answer": 42,
+          "retry": 0,
+          "total": 1038
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "c1",
+        "cost": {
+          "review_input": 222,
+          "extraction_input": 237,
+          "extraction_output": 206,
+          "tool_output": 311,
+          "answer": 36,
+          "retry": 0,
+          "total": 1012
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "c1",
+        "cost": {
+          "review_input": 275,
+          "extraction_input": 259,
+          "extraction_output": 225,
+          "tool_output": 354,
+          "answer": 49,
+          "retry": 0,
+          "total": 1162
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "c1",
+        "cost": {
+          "review_input": 217,
+          "extraction_input": 220,
+          "extraction_output": 202,
+          "tool_output": 322,
+          "answer": 44,
+          "retry": 0,
+          "total": 1005
+        },
+        "errors": [
+          "level"
+        ],
+        "correct": false,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "c1",
+        "cost": {
+          "review_input": 214,
+          "extraction_input": 222,
+          "extraction_output": 198,
+          "tool_output": 308,
+          "answer": 41,
+          "retry": 0,
+          "total": 983
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "c1",
+        "cost": {
+          "review_input": 179,
+          "extraction_input": 203,
+          "extraction_output": 171,
+          "tool_output": 259,
+          "answer": 41,
+          "retry": 0,
+          "total": 853
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "c1",
+        "cost": {
+          "review_input": 100,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 140
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "c1",
+        "cost": {
+          "review_input": 106,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 151
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "c1",
+        "cost": {
+          "review_input": 118,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 159
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "c1",
+        "cost": {
+          "review_input": 116,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 160
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "c1",
+        "cost": {
+          "review_input": 146,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 189
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "c1",
+        "cost": {
+          "review_input": 128,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 173
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "c1",
+        "cost": {
+          "review_input": 130,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 35,
+          "retry": 0,
+          "total": 165
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "c1",
+        "cost": {
+          "review_input": 134,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 172
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "c2",
+        "cost": {
+          "review_input": 234,
+          "extraction_input": 241,
+          "extraction_output": 210,
+          "tool_output": 311,
+          "answer": 40,
+          "retry": 0,
+          "total": 1036
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "c2",
+        "cost": {
+          "review_input": 222,
+          "extraction_input": 237,
+          "extraction_output": 206,
+          "tool_output": 311,
+          "answer": 34,
+          "retry": 0,
+          "total": 1010
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "c2",
+        "cost": {
+          "review_input": 275,
+          "extraction_input": 259,
+          "extraction_output": 225,
+          "tool_output": 354,
+          "answer": 48,
+          "retry": 0,
+          "total": 1161
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "c2",
+        "cost": {
+          "review_input": 217,
+          "extraction_input": 220,
+          "extraction_output": 202,
+          "tool_output": 322,
+          "answer": 46,
+          "retry": 0,
+          "total": 1007
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "c2",
+        "cost": {
+          "review_input": 214,
+          "extraction_input": 222,
+          "extraction_output": 198,
+          "tool_output": 308,
+          "answer": 53,
+          "retry": 0,
+          "total": 995
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "c2",
+        "cost": {
+          "review_input": 179,
+          "extraction_input": 203,
+          "extraction_output": 171,
+          "tool_output": 259,
+          "answer": 44,
+          "retry": 0,
+          "total": 856
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "c2",
+        "cost": {
+          "review_input": 100,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 140
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "c2",
+        "cost": {
+          "review_input": 106,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 151
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "c2",
+        "cost": {
+          "review_input": 118,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 162
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "c2",
+        "cost": {
+          "review_input": 116,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 160
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "c2",
+        "cost": {
+          "review_input": 146,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 187
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "c2",
+        "cost": {
+          "review_input": 128,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 173
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "c2",
+        "cost": {
+          "review_input": 130,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 37,
+          "retry": 0,
+          "total": 167
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "c2",
+        "cost": {
+          "review_input": 134,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 172
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "c3",
+        "cost": {
+          "review_input": 234,
+          "extraction_input": 241,
+          "extraction_output": 210,
+          "tool_output": 311,
+          "answer": 40,
+          "retry": 0,
+          "total": 1036
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "c3",
+        "cost": {
+          "review_input": 222,
+          "extraction_input": 237,
+          "extraction_output": 206,
+          "tool_output": 311,
+          "answer": 34,
+          "retry": 0,
+          "total": 1010
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "c3",
+        "cost": {
+          "review_input": 275,
+          "extraction_input": 259,
+          "extraction_output": 225,
+          "tool_output": 354,
+          "answer": 47,
+          "retry": 0,
+          "total": 1160
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "c3",
+        "cost": {
+          "review_input": 217,
+          "extraction_input": 220,
+          "extraction_output": 202,
+          "tool_output": 322,
+          "answer": 43,
+          "retry": 0,
+          "total": 1004
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "c3",
+        "cost": {
+          "review_input": 214,
+          "extraction_input": 222,
+          "extraction_output": 198,
+          "tool_output": 308,
+          "answer": 45,
+          "retry": 0,
+          "total": 987
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "c3",
+        "cost": {
+          "review_input": 179,
+          "extraction_input": 203,
+          "extraction_output": 171,
+          "tool_output": 259,
+          "answer": 37,
+          "retry": 0,
+          "total": 849
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "c3",
+        "cost": {
+          "review_input": 100,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 142
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "c3",
+        "cost": {
+          "review_input": 106,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 151
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "c3",
+        "cost": {
+          "review_input": 118,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 36,
+          "retry": 0,
+          "total": 154
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "c3",
+        "cost": {
+          "review_input": 116,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 158
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "c3",
+        "cost": {
+          "review_input": 146,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 189
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "c3",
+        "cost": {
+          "review_input": 128,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 169
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "c3",
+        "cost": {
+          "review_input": 130,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 34,
+          "retry": 0,
+          "total": 164
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "c3",
+        "cost": {
+          "review_input": 134,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 172
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      }
+    ]
+  },
+  "d": {
+    "summary": {
+      "tasks": 42,
+      "correct": 42,
+      "errors": {
+        "category": 0,
+        "level": 0,
+        "grade": 0,
+        "block": 0,
+        "source": 0,
+        "environment": 0,
+        "chain": 0
+      },
+      "missed": 0,
+      "false_alarm": 0,
+      "upgrade": 0,
+      "unsupported_e3": 0,
+      "chains": 12,
+      "cost": {
+        "review_input": {
+          "median": 219.0,
+          "p95": 353,
+          "total": 10260
+        },
+        "extraction_input": {
+          "median": 0.0,
+          "p95": 259,
+          "total": 4146
+        },
+        "extraction_output": {
+          "median": 0.0,
+          "p95": 225,
+          "total": 3636
+        },
+        "tool_output": {
+          "median": 0.0,
+          "p95": 354,
+          "total": 5595
+        },
+        "answer": {
+          "median": 45.0,
+          "p95": 53,
+          "total": 1919
+        },
+        "retry": {
+          "median": 0.0,
+          "p95": 0,
+          "total": 0
+        },
+        "total": {
+          "median": 261.5,
+          "p95": 1238,
+          "total": 25556
+        }
+      },
+      "per_success": 608.48
+    },
+    "drift": {
+      "category": [],
+      "level": [],
+      "grade": [],
+      "block": [],
+      "source": [],
+      "environment": [],
+      "chain": []
+    },
+    "rows": [
+      {
+        "id": "01",
+        "run": "d1",
+        "cost": {
+          "review_input": 313,
+          "extraction_input": 241,
+          "extraction_output": 210,
+          "tool_output": 311,
+          "answer": 42,
+          "retry": 0,
+          "total": 1117
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "d1",
+        "cost": {
+          "review_input": 301,
+          "extraction_input": 237,
+          "extraction_output": 206,
+          "tool_output": 311,
+          "answer": 39,
+          "retry": 0,
+          "total": 1094
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "d1",
+        "cost": {
+          "review_input": 353,
+          "extraction_input": 259,
+          "extraction_output": 225,
+          "tool_output": 354,
+          "answer": 52,
+          "retry": 0,
+          "total": 1243
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "d1",
+        "cost": {
+          "review_input": 295,
+          "extraction_input": 220,
+          "extraction_output": 202,
+          "tool_output": 322,
+          "answer": 50,
+          "retry": 0,
+          "total": 1089
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "d1",
+        "cost": {
+          "review_input": 292,
+          "extraction_input": 222,
+          "extraction_output": 198,
+          "tool_output": 308,
+          "answer": 52,
+          "retry": 0,
+          "total": 1072
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "d1",
+        "cost": {
+          "review_input": 257,
+          "extraction_input": 203,
+          "extraction_output": 171,
+          "tool_output": 259,
+          "answer": 42,
+          "retry": 0,
+          "total": 932
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "d1",
+        "cost": {
+          "review_input": 178,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 223
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "d1",
+        "cost": {
+          "review_input": 185,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 52,
+          "retry": 0,
+          "total": 237
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "d1",
+        "cost": {
+          "review_input": 197,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 241
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "d1",
+        "cost": {
+          "review_input": 195,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 237
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "d1",
+        "cost": {
+          "review_input": 225,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 270
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "d1",
+        "cost": {
+          "review_input": 207,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 49,
+          "retry": 0,
+          "total": 256
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "d1",
+        "cost": {
+          "review_input": 209,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 253
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "d1",
+        "cost": {
+          "review_input": 213,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 256
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "d2",
+        "cost": {
+          "review_input": 313,
+          "extraction_input": 241,
+          "extraction_output": 210,
+          "tool_output": 311,
+          "answer": 40,
+          "retry": 0,
+          "total": 1115
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "d2",
+        "cost": {
+          "review_input": 301,
+          "extraction_input": 237,
+          "extraction_output": 206,
+          "tool_output": 311,
+          "answer": 37,
+          "retry": 0,
+          "total": 1092
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "d2",
+        "cost": {
+          "review_input": 353,
+          "extraction_input": 259,
+          "extraction_output": 225,
+          "tool_output": 354,
+          "answer": 47,
+          "retry": 0,
+          "total": 1238
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "d2",
+        "cost": {
+          "review_input": 295,
+          "extraction_input": 220,
+          "extraction_output": 202,
+          "tool_output": 322,
+          "answer": 48,
+          "retry": 0,
+          "total": 1087
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "d2",
+        "cost": {
+          "review_input": 292,
+          "extraction_input": 222,
+          "extraction_output": 198,
+          "tool_output": 308,
+          "answer": 50,
+          "retry": 0,
+          "total": 1070
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "d2",
+        "cost": {
+          "review_input": 257,
+          "extraction_input": 203,
+          "extraction_output": 171,
+          "tool_output": 259,
+          "answer": 40,
+          "retry": 0,
+          "total": 930
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "d2",
+        "cost": {
+          "review_input": 178,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 222
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "d2",
+        "cost": {
+          "review_input": 185,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 52,
+          "retry": 0,
+          "total": 237
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "d2",
+        "cost": {
+          "review_input": 197,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 41,
+          "retry": 0,
+          "total": 238
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "d2",
+        "cost": {
+          "review_input": 195,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 239
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "d2",
+        "cost": {
+          "review_input": 225,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 42,
+          "retry": 0,
+          "total": 267
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "d2",
+        "cost": {
+          "review_input": 207,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 252
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "d2",
+        "cost": {
+          "review_input": 209,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 40,
+          "retry": 0,
+          "total": 249
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "d2",
+        "cost": {
+          "review_input": 213,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 38,
+          "retry": 0,
+          "total": 251
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "01",
+        "run": "d3",
+        "cost": {
+          "review_input": 313,
+          "extraction_input": 241,
+          "extraction_output": 210,
+          "tool_output": 311,
+          "answer": 45,
+          "retry": 0,
+          "total": 1120
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "02",
+        "run": "d3",
+        "cost": {
+          "review_input": 301,
+          "extraction_input": 237,
+          "extraction_output": 206,
+          "tool_output": 311,
+          "answer": 40,
+          "retry": 0,
+          "total": 1095
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "03",
+        "run": "d3",
+        "cost": {
+          "review_input": 353,
+          "extraction_input": 259,
+          "extraction_output": 225,
+          "tool_output": 354,
+          "answer": 52,
+          "retry": 0,
+          "total": 1243
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "04",
+        "run": "d3",
+        "cost": {
+          "review_input": 295,
+          "extraction_input": 220,
+          "extraction_output": 202,
+          "tool_output": 322,
+          "answer": 55,
+          "retry": 0,
+          "total": 1094
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "05",
+        "run": "d3",
+        "cost": {
+          "review_input": 292,
+          "extraction_input": 222,
+          "extraction_output": 198,
+          "tool_output": 308,
+          "answer": 58,
+          "retry": 0,
+          "total": 1078
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "06",
+        "run": "d3",
+        "cost": {
+          "review_input": 257,
+          "extraction_input": 203,
+          "extraction_output": 171,
+          "tool_output": 259,
+          "answer": 45,
+          "retry": 0,
+          "total": 935
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "07",
+        "run": "d3",
+        "cost": {
+          "review_input": 178,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 223
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "08",
+        "run": "d3",
+        "cost": {
+          "review_input": 185,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 53,
+          "retry": 0,
+          "total": 238
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "09",
+        "run": "d3",
+        "cost": {
+          "review_input": 197,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 50,
+          "retry": 0,
+          "total": 247
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "10",
+        "run": "d3",
+        "cost": {
+          "review_input": 195,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 46,
+          "retry": 0,
+          "total": 241
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "11",
+        "run": "d3",
+        "cost": {
+          "review_input": 225,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 45,
+          "retry": 0,
+          "total": 270
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "12",
+        "run": "d3",
+        "cost": {
+          "review_input": 207,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 49,
+          "retry": 0,
+          "total": 256
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "13",
+        "run": "d3",
+        "cost": {
+          "review_input": 209,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 44,
+          "retry": 0,
+          "total": 253
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      },
+      {
+        "id": "14",
+        "run": "d3",
+        "cost": {
+          "review_input": 213,
+          "extraction_input": 0,
+          "extraction_output": 0,
+          "tool_output": 0,
+          "answer": 43,
+          "retry": 0,
+          "total": 256
+        },
+        "errors": [],
+        "correct": true,
+        "missed": false,
+        "false_alarm": false,
+        "upgrade": false,
+        "unsupported_e3": false
+      }
+    ]
+  }
+}

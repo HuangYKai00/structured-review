@@ -1,0 +1,104 @@
+{
+  "groups": 15,
+  "history": 120,
+  "extra": 3,
+  "appended": 15,
+  "cases": {
+    "stopped": {
+      "phase": "initial",
+      "revision": 2,
+      "verdict": "不通过"
+    },
+    "legacy": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "不通过"
+    },
+    "mixed": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "不通过"
+    },
+    "retry": {
+      "phase": "acceptance",
+      "revision": 2,
+      "verdict": "不通过"
+    },
+    "archive": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "通过"
+    },
+    "calibrated": {
+      "phase": "acceptance",
+      "revision": 2,
+      "verdict": "不通过"
+    },
+    "restored": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "通过"
+    },
+    "proven": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "不通过"
+    },
+    "trace": {
+      "phase": "acceptance",
+      "revision": 4,
+      "verdict": "不通过"
+    },
+    "linked": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "待验证"
+    },
+    "deferred": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "不通过"
+    },
+    "blocked": {
+      "phase": "acceptance",
+      "revision": 2,
+      "verdict": "不通过"
+    },
+    "cancelled": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "不通过"
+    },
+    "printproof": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "待验证"
+    },
+    "sourceprint": {
+      "phase": "acceptance",
+      "revision": 3,
+      "verdict": "待验证"
+    }
+  },
+  "evidence": {
+    "reviewed": 0,
+    "pending": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "conflicts": {},
+    "complete": false
+  }
+}

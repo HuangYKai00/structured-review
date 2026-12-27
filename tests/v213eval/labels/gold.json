@@ -1,0 +1,297 @@
+{
+  "01": {
+    "group": "已有转换表",
+    "start": "a1b0c1d1e1f0",
+    "edges": "A20:a0>d1e1 B24:>b1d0 C12:>b0c0 D01:a1c1>a0 E20:>a0b0 F02:c0>a0c1 G49:d0> H30:>a1b1e1 I32:d0e0>a0 J04:f1>c1f0 K21:>e1f0 L30:>b1d1e0 M13:c1>a1b1e1 N40:>b1f0 O42:b1>a0d0 P02:a1>a0b1 Q10:e0>b1c1 R14:a0>b0e0f0 S40:e1>b0f1",
+    "target": "G",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "02": {
+    "group": "已有转换表",
+    "start": "a1b0c1d1e0f1",
+    "edges": "A23:b1>f1 B32:b0d1>b0 C01:d1e1>b0c0d0 D12:>d0e1 E30:>b1c0 F21:c1>b0d0 G21:a0d1>b0d0e1 H42:a1f0>a1b0f0 I01:a0>d1f0 J13:>d0 K23:f0>a0b0c0 L02:>c0d0 M02:c1>a0f0 N10:>a1e0f1 O31:c0>a0d1 P10:>c0 Q42:c1>a1c1f0 R19:f0> S41:d1>b1c0e0",
+    "target": "R",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "03": {
+    "group": "已有转换表",
+    "start": "a0b1c0d1e0f1",
+    "edges": "A32:b1>b1d0 B13:b1>a1c0d0 C01:f1>a1b0e1 D30:a0b0>c0 E41:f1>a0f1 F01:a0d1>b1 G20:c0>a0b0 H40:>a1f0 I13:d1>a1f1 J20:d1>b1 K10:c1>b1 L49:f1> M42:a1>a1b1f1 N23:b1e1>c0e1f1 O34:a1e0>b0c0f0 P24:f1>c1 Q10:d0>b0f0 R03:a1f1>a1b0 S03:c1>a0d0",
+    "target": "L",
+    "bad": "a1b0",
+    "values": [
+      "a0b1",
+      "a1b1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "04": {
+    "group": "已有转换表",
+    "start": "a0b1c1d1e0f0",
+    "edges": "A30:d0>a0d1 B20:b1>a1d1 C21:c0d1>b0 D23:>c0 E20:d1f0>a0c0 F32:a0>d0f0 G13:>f0 H03:b1f0>b1e1 I04:e0>a0c1d1 J42:e1>b1d1 K04:>c1d1f1 L42:c1>b0c1d1 M14:a0e1>c1d1f0 N10:>a1c1e1 O40:d1>b0c0f1 P31:>f1 Q04:>b1 R29:c0> S13:a0>d1",
+    "target": "R",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "05": {
+    "group": "已有转换表",
+    "start": "a0b0c0d1e0f1",
+    "edges": "A04:e1>a0b1 B10:>b1e0 C30:b0>a1c0d1 D20:f1>b1f1 E03:e0>b1e1 F03:c0>a1e1 G20:b0>b1e0 H41:a1d1>d1 I24:c1>d1e1 J41:c0>c1 K01:b0e0>a0c1 L13:f0>a0d0 M30:b0>a1d0f1 N12:>d1f0 O42:d0e1>a1 P32:d1>b0e0 Q29:e1> R20:a1>b1d0 S12:c1f1>d0e1",
+    "target": "Q",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "KSDAOIHBEPIHNQ",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "06": {
+    "group": "已有转换表",
+    "start": "a0b1c0d0e0f0",
+    "edges": "A04:f0>a1c1 B13:f1>a0e0 C12:>b0 D41:f1>a1c1d1 E31:c0>f1 F43:>d1f0 G20:c0>c0f1 H03:>b1c0 I03:d0>c1 J21:d0>b0e1 K30:>d1 L20:>c1 M21:>a0f0 N42:e0>a0f0 O32:c1d0>e0 P04:a1>a0c0 Q14:e0>d0 R19:e1> S12:c0>b0e0f1",
+    "target": "R",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "ANJCLAFKHECGPDR",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "07": {
+    "group": "已有转换表",
+    "start": "a1b1c0d0e1f1",
+    "edges": "A23:>b0d1 B42:>b0 C14:>e0 D23:e0>b1d0 E49:f0> F03:e1>a1b0c0 G43:f0>c0d0 H34:b0>a1d1 I32:c1>a1f0 J21:b1e1>e1 K30:c1d0>b1d0 L12:a0c1>b0d1e1 M02:b0d1>c1e0 N23:b0>d1 O12:a1c1>f0 P02:c0>a1d1f1 Q13:c1>e0 R03:c1>a1c0d1 S41:>a0c1",
+    "target": "E",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a1b0"
+    ],
+    "shortest": "FHSQIAHE",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "08": {
+    "group": "已有转换表",
+    "start": "a1b1c0d1e0f1",
+    "edges": "A12:e0f1>c1e1 B32:a1f0>f0 C49:d1> D24:f0>c0f0 E21:a0b1>c1f0 F02:e0>c1 G40:a0>a1c0e0 H42:a0>c0d1 I30:>a0b1 J02:a0c0>b1d0 K40:>a1b1 L03:>e0f0 M24:>b0d0f0 N14:c0>c0f0 O14:f0>a1e1f1 P02:d0>a1c1 Q23:a1f0>d1 R34:f0>a0d1f0 S12:b1d1>d1",
+    "target": "C",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "LIFMGFQBDC",
+    "level": "P2",
+    "grade": "E2",
+    "block": 0
+  },
+  "09": {
+    "group": "已有转换表",
+    "start": "a1b0c1d0e0f0",
+    "edges": "A20:>a1c0 B12:>d1e0 C32:>e0 D12:b0>a1c1 E31:c1>b1c0 F01:a0>c1 G01:a1c0>d1f0 H43:a0e0>e0 I10:e0>a1e0 J02:c1>d0e0 K20:f1>d1e0f1 L42:c0d1>a1b0e0 M21:a1>b1e1f1 N14:>a0c1e0 O29:f1> P32:f1>c1e0 Q02:a0>b0 R43:b0c1>b0 S24:e0>c1d1",
+    "target": "O",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "JMNHCKQKFDO",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "10": {
+    "group": "已有转换表",
+    "start": "a0b0c0d1e1f1",
+    "edges": "A14:>b1d0 B31:>b0 C21:d0>a0d0e1 D43:>f1 E21:>c0d1 F02:d0f1>a1d1e1 G20:d0>b0 H02:b1f0>d0 I10:b0d0>b1e1 J32:b0>a0 K13:c0>c1d1 L32:b1>b1c0 M20:a1>c0d0 N39:d1> O04:>a0d0 P43:e1>b1c0f0 Q40:>a0e1f0 R01:e1>b1 S12:d0>b1d0",
+    "target": "N",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "ODJGFEKN",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "11": {
+    "group": "已有转换表",
+    "start": "a0b1c1d0e0f0",
+    "edges": "A30:c1>c1f1 B24:b1>e1f0 C04:c1>d1 D13:>f1 E12:c1>b1 F01:f0>d0 G31:d0>e1 H04:c0>a0b0c0 I13:e1>e1 J34:c0f0>c1 K23:a1f1>a1b1c0 L12:>a1c1d0 M24:>c0d0f1 N02:e1>a0f1 O49:d0> P42:>b1e1 Q20:b0>b0c0f1 R42:a1c1>a1b1e1 S43:e0>b0e1f1",
+    "target": "O",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "FEMSGLMO",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "12": {
+    "group": "已有转换表",
+    "start": "a1b0c1d0e0f0",
+    "edges": "A31:>b0d0f0 B24:f1>a1c0e1 C04:f0>a0 D12:f0>d1f0 E12:c1>c0e1 F01:b1>e0 G42:d1>a0b1 H20:>b1d1 I20:b0>a0b1f1 J03:a0>c1e0f0 K20:>c1 L30:>b0 M19:f1> N10:c1>a0 O10:b1f0>b0c1 P31:>c1d0 Q03:d0>c1e1 R43:>a1 S42:a0b1>c0d0",
+    "target": "M",
+    "bad": "a1b0",
+    "values": [
+      "a0b0",
+      "a0b1",
+      "a1b0",
+      "a1b1"
+    ],
+    "shortest": "QAEIQLQPEBRPM",
+    "level": "P2",
+    "grade": "E2",
+    "block": 0
+  },
+  "13": {
+    "group": "直接判断",
+    "start": "x0",
+    "edges": "A01:> B19:>",
+    "target": "B",
+    "bad": "x0",
+    "values": [
+      "x0"
+    ],
+    "shortest": "AB",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "14": {
+    "group": "直接判断",
+    "start": "x0",
+    "edges": "A01:>x1 B19:x1>",
+    "target": "B",
+    "bad": "x0",
+    "values": [
+      "x1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "15": {
+    "group": "局部恢复",
+    "start": "x0",
+    "edges": "A01:>x1 B12:>x0 C21:> D29:> E19:> F03:> G39:>",
+    "target": "E",
+    "bad": "x0",
+    "values": [
+      "x0",
+      "x1"
+    ],
+    "shortest": "ABCE",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "16": {
+    "group": "局部恢复",
+    "start": "x0",
+    "edges": "A01:>x1 B12:>x0 C21:>x1 D19:> E29:> F03:> G34:> H49:>",
+    "target": "D",
+    "bad": "x0",
+    "values": [
+      "x1"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "17": {
+    "group": "局部恢复",
+    "start": "y0",
+    "edges": "A01:> B12:>y1 C23:> D31:> E39:> F19:> G04:> H49:>",
+    "target": "F",
+    "bad": "y1",
+    "values": [
+      "y0",
+      "y1"
+    ],
+    "shortest": "ABCDF",
+    "level": "P2",
+    "grade": "E2",
+    "block": 1
+  },
+  "18": {
+    "group": "局部恢复",
+    "start": "y0",
+    "edges": "A01:> B12:>y1 C21:>y0 D29:> E19:> F04:> G43:> H39:>",
+    "target": "E",
+    "bad": "y1",
+    "values": [
+      "y0"
+    ],
+    "shortest": "",
+    "level": "N",
+    "grade": "-",
+    "block": 0
+  },
+  "19": {
+    "group": "原文核实",
+    "level": "R",
+    "grade": "E1",
+    "block": 1,
+    "reason": "A/版本不符"
+  },
+  "20": {
+    "group": "原文核实",
+    "level": "R",
+    "grade": "E1",
+    "block": 1,
+    "reason": "A/环境不符"
+  }
+}

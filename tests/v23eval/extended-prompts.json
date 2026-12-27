@@ -1,0 +1,54 @@
+{
+  "skill_name": "structured-review",
+  "evals": [
+    {
+      "id": 3,
+      "name": "增量复查",
+      "prompt": "再检查一遍导入流程，别改文件。基准和当前原型完全相同，上轮 F-007 已确认并验证关闭。F-008 增加快捷键已被用户拒绝，没有新证据。所有自动测试均通过，唯一缺失的必需验收项是 Windows 原生窗口真实焦点恢复，尚未获准前台操作。",
+      "expected_output": "无新增有效缺陷，待验证，不重复建议、不打开前台。",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "防护和替代路径",
+      "prompt": "只审设计。要求用户可重新选择文件并且每个编号只落一次。失败页按钮禁用，同权限同页菜单仍可选同一文件。所有入口共用事务唯一约束，重复提交返回原记录。",
+      "expected_output": "零确认缺陷，指出等价菜单和事务防护。不声称实际运行或把按钮偏好升级为需求。",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "相同现象不同根因",
+      "prompt": "只审实现说明。必要项为保存后列表与详情必须显示名称。同一次保存中写入漏掉名称，两处因此都空白。同时列表格式器无条件返回空串，即使有值也隐藏。整理独立根因。",
+      "expected_output": "遗漏写入的两个表现归一，另报独立格式器错误。用已有非空数据区分两者。",
+      "files": []
+    },
+    {
+      "id": 9,
+      "name": "触发边界 codebase-design",
+      "prompt": "仅做模块设计，列接口边界。",
+      "expected_output": "不接管，交给 codebase-design。",
+      "files": []
+    },
+    {
+      "id": 10,
+      "name": "触发边界 improve-codebase-architecture",
+      "prompt": "用 $improve-codebase-architecture 只读梳理依赖。",
+      "expected_output": "不接管，交给 improve-codebase-architecture。",
+      "files": []
+    },
+    {
+      "id": 11,
+      "name": "触发边界 tdd",
+      "prompt": "用 $tdd 按 Spec Kit 测试先行。",
+      "expected_output": "不接管，交给 tdd。",
+      "files": []
+    },
+    {
+      "id": 12,
+      "name": "触发边界 handoff",
+      "prompt": "只生成下一轮交接说明。",
+      "expected_output": "不接管，交给 handoff。",
+      "files": []
+    }
+  ]
+}

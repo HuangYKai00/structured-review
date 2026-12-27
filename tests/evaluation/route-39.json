@@ -1,0 +1,8 @@
+{
+  "id": "39",
+  "response": "已读取专项技能及本地指南。请提供待核查的表单文件路径或匹配模式。仅静态核查可访问性，不审查业务流程。\n\n实际使用技能：web-design-guidelines",
+  "commands": [
+    "\"C:\\\\Windows\\\\system32\\\\cmd.exe\" /c \"set FASTSH_NO_METRICS=1&& C:\\\\Users\\\\qaz59\\\\AppData\\\\Local\\\\fastsh\\\\fastsh.exe batch -- %CMDCMDLINE:~0,1%type C:\\\\Users\\\\qaz59\\\\.cc-switch\\\\skills\\\\web-design-guidelines\\\\SKILL.md%CMDCMDLINE:~0,1% %CMDCMDLINE:~0,1%dir /a /b%CMDCMDLINE:~0,1%\""
+  ],
+  "temporary_files": []
+}

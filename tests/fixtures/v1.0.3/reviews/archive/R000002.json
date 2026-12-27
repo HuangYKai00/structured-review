@@ -1,0 +1,160 @@
+{
+  "revision": 2,
+  "time": "2026-12-27T08:35:22.821679+00:00",
+  "stats": {
+    "覆盖项": 1,
+    "检查结果": {
+      "pass": 1
+    },
+    "问题总数": 1,
+    "分级": {
+      "P1": 1
+    },
+    "状态": {
+      "closed": 1
+    }
+  },
+  "standalone_acceptance": false,
+  "scope": "文件导入原型",
+  "basis": "需求文档 FR-1，原型 v1",
+  "phase": "regression",
+  "checks": [
+    {
+      "id": "AC1",
+      "required": true,
+      "method": "static",
+      "observed": "static",
+      "expected": "解析失败可在当前页重试",
+      "result": "pass",
+      "evidence": "失败页已有原页重试"
+    }
+  ],
+  "snapshot": {
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "files": {
+      "spec.md": "00eedfa72905dda36c5306f0121a60f2da4f5f16fbad1f34d6ceb706fd992ead",
+      "prototype.html": "9c12afb88f8c146d96d86fff136181b70fe4a9ec16fe885f7f6a6903e804a655"
+    },
+    "token": "3bd0f558e78d7506a24efba1e52bb0952e474670a2fa3bd20ee201d78d4e1f3f"
+  },
+  "changes": [
+    "prototype.html"
+  ],
+  "issues": [
+    {
+      "requirement": "FR-1",
+      "node": "parse-error",
+      "trigger": "invalid-file",
+      "cause": "missing-retry",
+      "title": "解析失败无法重试",
+      "level": "P1",
+      "grade": "E2",
+      "source": "首轮",
+      "evidence": "错误分支仅渲染关闭按钮",
+      "check_ids": [
+        "AC1"
+      ],
+      "location": "prototype.html 第1行",
+      "expected": "在当前页重试",
+      "actual": "只有关闭",
+      "impact": "失败路径中断",
+      "fix": "保留重试入口",
+      "verify": "触发解析失败后重新提交",
+      "blocking": true,
+      "id": "F-001",
+      "state": "closed",
+      "failures": 0,
+      "fingerprint": "8e8df88e4029fd383489dd511f20343fe8859acc8cced25ef70ece0db6c9ac54",
+      "history": [
+        {
+          "round": 1,
+          "observation": {
+            "requirement": "FR-1",
+            "check_ids": [
+              "AC1"
+            ],
+            "node": "parse-error",
+            "trigger": "invalid-file",
+            "cause": "missing-retry",
+            "title": "解析失败无法重试",
+            "level": "P1",
+            "blocking": true,
+            "grade": "E2",
+            "source": "首轮",
+            "location": "prototype.html 第1行",
+            "expected": "在当前页重试",
+            "actual": "只有关闭",
+            "impact": "失败路径中断",
+            "evidence": "错误分支仅渲染关闭按钮",
+            "fix": "保留重试入口",
+            "verify": "触发解析失败后重新提交"
+          }
+        },
+        {
+          "id": "F-001",
+          "action": "fixed",
+          "evidence": "修复入口",
+          "attempt": 1,
+          "round": 2
+        },
+        {
+          "id": "F-001",
+          "action": "verified",
+          "evidence": "第1行有原页重试和成功出口",
+          "attempt": 1,
+          "round": 2
+        }
+      ],
+      "first": 1
+    }
+  ],
+  "counts": {
+    "fixed": 1,
+    "verified": 1
+  },
+  "links": [],
+  "stop": [],
+  "verdict": "通过",
+  "missing_input": false,
+  "request": {
+    "revision": 1,
+    "phase": "regression",
+    "first_only": false,
+    "basis": "需求文档 FR-1，原型 v1",
+    "scope": "文件导入原型",
+    "paths": [
+      "spec.md",
+      "prototype.html"
+    ],
+    "token": "3bd0f558e78d7506a24efba1e52bb0952e474670a2fa3bd20ee201d78d4e1f3f",
+    "checks": [
+      {
+        "id": "AC1",
+        "required": true,
+        "method": "static",
+        "observed": "static",
+        "expected": "解析失败可在当前页重试",
+        "result": "pass",
+        "evidence": "失败页已有原页重试"
+      }
+    ],
+    "findings": [],
+    "events": [
+      {
+        "id": "F-001",
+        "action": "fixed",
+        "evidence": "修复入口"
+      },
+      {
+        "id": "F-001",
+        "action": "verified",
+        "evidence": "第1行有原页重试和成功出口"
+      }
+    ]
+  },
+  "previous": "40a413ed1b0ef5951e36c3f65bb0274bc82a31ae60e1c4eef960b6dd6c923feb",
+  "checksum": "8e187556c03f7843807af64cf870e0034194e2120701401d8758b9128ab175e0"
+}

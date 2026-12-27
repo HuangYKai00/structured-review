@@ -1,0 +1,42 @@
+{
+	"revision": 0,
+	"phase": "initial",
+	"first_only": false,
+	"basis": "需求文档 FR-1，原型 v1",
+	"scope": "文件导入原型",
+	"paths": ["spec.md", "prototype.html"],
+	"token": "替换为 scan 的 token",
+	"checks": [
+		{
+			"id": "AC1",
+			"required": true,
+			"method": "static",
+			"observed": "static",
+			"expected": "解析失败可在当前页重试",
+			"result": "fail",
+			"evidence": "prototype.html #error 只有关闭按钮"
+		}
+	],
+	"findings": [
+		{
+			"requirement": "FR-1",
+			"check_ids": ["AC1"],
+			"node": "parse-error",
+			"trigger": "invalid-file",
+			"cause": "missing-retry",
+			"title": "解析失败无法重试",
+			"level": "P1",
+			"blocking": true,
+			"grade": "E2",
+			"source": "首轮",
+			"location": "prototype.html #error",
+			"expected": "在当前页重试",
+			"actual": "只有关闭",
+			"impact": "唯一核心导入流程在失败后无法继续",
+			"evidence": "错误分支仅渲染关闭按钮，已排除同权限下的等价重试路径",
+			"fix": "保留重试入口",
+			"verify": "触发解析失败后重新提交"
+		}
+	],
+	"events": []
+}
