@@ -1,57 +1,73 @@
 # 结构化审查 · structured-review
 
-在 Codex 里审查软件需求、业务流程和交付证据。对照你确认的要求检查原型、开发计划或实现，写清哪些问题阻塞验收、还缺哪些证据。**默认用中文做只读审查，前台验证须另行授权。**
+**简体中文** · [English](README.en.md)
 
-当前 GitHub 分支提供开发版 `0.4.0-dev.5`。详见[验证报告](验证报告.md)和[开发计划](开发计划.md)。
+在 Codex 里审查需求、业务流程、原型与实现。每项发现都能追溯到需求和证据，报告标明哪些问题阻塞验收、哪些还待验证。默认中文、无头、只读。
 
-<p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="structured-review 的导入流程样例。候选路径 A 校验文件、C 解析失败、E 取消。回放得到取消前已核验为假，应用流程仍待实测。">
-</p>
+<img src="assets/readme/hero.svg" width="100%" alt="候选路径 A 校验文件、C 解析失败、E 取消。回放显示取消前已核验为假。">
 
-## 一个审查实例
+## 快速开始
 
-要核查「文件解析失败后能否取消」，可以先从[仓库的导入流程样例](tests/v2eval/example.md)生成验证路径。其中一条是 **A 校验文件 → C 解析失败 → E 取消**。回放会核对沿途的条件与状态变化，并返回取消前的 `已核验=false`。
+在待审查项目根目录用 [skills CLI](https://github.com/vercel-labs/skills) 安装。安装器需要 Node.js 22.20 或更高版本，随包的路径分析与台账脚本需要 Python 3.11 或更高版本。
 
-这条路径给出了下一步要验证的操作。**实际验收还要在应用里执行取消，并核对结果。** 如果需求要求保留原稿，还要确认原稿能否取回。脚本结果里的 `executed=false` 表示应用流程尚未实测。
+```bash
+npx skills add HuangYKai00/structured-review --skill structured-review -a codex
+```
+
+在该项目的新 Codex 对话中指明审查对象、范围和交付内容。
+
+> `$structured-review` 只做首审。按现有需求检查文件导入流程，优先核对解析失败后的重试和取消。列出证据、阻塞项和待验证项。
+
+## 从规格到验收
+
+| 阶段 | 你会拿到什么 |
+| --- | --- |
+| 首审 | 问题位置、触发路径、预期与实际结果，以及最短复验步骤。 |
+| 复审 | 沿用问题编号，核对原反例、正常对照和受影响的相邻入口。 |
+| 验收 | 按必要条件列通过、失败和待验证项，附上所要求和实际采用的验证方式。 |
+
+例如，[样例规格](tests/fixtures/v2.1.1/project/spec.md)要求从原页提交并进入确认，但[样例原型](tests/fixtures/v2.1.1/project/prototype.html)的提交按钮处于禁用状态。报告会同时记录可定位的入口问题和仍待执行的前台检查。
+
+**证据等级和阻塞状态单独记录。** `E2` 表示材料可直接证明问题。`E3` 需要同版同项的执行证据，并记录环境、操作和结果。证据不足的推断列为待核风险。参见 [证据规则](structured-review/references/evidence-policy.md) 与 [验收裁决](structured-review/references/acceptance.md)。
+
+## 示例 · 导入失败后取消
+
+[流程模型](tests/v2eval/example.md)为导入动作标明了权限、状态和写入。路径工具生成了 **A 校验文件 → C 解析失败 → E 取消**，回放显示取消前 `已核验=false`。输出中的 `executed=false` 表示这是模型里的验证路径。真实应用里能否取消、原稿是否保留，仍须按项目要求执行并取证。
 
 <details>
-<summary>在本地复现路径与回放</summary>
-
-进入本仓库根目录，用 Python 3.11+ 运行下面两条命令。
+<summary>从本仓库复现模型回放</summary>
 
 ```bash
 python -B -X utf8 structured-review/scripts/review.py paths tests/v2eval/example.md --compact
 python -B -X utf8 structured-review/scripts/review.py replay tests/v2eval/example.md A C E
 ```
 
-</details>
+第二条命令的输出如下。
 
-## 快速开始
-
-使用 `skills` CLI 安装到要审查的项目。安装器需要 Node.js 22.20+，路径分析和台账脚本需要 Python 3.11+。
-
-```bash
-npx skills add HuangYKai00/structured-review --skill structured-review -a codex
+```json
+{
+  "before": {
+    "有权": true,
+    "已核验": false
+  },
+  "executed": false
+}
 ```
 
-在该项目的新对话里，给出范围、阶段和希望核对的结果。例如可以这样发起首审。
+</details>
 
-> `$structured-review` 只审查文件导入流程。按现有需求做第一轮检查，优先核对解析失败后的重试与取消。列出证据、阻塞项和待验证项，不改文件。
+深审可以从需求、事件处理和结果三侧查同一规则的入口。明确要求验证修复是否稳定时，可在修前封存独立用例，候选冻结后揭晓并复审。参见 [同类路径核查](structured-review/references/sweep.md) 与 [深审和收敛复验](structured-review/references/convergence.md)。
 
-普通审查可以直接核对需求和实现。需要追踪重试、恢复或跨模块状态时，再用模型查路径。要跨对话复审，可以在首审时授权把结果写入当前项目，或在下次提供上一份报告。
+## 离线报告
 
-## 三个审查阶段
+默认在对话中交付。经授权后可预演并保存项目台账，后续沿用问题编号复审，也可以导出 HTML，在离线页面按轮次、状态和等级筛选。
 
-| 阶段 | 适合什么时候用 | 你会看到什么 |
-| --- | --- | --- |
-| 首审 | 需求、流程、原型、开发计划或实现初次检查 | 问题位置、触发条件、影响与复验建议 |
-| 复审与回归 | 修复后检查旧问题及受影响流程 | 沿用原编号，核对新证据，并列出仍未覆盖的场景 |
-| 验收 | 对照已确认的验收条件作结论 | 已验证、待验证和阻塞项，注明实际验证方式 |
+<img src="assets/readme/offline-report.png" width="100%" alt="离线审查报告的合成样例，显示第 2 轮结论、三项问题及验收条件。">
 
-报告分别标注**严重度、证据等级和是否阻塞**。材料能直接证明的违约记为 `E2`，本版本同一问题有实际执行证据时才记为 `E3`。默认在对话里交付，写入项目台账前先预演并取得授权。
+截图来自公开的合成样例。下载并打开 [示例 HTML](tests/evaluation/demo.html)，或查阅 [台账](structured-review/references/persistence.md) 和 [导出说明](structured-review/references/retrospective.md)。
 
-## 深入使用
+## 版本规则
 
-- [技能入口](structured-review/SKILL.md) · [路径建模与回放](structured-review/references/modeling.md) · [从原文提取流程](structured-review/references/extract.md)
-- [证据与定级规则](structured-review/references/evidence-policy.md) · [验收裁决](structured-review/references/acceptance.md) · [记录与复审指南](structured-review/references/persistence.md)
-- [离线 HTML 报告样例](tests/evaluation/demo.html)使用合成数据，下载后可本地打开。
+GitHub 主分支当前为开发版 `0.4.0-dev.5`。版本规则和 `1.0.0` 的确认流程见 [AGENTS.md](AGENTS.md)。
+
+[技能入口](structured-review/SKILL.md) · [项目规则配置](structured-review/references/project-rules.md) · [开发计划](开发计划.md) · [历史评测](验证报告.md)
