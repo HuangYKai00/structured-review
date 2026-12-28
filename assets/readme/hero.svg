@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Structured Review · 路径可复核，结论有依据</title>
+  <desc id="desc">导入流程的候选路径 A、C、E 依次经过校验文件、解析失败和取消。模型回放得到取消前已核验为假，应用流程待实测。</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#182940"/>
+      <stop offset="1" stop-color="#1D3749"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="418" rx="25" fill="url(#canvas)" stroke="#355367" stroke-width="2"/>
+
+  <g id="identity" font-family="Segoe UI, PingFang SC, Microsoft YaHei UI, Microsoft YaHei, system-ui, sans-serif">
+    <rect x="60" y="60" width="5" height="31" rx="2.5" fill="#82D4BE"/>
+    <text x="79" y="84" fill="#B5E9DC" font-family="Cascadia Mono, SFMono-Regular, Consolas, monospace" font-size="29" font-weight="620">structured-review</text>
+    <text x="54" y="193" fill="#F3F5F8" font-size="74" font-weight="720" letter-spacing="-3">路径可复核</text>
+    <text x="54" y="282" fill="#F3F5F8" font-size="74" font-weight="720" letter-spacing="-3">结论有依据</text>
+    <path d="M60 317H440" stroke="#4D6778" stroke-width="2"/>
+    <text x="60" y="359" fill="#BCCCD7" font-size="29" font-weight="560">需求 · 流程 · 验收</text>
+  </g>
+
+  <g id="evidence-card" font-family="Segoe UI, PingFang SC, Microsoft YaHei UI, Microsoft YaHei, system-ui, sans-serif">
+    <rect x="497" y="49" width="648" height="329" rx="22" fill="#101D2B" opacity=".36"/>
+    <rect x="495" y="42" width="648" height="329" rx="22" fill="#F3F5F8"/>
+    <rect x="524" y="71" width="5" height="35" rx="2.5" fill="#0B7668"/>
+    <text x="544" y="102" fill="#182940" font-size="39" font-weight="700">导入失败后取消</text>
+    <rect x="970" y="67" width="144" height="43" rx="21.5" fill="#DEF6EE"/>
+    <text x="1042" y="96" text-anchor="middle" fill="#066654" font-size="23" font-weight="660">候选路径</text>
+    <path d="M524 128H1114" stroke="#CFD8E3" stroke-width="2"/>
+
+    <g id="links" fill="none" stroke="#7C91A7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M664 183H768m-8-7 8 7-8 7"/>
+      <path d="M868 183H972m-8-7 8 7-8 7"/>
+    </g>
+    <g id="review-steps" text-anchor="middle" font-weight="650">
+      <circle cx="614" cy="183" r="34" fill="#DEF6EE"/>
+      <circle cx="818" cy="183" r="34" fill="#FFEAE8"/>
+      <circle cx="1022" cy="183" r="34" fill="#E5ECF5"/>
+      <g font-family="Cascadia Mono, SFMono-Regular, Consolas, monospace" font-size="39">
+        <text x="614" y="196" fill="#066654">A</text>
+        <text x="818" y="196" fill="#9F3027">C</text>
+        <text x="1022" y="196" fill="#334B67">E</text>
+      </g>
+      <text x="614" y="258" fill="#182940" font-size="30">校验文件</text>
+      <text x="818" y="258" fill="#9F3027" font-size="30">解析失败</text>
+      <text x="1022" y="258" fill="#182940" font-size="30">取消</text>
+    </g>
+
+    <g id="replay-result">
+      <rect x="524" y="289" width="590" height="55" rx="12" fill="#E7EDF4"/>
+      <text x="543" y="324" fill="#53637B" font-size="24" font-weight="650">取消前</text>
+      <text x="641" y="324" fill="#182940" font-size="26" font-weight="660">已核验<tspan font-family="Cascadia Mono, SFMono-Regular, Consolas, monospace"> = false</tspan></text>
+      <rect x="977" y="300" width="118" height="33" rx="16.5" fill="#FFF1D4"/>
+      <text x="1036" y="324" text-anchor="middle" fill="#875303" font-size="23" font-weight="700">待实测</text>
+    </g>
+  </g>
+</svg>
