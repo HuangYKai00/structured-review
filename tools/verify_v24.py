@@ -152,7 +152,7 @@ def measure():
              context=sum(files.values()),routes=routes,groups=bins,deferred=sum(bins.values()),
              complexity=complexity.measure()["summary"],paths=paths,archived=archived(enc,count),
              adaptive=model,brief=stress(count))
-    if tuple(map(int,pkg["version"].split("."))) >= (2,3,3):
+    if '"--sheet"' in (P/"scripts/review_args.py").read_text("utf8"):
         out["sheet"]=stress(count,True)
     return out
 

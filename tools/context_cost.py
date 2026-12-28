@@ -22,7 +22,7 @@ ROUTES = {
     "文字首审": "",
     "快速流程": "c/workflow",
     "标准流程（需反证和归并）": "c/workflow r/evidence-policy r/deduplication",
-    "深度原型与流程（含裁决）": ("c/prototype c/workflow r/review-protocol r/evidence-policy "
+    "深度原型与流程（含裁决）": ("c/prototype c/workflow r/review-protocol r/frontload r/rule-coverage r/holdout r/root-redesign r/confirmation-and-recovery r/convergence r/evidence-policy "
                               "r/deduplication r/stop-conditions r/acceptance"),
     "独立验收": "c/acceptance r/acceptance",
     "复审流程（临时）": ("c/workflow c/regression r/incremental-review r/evidence-policy "
@@ -34,12 +34,16 @@ for label, name in (("需求", "requirements"), ("规划", "planning"), ("原型
     ROUTES[label + "首审（定级）"] = f"c/{name} r/evidence-policy"
 ROUTES["方法对照题组（跨对象，各资源只读一次）"] = (
     "c/requirements c/planning c/prototype c/workflow c/implementation c/regression c/acceptance "
-    "r/review-protocol r/evidence-policy r/deduplication r/incremental-review r/stop-conditions r/acceptance")
+    "r/review-protocol r/frontload r/rule-coverage r/holdout r/root-redesign r/confirmation-and-recovery r/convergence r/evidence-policy r/deduplication r/incremental-review r/stop-conditions r/acceptance")
 STANDARD = "标准流程（需反证和归并）"
 ROUTES["已有模型核对路径"] = ROUTES[STANDARD] + " r/modeling"
 ROUTES["从原文提取并核对路径"] = ROUTES[STANDARD] + " r/extract r/modeling"
 ROUTES["仅复盘漏检与复发"] = "r/persistence"
 ROUTES["查询并导出报告"] = "r/persistence r/retrospective"
+# V2.8 标准和深度审查会读取同类路径指南，按实际加载计入成本。
+for label in ROUTES:
+    if label == STANDARD or label.startswith(("深度原型", "复审流程", "方法对照")) or "首审（定级）" in label:
+        ROUTES[label] += " r/sweep"
 CAPS = {"文字首审":1150, STANDARD:1900, "深度原型与流程（含裁决）":3200}
 FOLDERS = {"c": "checklists", "r": "references", "t": "templates"}
 

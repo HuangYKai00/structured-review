@@ -9,6 +9,14 @@ import tempfile
 from ledger import advance
 from lifecycle import history_evidence
 from round_checks import ProofIndex
+from sweep import sweep
+from convergence import converge
+from matrix import matrix
+from root_audit import audit
+from rule_coverage import coverage
+from holdout import holdout
+from restart import restart
+from release_review import release_review
 from queries import read_latest
 from receipt import Receipt
 from review_args import parse_args
@@ -137,6 +145,11 @@ def rules_or_grade(root, args):
 	rules = load_rules(root)
 	inputs = [args.case, *args.inputs] if args.case else []
 	data = request_data(root, inputs, rules) if inputs else None
+	checks = {"matrix":matrix,"audit":audit,"converge":converge,"coverage":coverage,"holdout":holdout,"restart":restart,"release":release_review}
+	if args.action in checks:
+		return checks[args.action](data)
+	if args.action == "sweep":
+		return sweep(data)
 	if args.action == "route":
 		return {"route": route(data)}
 	if args.action == "grade":
@@ -270,7 +283,7 @@ def _round_view(root, folder, args):
 def run(root, args):
 	if args.action in ("model", "paths", "impact", "replay"):
 		return plan_view(root, args)
-	if args.action in ("rules", "grade", "route"):
+	if args.action in ("rules", "grade", "route", "sweep", "converge", "matrix", "audit", "coverage", "holdout", "restart", "release"):
 		return rules_or_grade(root, args)
 	folder = _case_folder(root, args)
 	if args.action in ("retrospective", "patterns", "html", "flow"):

@@ -1,17 +1,20 @@
 {
   "summary": {
-    "functions": 257,
+    "functions": 308,
     "max": 10,
     "mean": 5.214,
     "p95": 10,
     "over_10": 0
   },
   "sources": {
+    "convergence.py": "c5082552d2894af289bd86f4f796643fb479ea78b1527bb626867e4f673e06df",
     "history_events.py": "ca5674af56dfa4370294ab72c0a68e4fc8e74a17f041ddee0f5020256cea6dc4",
     "history_patterns.py": "d30a4ba5b7f003d69cec64964e3dae1f365b1994a374019d7535f15c42a84921",
+    "holdout.py": "76fdb8b18a5598f22d65e0134d60a5f27ac3dcd7cf68f435dc60977c301c5232",
     "insights.py": "7cdb055ba9c7275aebdf3a1ea58b3ec2d1cfde0f15befded096a72aac40ec302",
     "ledger.py": "18a63aeac4617b3728185e6e241d7f7a52f5d75b0cd14c84f08cc34cc74838fa",
     "lifecycle.py": "b1706ee5411e58ad6eea71c5907c1a71fcbfcd696ca226bd7a1c1029d93608d4",
+    "matrix.py": "9ffd366572516fefa378601a3bfb135d4bad1065922f7422aba6c85828010f07",
     "model.py": "074109041152e2bffbbc1e65051572ac2521c76d89c3e24636bab39ce3abab78",
     "model_pack.py": "96b7f734692da1f8cba7fc32af647d70da577b1cf74a70cda099f3a30939ff69",
     "model_schema.py": "ff0af21ba500bab41ca99955f922ad4a3c8a7feeee35efb580e883dac2f89373",
@@ -27,14 +30,19 @@
     "project_rules.py": "89fc4959093c1f3b1edfdb929f017d960e36dc7aa7d325aaf51d48d75177b042",
     "queries.py": "8d699eb744e299ef7380559880870f433308d865344421ad8d283ff3d1b33d2d",
     "receipt.py": "3253dfcdecf84af9ab9d270dbed3c45c6545941cd1e9877da4f65d9b5642afb2",
+    "release_review.py": "4f3378c7fad57fc6f796ec7b576b005d7e722e70c1e812f3e51699b2eb23f894",
     "report.py": "5c7d513c518f8d3812350b5c507123e277bc11fdadcf499948cbcc062d434d83",
+    "restart.py": "dc2c288cd280929b5b1dc7408349d8a8ecc227cc0aee71e8a68bf2bc6ca23a48",
     "retrospective.py": "ecd17c24b6881ca7f226bd2db265086685c7cd9228bd992485bfc6c0fc5eec8c",
-    "review.py": "b98ba67fa4f8608686fbbd9a4bbaa12440ae72657a91cf10418ce94a19ad3269",
-    "review_args.py": "dd5a44f7da9a83d5475200a7397c5a4ca2a12ed31acae81491e0bc9fbad61904",
+    "review.py": "2673cf2cd4db4c0885c41d1dc008e1f8c4fc77e26f91f113a876062df2049640",
+    "review_args.py": "a1ab14c9f9b6556e5926e47cd613e9afe714e0f327a184a39681378b1aeed084",
+    "root_audit.py": "f1f067e333a34fc097b7aef28353889328b027fc80e7076e3be7c094c90c873b",
     "round_checks.py": "886e4a0f477293068b57f2fc393fa058cf7f0bad6629dbfd308989de286fe6f0",
+    "rule_coverage.py": "a9c41b588299303125d680bbd9f5d33da5192a90661cab33de5f3808645253ae",
     "severity.py": "78ef58bffe766bc33eae3bc2667c74fd18e4f27a1023619c4ea7647b5ac9fcb0",
     "snapshot.py": "b71b1d1ef3cdadede28e80a4a15a16b0a3e8fdd100bc2c2314ff4dc69df7c780",
     "source_model.py": "3009982214a74bbae8848fab767b810b2c9eb61ab55b4001835a10a099622dc8",
+    "sweep.py": "179d023603e1b4951ab40a993214b2c2340a7a486a1ef66b430cfd5cd26e9bd0",
     "validate.py": "b8d7acb2e239e9e924c7906ea2624cdd84aa41484d9f7525102405cc9a462848",
     "verdict.py": "bb4ac28b983e0c3c5ab48868663347232f257b76bc979dd8e1960f601aa0aacb",
     "visuals.py": "2b927241b21fafbdc5ad16f45881c0dae788c1d65550ff6335fd4c6a046d8249"
@@ -113,6 +121,12 @@
       "complexity": 10
     },
     {
+      "file": "restart.py",
+      "line": 9,
+      "name": "_restart",
+      "complexity": 10
+    },
+    {
       "file": "retrospective.py",
       "line": 31,
       "name": "_required",
@@ -126,13 +140,13 @@
     },
     {
       "file": "review.py",
-      "line": 50,
+      "line": 58,
       "name": "read_history",
       "complexity": 10
     },
     {
       "file": "review.py",
-      "line": 164,
+      "line": 177,
       "name": "plan_view",
       "complexity": 10
     },
@@ -164,6 +178,12 @@
       "file": "ledger.py",
       "line": 24,
       "name": "merge_findings",
+      "complexity": 9
+    },
+    {
+      "file": "matrix.py",
+      "line": 29,
+      "name": "_selected",
       "complexity": 9
     },
     {
@@ -221,6 +241,12 @@
       "complexity": 9
     },
     {
+      "file": "release_review.py",
+      "line": 34,
+      "name": "release_review",
+      "complexity": 9
+    },
+    {
       "file": "report.py",
       "line": 35,
       "name": "event_lines",
@@ -269,6 +295,18 @@
       "complexity": 9
     },
     {
+      "file": "convergence.py",
+      "line": 21,
+      "name": "inventory",
+      "complexity": 8
+    },
+    {
+      "file": "convergence.py",
+      "line": 56,
+      "name": "_attempts",
+      "complexity": 8
+    },
+    {
       "file": "history_events.py",
       "line": 34,
       "name": "history_conflicts",
@@ -296,6 +334,18 @@
       "file": "ledger.py",
       "line": 72,
       "name": "_acceptance",
+      "complexity": 8
+    },
+    {
+      "file": "matrix.py",
+      "line": 19,
+      "name": "_exclusions",
+      "complexity": 8
+    },
+    {
+      "file": "matrix.py",
+      "line": 61,
+      "name": "_steps",
       "complexity": 8
     },
     {
@@ -360,19 +410,25 @@
     },
     {
       "file": "review.py",
-      "line": 204,
+      "line": 144,
+      "name": "rules_or_grade",
+      "complexity": 8
+    },
+    {
+      "file": "review.py",
+      "line": 217,
       "name": "_extend",
       "complexity": 8
     },
     {
       "file": "review.py",
-      "line": 247,
+      "line": 260,
       "name": "_scan",
       "complexity": 8
     },
     {
       "file": "review.py",
-      "line": 289,
+      "line": 302,
       "name": "main",
       "complexity": 8
     },
@@ -407,6 +463,12 @@
       "complexity": 8
     },
     {
+      "file": "convergence.py",
+      "line": 43,
+      "name": "_results",
+      "complexity": 7
+    },
+    {
       "file": "history_events.py",
       "line": 47,
       "name": "_event",
@@ -416,6 +478,12 @@
       "file": "history_patterns.py",
       "line": 87,
       "name": "_references",
+      "complexity": 7
+    },
+    {
+      "file": "holdout.py",
+      "line": 19,
+      "name": "_suite",
       "complexity": 7
     },
     {
@@ -521,6 +589,12 @@
       "complexity": 7
     },
     {
+      "file": "restart.py",
+      "line": 93,
+      "name": "_continuation",
+      "complexity": 7
+    },
+    {
       "file": "retrospective.py",
       "line": 52,
       "name": "_issue_fields",
@@ -528,14 +602,20 @@
     },
     {
       "file": "review.py",
-      "line": 39,
+      "line": 47,
       "name": "_append_history",
       "complexity": 7
     },
     {
       "file": "review.py",
-      "line": 270,
+      "line": 283,
       "name": "run",
+      "complexity": 7
+    },
+    {
+      "file": "root_audit.py",
+      "line": 6,
+      "name": "_bindings",
       "complexity": 7
     },
     {
@@ -551,9 +631,27 @@
       "complexity": 7
     },
     {
+      "file": "rule_coverage.py",
+      "line": 17,
+      "name": "_entry_cases",
+      "complexity": 7
+    },
+    {
+      "file": "rule_coverage.py",
+      "line": 47,
+      "name": "coverage",
+      "complexity": 7
+    },
+    {
       "file": "snapshot.py",
       "line": 54,
       "name": "snapshot.visit",
+      "complexity": 7
+    },
+    {
+      "file": "sweep.py",
+      "line": 14,
+      "name": "_observations",
       "complexity": 7
     },
     {
@@ -593,6 +691,12 @@
       "complexity": 6
     },
     {
+      "file": "holdout.py",
+      "line": 30,
+      "name": "_results",
+      "complexity": 6
+    },
+    {
       "file": "insights.py",
       "line": 21,
       "name": "_dependencies",
@@ -620,6 +724,12 @@
       "file": "lifecycle.py",
       "line": 117,
       "name": "history_evidence",
+      "complexity": 6
+    },
+    {
+      "file": "matrix.py",
+      "line": 75,
+      "name": "_paths",
       "complexity": 6
     },
     {
@@ -683,33 +793,51 @@
       "complexity": 6
     },
     {
+      "file": "release_review.py",
+      "line": 7,
+      "name": "_known",
+      "complexity": 6
+    },
+    {
       "file": "report.py",
       "line": 13,
       "name": "issue_lines",
       "complexity": 6
     },
     {
+      "file": "restart.py",
+      "line": 33,
+      "name": "_reviewed",
+      "complexity": 6
+    },
+    {
       "file": "review.py",
-      "line": 115,
+      "line": 123,
       "name": "new_round",
       "complexity": 6
     },
     {
       "file": "review.py",
-      "line": 136,
-      "name": "rules_or_grade",
-      "complexity": 6
-    },
-    {
-      "file": "review.py",
-      "line": 148,
+      "line": 161,
       "name": "history_view",
       "complexity": 6
     },
     {
       "file": "review.py",
-      "line": 191,
+      "line": 204,
       "name": "_auto",
+      "complexity": 6
+    },
+    {
+      "file": "root_audit.py",
+      "line": 35,
+      "name": "_aggregate",
+      "complexity": 6
+    },
+    {
+      "file": "root_audit.py",
+      "line": 58,
+      "name": "_rows",
       "complexity": 6
     },
     {
@@ -731,10 +859,52 @@
       "complexity": 6
     },
     {
+      "file": "rule_coverage.py",
+      "line": 29,
+      "name": "_inventory",
+      "complexity": 6
+    },
+    {
       "file": "snapshot.py",
       "line": 49,
       "name": "snapshot",
       "complexity": 6
+    },
+    {
+      "file": "sweep.py",
+      "line": 30,
+      "name": "sweep",
+      "complexity": 6
+    },
+    {
+      "file": "convergence.py",
+      "line": 7,
+      "name": "_names",
+      "complexity": 5
+    },
+    {
+      "file": "convergence.py",
+      "line": 78,
+      "name": "_state",
+      "complexity": 5
+    },
+    {
+      "file": "convergence.py",
+      "line": 96,
+      "name": "_identity",
+      "complexity": 5
+    },
+    {
+      "file": "convergence.py",
+      "line": 106,
+      "name": "_count",
+      "complexity": 5
+    },
+    {
+      "file": "convergence.py",
+      "line": 120,
+      "name": "_evaluate",
+      "complexity": 5
     },
     {
       "file": "history_events.py",
@@ -746,6 +916,12 @@
       "file": "history_patterns.py",
       "line": 52,
       "name": "_miss",
+      "complexity": 5
+    },
+    {
+      "file": "holdout.py",
+      "line": 43,
+      "name": "_reveal",
       "complexity": 5
     },
     {
@@ -770,6 +946,12 @@
       "file": "lifecycle.py",
       "line": 86,
       "name": "_linked_proofs",
+      "complexity": 5
+    },
+    {
+      "file": "matrix.py",
+      "line": 96,
+      "name": "_render",
       "complexity": 5
     },
     {
@@ -833,6 +1015,12 @@
       "complexity": 5
     },
     {
+      "file": "restart.py",
+      "line": 61,
+      "name": "_sealed",
+      "complexity": 5
+    },
+    {
       "file": "retrospective.py",
       "line": 22,
       "name": "_snapshot_ok",
@@ -840,8 +1028,26 @@
     },
     {
       "file": "review.py",
-      "line": 232,
+      "line": 245,
       "name": "_case_folder",
+      "complexity": 5
+    },
+    {
+      "file": "root_audit.py",
+      "line": 21,
+      "name": "_panels",
+      "complexity": 5
+    },
+    {
+      "file": "root_audit.py",
+      "line": 43,
+      "name": "_fold",
+      "complexity": 5
+    },
+    {
+      "file": "root_audit.py",
+      "line": 72,
+      "name": "audit",
       "complexity": 5
     },
     {
@@ -881,6 +1087,18 @@
       "complexity": 5
     },
     {
+      "file": "convergence.py",
+      "line": 38,
+      "name": "_case",
+      "complexity": 4
+    },
+    {
+      "file": "convergence.py",
+      "line": 67,
+      "name": "_cross",
+      "complexity": 4
+    },
+    {
       "file": "history_events.py",
       "line": 30,
       "name": "identified",
@@ -908,6 +1126,18 @@
       "file": "ledger.py",
       "line": 84,
       "name": "_matrix",
+      "complexity": 4
+    },
+    {
+      "file": "matrix.py",
+      "line": 50,
+      "name": "_reduce",
+      "complexity": 4
+    },
+    {
+      "file": "matrix.py",
+      "line": 104,
+      "name": "matrix",
       "complexity": 4
     },
     {
@@ -1043,6 +1273,12 @@
       "complexity": 4
     },
     {
+      "file": "restart.py",
+      "line": 114,
+      "name": "restart",
+      "complexity": 4
+    },
+    {
       "file": "retrospective.py",
       "line": 27,
       "name": "_links_ok",
@@ -1062,13 +1298,13 @@
     },
     {
       "file": "review.py",
-      "line": 32,
+      "line": 40,
       "name": "_validate",
       "complexity": 4
     },
     {
       "file": "review.py",
-      "line": 223,
+      "line": 236,
       "name": "_impact",
       "complexity": 4
     },
@@ -1095,6 +1331,18 @@
       "line": 28,
       "name": "_check_facts",
       "complexity": 4
+    },
+    {
+      "file": "sweep.py",
+      "line": 6,
+      "name": "_axis",
+      "complexity": 4
+    },
+    {
+      "file": "convergence.py",
+      "line": 13,
+      "name": "_fact",
+      "complexity": 3
     },
     {
       "file": "history_events.py",
@@ -1136,6 +1384,12 @@
       "file": "lifecycle.py",
       "line": 205,
       "name": "_stop",
+      "complexity": 3
+    },
+    {
+      "file": "matrix.py",
+      "line": 10,
+      "name": "_axes",
       "complexity": 3
     },
     {
@@ -1265,14 +1519,32 @@
       "complexity": 3
     },
     {
+      "file": "release_review.py",
+      "line": 24,
+      "name": "_project",
+      "complexity": 3
+    },
+    {
       "file": "report.py",
       "line": 29,
       "name": "fields",
       "complexity": 3
     },
     {
+      "file": "restart.py",
+      "line": 53,
+      "name": "_receipt",
+      "complexity": 3
+    },
+    {
+      "file": "restart.py",
+      "line": 83,
+      "name": "_interim_finding",
+      "complexity": 3
+    },
+    {
       "file": "review.py",
-      "line": 259,
+      "line": 272,
       "name": "_round_view",
       "complexity": 3
     },
@@ -1307,9 +1579,39 @@
       "complexity": 3
     },
     {
+      "file": "convergence.py",
+      "line": 17,
+      "name": "_shape",
+      "complexity": 2
+    },
+    {
+      "file": "convergence.py",
+      "line": 88,
+      "name": "_fresh",
+      "complexity": 2
+    },
+    {
+      "file": "convergence.py",
+      "line": 113,
+      "name": "converge",
+      "complexity": 2
+    },
+    {
       "file": "history_events.py",
       "line": 10,
       "name": "strings",
+      "complexity": 2
+    },
+    {
+      "file": "holdout.py",
+      "line": 9,
+      "name": "_hash",
+      "complexity": 2
+    },
+    {
+      "file": "holdout.py",
+      "line": 62,
+      "name": "holdout",
       "complexity": 2
     },
     {
@@ -1380,19 +1682,19 @@
     },
     {
       "file": "review.py",
-      "line": 73,
+      "line": 81,
       "name": "save",
       "complexity": 2
     },
     {
       "file": "review.py",
-      "line": 99,
+      "line": 107,
       "name": "read_input",
       "complexity": 2
     },
     {
       "file": "review.py",
-      "line": 185,
+      "line": 198,
       "name": "_load_model",
       "complexity": 2
     },
@@ -1412,6 +1714,12 @@
       "file": "round_checks.py",
       "line": 113,
       "name": "ProofIndex.__init__",
+      "complexity": 2
+    },
+    {
+      "file": "rule_coverage.py",
+      "line": 6,
+      "name": "_source_entries",
       "complexity": 2
     },
     {
@@ -1443,6 +1751,12 @@
       "line": 65,
       "name": "_cell",
       "complexity": 2
+    },
+    {
+      "file": "holdout.py",
+      "line": 13,
+      "name": "_moment",
+      "complexity": 1
     },
     {
       "file": "model.py",
@@ -1518,19 +1832,19 @@
     },
     {
       "file": "review.py",
-      "line": 95,
+      "line": 103,
       "name": "check_conflicts",
       "complexity": 1
     },
     {
       "file": "review.py",
-      "line": 107,
+      "line": 115,
       "name": "request_data",
       "complexity": 1
     },
     {
       "file": "review.py",
-      "line": 111,
+      "line": 119,
       "name": "_encode",
       "complexity": 1
     },

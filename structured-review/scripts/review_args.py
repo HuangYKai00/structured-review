@@ -48,12 +48,12 @@ def _selectors(ap):
 
 def parse_args():
 	ap = argparse.ArgumentParser(description=__doc__, allow_abbrev=False, epilog=(
-		"route 读布尔 JSON。direct 直判，否则缺 reliable 回原文。cross_module 或 multi_guard 深查，"
+		"coverage 核对规则入口。holdout 核对封存及揭晓。restart 核对停修后完整复审。release 对账多个项目与遗留问题。matrix 生成组合。audit 核对独立证据与根因。converge 核对多轮覆盖与停止。sweep 按 entries、probes、checked 列未核组合。route 读布尔 JSON。direct 直判，否则缺 reliable 回原文。cross_module 或 multi_guard 深查，"
 		"recovery 有 bounded 则局部否则深查，其余直判。相邻对 conflicts 守卫冲突、uncertain 未决、"
 		"uncovered 未选、omitted 省略数。before 按路径和 observe 列写前态，null 未知。截断不证不可达。"))
 	add = ap.add_argument
 	actions = ("scan show report preview record summary issues issue changes pending rules grade "
-			   "flow html retrospective model paths impact patterns route receipt replay")
+			   "flow html retrospective model paths impact patterns route receipt replay sweep converge matrix audit coverage holdout restart release")
 	add("action", choices=actions.split())
 	add("case", nargs="?", help="项目内功能标识，或独立命令的输入文件")
 	add("inputs", nargs="*")

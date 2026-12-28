@@ -57,7 +57,8 @@ def package(root):
     head = (root / "SKILL.md").read_text("utf-8-sig").split("---\n", 2)
     check(len(head) == 3 and not head[0] and "name: " + NAME in head[1].splitlines(),
           f"技能标识不符 {root}")
-    versions = re.findall(r'^ +version: "([0-9]+\.[0-9]+\.[0-9]+)" *$', head[1], re.M)
+    version_pattern = r'[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?'
+    versions = re.findall(rf'^ +version: "({version_pattern})" *$', head[1], re.M)
     check(len(versions) == 1, f"版本号无效 {root}")
     return dict(version=versions[0], count=len(hashes), sha256=sha256(encoded(hashes)).hexdigest()), hashes
 
