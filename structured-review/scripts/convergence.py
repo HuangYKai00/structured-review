@@ -93,8 +93,38 @@ def _fresh(row, seen):
 	seen.add(identity)
 
 
+def _trial(row, seen):
+	"""独立性由人裁决。防止只改轮次、视角文字或复用同一观察。"""
+	if "trial" not in row:
+		return False
+	trial = row["trial"]
+	_shape(trial, "probe evidence")
+	for key, value in trial.items():
+		require(_fact(value), "须说明实际反查方式和独立记录")
+		mark = (row["version"], key, " ".join(value.split()).casefold())
+		require(mark not in seen, "同版重复证据或重复探针")
+		seen.add(mark)
+	return True
+
+
+def _outstanding(row, cases, issues, holes):
+	"""漏填不等于结案。外部缺陷和未测项分开继承，不能互相改名关闭。"""
+	open_now, gaps = _names(row["open"]), _names(row["gaps"])
+	require(not ((open_now | gaps) & cases), "组外编号与矩阵内检查冲突")
+	closed = row.get("resolved", {})
+	require(isinstance(closed, dict) and closed.keys() <= issues | holes, "只可关闭上轮组外未结项")
+	require(all(_fact(e) for e in closed.values()), "关闭须有本版复核依据")
+	require(not (closed.keys() & (open_now | gaps)), "同轮不能既开放又关闭")
+	issues.difference_update(closed)
+	holes.difference_update(closed)
+	issues.update(open_now)
+	holes.update(gaps)
+	require(not issues & holes, "组外缺陷与缺口编号重复")
+
+
 def _identity(row, scope, seen):
-	_shape(row, "scope version review views results open gaps attempted")
+	options = "".join(" "+k for k in ("trial", "resolved") if k in row)
+	_shape(row, "scope version review views results open gaps attempted"+options)
 	require(row["scope"] == scope, "范围发生变化，请分开统计")
 	require(_fact(row["version"]) and _fact(row["review"]) and row["review"].strip() not in seen, "缺版本或独立审查编号重复")
 	seen.add(row["review"].strip())
@@ -107,6 +137,8 @@ def _count(row, seen, failed, gaps, stop, version, streak):
 	if failed or gaps or stop:
 		return 0
 	_fresh(row, seen)
+	if not _trial(row, seen):
+		return 0
 	return (streak if version == row["version"] else 0) + 1
 
 
@@ -119,14 +151,16 @@ def converge(data):
 
 def _evaluate(data, matrix, cases):
 	seen, attempts, swaps, history = set(), {}, set(), []
+	issues, holes = set(), set()
 	previous, passed, known, version, stop, streak = set(), set(), set(), None, [], 0
 	for row in data["rounds"]:
 		gaps = _identity(row, data["scope"], seen)
 		failed, missing = _results(row["results"], cases)
-		pending = _names(row["open"])
-		require(not (pending & cases), "矩阵内反例不能再列为组外问题")
-		failed |= pending
-		gaps += sorted(missing) + sorted(_names(row["gaps"]))
+		_outstanding(row, cases, issues, holes)
+		failed |= issues
+		gaps += sorted(missing) + sorted(holes)
+		if not failed and not gaps and "trial" not in row:
+			gaps.append("缺独立探针与执行记录")
 		tried = _names(row["attempted"])
 		require(not tried or row["version"] != version, "修复须提供变化后的版本")
 		stop = stop or _attempts(row, previous, failed, attempts, missing)

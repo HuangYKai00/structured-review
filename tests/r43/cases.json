@@ -1,0 +1,8 @@
+[
+  {"id":"late-before","order":"before","corrupt":true,"retry":false,"initial":11,"completed":2},
+  {"id":"late-after","order":"after","corrupt":true,"retry":false,"initial":11,"completed":2},
+  {"id":"valid-base","order":"before","corrupt":false,"retry":false,"initial":11,"completed":2},
+  {"id":"retry-before","order":"before","corrupt":true,"retry":true,"initial":11,"completed":2},
+  {"id":"zero-base","order":"before","corrupt":true,"retry":false,"initial":0,"completed":1},
+  {"id":"normal-controls","controls":true,"initial":11}
+]

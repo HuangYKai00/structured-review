@@ -16,13 +16,29 @@ class Coverage(unittest.TestCase):
                      effects=dict(evidence="写回点", entries=["点击", "键盘"]))
         entries = {key: dict(location=key+" 处理器", normal=["可读"], counter=["过期"], excluded="")
                    for key in ("点击", "键盘")}
-        self.req = dict(version="快照 A", rules={"F-1": dict(basis="需求 1", sources=scans, entries=entries)},
+        self.req = dict(version="快照 A", anchors={"F-1":dict(version="快照 A",entries=["点击","键盘"],previous=[],evidence="按钮与快捷键绑定位置 1、2")},
+                        rules={"F-1": dict(basis="需求 1", sources=scans, entries=entries)},
                         results={})
 
     def test_missing_entry_refused(self):
         self.req["rules"]["F-1"]["entries"].pop("键盘")
         with self.assertRaises(ValueError):
             coverage(self.req)
+
+    def test_shared_omission_and_missing_anchor(self):
+        item=self.req['rules']['F-1']
+        item['entries'].pop('键盘')
+        for source in item['sources'].values():
+            source['entries']=['点击']
+        self.req['results']={'F-1/点击/'+k:dict(version='快照 A',status='pass',evidence='本版记录') for k in ['可读','过期']}
+        out=coverage(self.req)
+        self.assertFalse(out['ready'])
+        self.assertIn('F-1/键盘',out['unmapped'])
+        a=self.req['anchors']['F-1']
+        a.update(entries=['点击'],previous=['键盘'])
+        self.assertFalse(coverage(self.req)['ready'])
+        self.req.pop('anchors')
+        self.assertFalse(coverage(self.req)['ready'])
 
     def test_two_checks_per_entry(self):
         keys = coverage(self.req)["pending"]

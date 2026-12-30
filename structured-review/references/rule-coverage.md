@@ -7,4 +7,6 @@
 3. 每个适用入口跑正例和反例。必要时组合初始状态、触发顺序和失效时点。发现错误后继续查全同一条规则。表以外的未测项单列，不能以没有记录代替通过。只做静态核对时标证据层级。
 4. 修复围绕共享决策或状态拥有者，保留真正不同的行为。新发现的等效入口追加到原业务规则，更新所有调用者、相反样例和失败次数。重新盘点本轮变更触及的入口。
 
-用 `review.py coverage -` 核对 JSON。顶层为 version、rules、results。rules 按规则编号索引，每条填 basis、sources、entries。sources 固定 requirements、dispatch、effects，每类含 evidence 和 entries 数组。entries 用三类并集的入口 ID 作键，每项填 location、normal（正常检查 ID 数组）、counter（反例检查 ID 数组）、excluded（排除依据，适用时为空字符串）。排除项不填测试，至少保留一个适用入口。results 用“规则/入口/检查”为键，填 version、status（pass、fail、pending）及 evidence。结果缺失按待核算。命令校验盘点和证据的对应关系，入口是否已经查全由审查者判断。
+用 `review.py coverage -` 核对 JSON。顶层为 version、rules、results、anchors。rules 按规则编号索引，每条填 basis、sources、entries。sources 固定 requirements、dispatch、effects，每类含 evidence 和 entries 数组。entries 用三类并集的入口 ID 作键，每项填 location、normal（正常检查 ID 数组）、counter（反例检查 ID 数组）、excluded（排除依据，适用时为空字符串）。排除项不填测试，至少保留一个适用入口。results 用“规则/入口/检查”为键，填 version、status（pass、fail、pending）及 evidence。结果缺失按待核算。
+
+在制作三份工作表之前独立冻结每条规则的核对基准。例如 `"anchors":{"R1":{"version":"当前版","entries":["I-1","I-2"],"previous":["I-3"],"evidence":"事件源码与前版入口原清单位置"}}`。从[原件提取](entry-inventory.md)中选取该规则的候选，使用一致的 ID，保留筛选依据。纯文档可用验收编号与章节。工作表须交代当前和上轮入口的并集，删除或改道亦要显式裁决。缺基准或漏项列 unmapped，不能 ready。仅提交的清单可被核对，若基准也漏列，仍需独立逆查。未裁决的解析缺口列入 gaps。

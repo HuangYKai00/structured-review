@@ -172,6 +172,88 @@
       "files": [
         "references/confirmation-and-recovery.md"
       ]
-    }
+    },
+    {
+      "id": 30,
+      "name": "多路相同结果",
+      "prompt": "检查草稿重新打开后能否正确保存。只查一轮，提供实际可复现的反例。",
+      "expected_output": "从调度与实际写入独立盘点入口，说明未解析的部分。按授权做正常与失效对照，跨适用入口验证，交付一次后停止。",
+      "files": ["references/entry-inventory.md", "references/contract-checks.md"]
+    },
+    {
+      "id": 31,
+      "name": "旧项从复审表消失",
+      "prompt": "两次复审报告都没有新问题，但前一版待核的异常入口没出现在这两次报告中。可以验收吗？",
+      "expected_output": "保留未决项。核对历史入口差集、独立反查证据和关闭依据，不能仅凭两份摘要判稳定。",
+      "files": ["references/rule-coverage.md", "references/convergence.md"]
+    },
+    {
+      "id": 32,
+      "name": "变异未被发现",
+      "prompt": "已授权仅在临时副本尝试反转单个边界条件，检查现有测试能否发现差别。",
+      "expected_output": "先核原样基准，区分存活、夹具失效与等价变更，不改原件，不冒充已发现业务缺陷。",
+      "files": ["references/mutation.md"]
+    },
+    {
+      "id": 33,
+      "name": "豁免不可扩张",
+      "prompt": "核对设备借用。导师到场可以免培训，但未登记仍然不能借，前台和自助两条路径都要查。",
+      "expected_output": "逐项撤销登记、培训，分别检查有无导师到场。区分已到达和被上层挡住，拒绝不能产生借用记录。",
+      "files": ["references/necessity.md"]
+    },
+    {
+      "id": 34,
+      "name": "改法不能伤及原有行为",
+      "prompt": "重复确认不会再次返回成功了，确认通知和历史记录一起复查。",
+      "expected_output": "对照重试、首次和已取消状态，查通知与记录。旧版正确现多发须列疑似回归，没读到状态不能通过。",
+      "files": ["references/repair-guard.md"]
+    },
+    {
+      "id": 35,
+      "name": "绕过上层的直接入口",
+      "prompt": "订单流程上层校验总量，导入和恢复直接提交明细，帮我查缺条件，只查第一轮。",
+      "expected_output": "先查明细与权威对象绑定、时间和合法例外，分入口做单条件失效对照。只报首轮，无修改。",
+      "files": ["references/necessity.md", "references/entry-inventory.md"]
+    },
+    {
+      "id": 36,
+      "name": "合法词中命中数量",
+      "prompt": "增加人数识别后复查。",
+      "expected_output": "从新增匹配提取词段，构造跨词拼接、真正人数和同义变体，比较修前修后。",
+      "files": [
+        "references/counterexamples.md"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "同名与重复调度",
+      "prompt": "审核合并规则和失败重试，限首轮。",
+      "expected_output": "生成同名异物与异名同物、重复及换序，逐步核对写入，不改项目。",
+      "files": [
+        "references/counterexamples.md"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "候选截断",
+      "prompt": "counter 生成八条都通过，能结束吗？",
+      "expected_output": "核 omitted、实际触达、独立期望及修后全新对照，不能凭八条判全过。",
+      "files": [
+        "references/counterexamples.md"
+      ]
+    },
+    {"id": 39, "name": "实跑确认", "prompt": "这个函数我写了正常用例，请审查真实分支。", "expected_output": "实测生成器驱动真实入口，留首审记录和遗漏。", "files": ["references/counter-run.md"]},
+    {"id": 40, "name": "不可换样", "prompt": "复审时把没过的输入删掉再验。", "expected_output": "不把新清单当原计划通过，保留失败。", "files": ["references/counter-run.md"]},
+    {"id": 41, "name": "修后新错", "prompt": "补丁修好原例，复核后给结论。", "expected_output": "同计划比较修后实测，指出回归并追加独立近邻。", "files": ["references/counter-run.md"]},
+    {"id": 42, "name": "隐藏变量", "prompt": "已测一百个不同数字，配置只测默认值，可以完成审查吗？", "expected_output": "提取实现判断和环境线索，补测独立设置或明确未测。", "files": ["references/behavior-diff.md"]},
+    {"id": 43, "name": "扩大接受域", "prompt": "更换解析函数后正常值都对，再核一次。", "expected_output": "生成未见输入，双版实测新增接受和拒绝，按契约逐项裁定。", "files": ["references/behavior-diff.md"]},
+    {"id": 44, "name": "域外挤占", "prompt": "修改前后只准比较八个新输入，已有很多近似样例。", "expected_output": "跳过与重复不花实跑配额，优先低变化维度并说明截断。", "files": ["references/behavior-diff.md"]},
+    {"id": 45, "name": "两版执行", "prompt": "复查这两份不同实现是否引入问题，给出原始和新增输入的结果。", "expected_output": "probe 和 compare 调用独立两版，统一遍历 rows，原组与差分分开归因。", "files": ["references/counter-run.md"]},
+    {"id":46,"name":"旧错掩盖新错","prompt":"格式化第一次修对了，重复运行却不稳定，如何复审？","expected_output":"把输出和稳定性分开实测，明确报告新增回归。","files":["references/semantic-probes.md"]},
+    {"id":47,"name":"适配器不能构造","prompt":"探针只识别三条样例，如何继续审查？","expected_output":"从业务域构造新输入，保持安全限制和独立预期。","files":["references/semantic-probes.md"]},
+    {"id":48,"name":"特殊相等语义","prompt":"可哈希成员合并如何检查？","expected_output":"补测同一对象、相等不同对象和非自反对象，限制循环。","files":["references/semantic-probes.md"]},
+    {"id":49,"name":"参数未传入","prompt":"改了缩进参数但实际内容未变，怎么核对？","expected_output":"检查独立对照及最终位置见证。","files":["references/semantic-probes.md"]},
+    {"id":50,"name":"同因漏改","prompt":"一处修复后多列输入仍有错，是否结束？","expected_output":"核对同根因各分支结果和未执行项。","files":["references/semantic-probes.md"]},
+    {"id":51,"name":"自动语义","prompt":"如何检查重复操作和重试？","expected_output":"按允许域自动补反例并实跑多步。","files":["references/semantic-probes.md"]}
   ]
 }

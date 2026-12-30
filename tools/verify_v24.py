@@ -14,7 +14,7 @@ D=ROOT/"tests/v24eval"
 sys.path[:0]=[str(T),str(P/"scripts")]
 import complexity, release_v21, eval_v211, trace_v21
 import audit_source22, packet_v212, packet_v22 as q, recheck23
-import fixed_v213 as fixed, trials23_score, context_cost, budget23
+import fixed_v213 as fixed, trials23_score, budget23
 from fixed_v23 import DATA as OLD
 from fixed_v213 import same
 from replay_v21 import encoder
@@ -127,6 +127,8 @@ def graph():
 
 
 def measure():
+    # 只有成本测量用到分词器，离线结构和操作快照不依赖它。
+    import context_cost
     import tiktoken
     enc=encoder()
     count=lambda s:len(enc(s))

@@ -44,8 +44,26 @@ def _inventory(rules):
     return expected, sorted(excluded)
 
 
+def _unmapped(data):
+    """与独立冻结清单对照，三份工作表同时漏掉的入口也须交代。"""
+    anchors = data.get("anchors", {})
+    require(isinstance(anchors, dict) and anchors.keys() <= data["rules"].keys(), "未知规则盘点基线")
+    gaps = []
+    for rule, row in data["rules"].items():
+        if rule not in anchors:
+            gaps.append(_case(rule, "缺独立盘点基线"))
+            continue
+        ref = anchors[rule]
+        _shape(ref, "version entries previous evidence")
+        require(ref["version"] == data["version"] and _fact(ref["evidence"]), "盘点基线版本或证据缺失")
+        names = _names(ref["entries"]) | _names(ref["previous"])
+        require(names, "独立盘点清单为空")
+        gaps.extend(_case(rule, k) for k in names - row["entries"].keys())
+    return sorted(gaps)
+
+
 def coverage(data):
-    _shape(data, "version rules results")
+    _shape(data, "version rules results" + (" anchors" if "anchors" in data else ""))
     version = data["version"]
     require(_fact(version), "缺冻结版本")
     expected, excluded = _inventory(data["rules"])
@@ -60,5 +78,6 @@ def coverage(data):
             failed.append(key)
         if row["status"] == "pending":
             pending.add(key)
+    unmapped = _unmapped(data)
     return dict(version=version, count=len(expected), failed=sorted(failed), pending=sorted(pending),
-                excluded=excluded, ready=not (failed or pending), executed=False)
+                excluded=excluded, unmapped=unmapped, ready=not (failed or pending or unmapped), executed=False)

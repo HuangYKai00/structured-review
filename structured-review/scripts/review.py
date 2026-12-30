@@ -17,6 +17,16 @@ from rule_coverage import coverage
 from holdout import holdout
 from restart import restart
 from release_review import release_review
+from contract_checks import contracts
+from entry_inventory import inventory
+from mutation_check import mutation
+from necessity import necessity
+from repair_guard import repair_guard
+from counterexamples import counterexamples
+from counter_run import counter_check
+from behavior_diff import diff_check
+from probe_run import inspect_record
+from dimensions import dimensions
 from queries import read_latest
 from receipt import Receipt
 from review_args import parse_args
@@ -145,7 +155,12 @@ def rules_or_grade(root, args):
 	rules = load_rules(root)
 	inputs = [args.case, *args.inputs] if args.case else []
 	data = request_data(root, inputs, rules) if inputs else None
-	checks = {"matrix":matrix,"audit":audit,"converge":converge,"coverage":coverage,"holdout":holdout,"restart":restart,"release":release_review}
+	checks = {"matrix":matrix,"audit":audit,"converge":converge,"coverage":coverage,"holdout":holdout,
+			  "restart":restart,"release":release_review,"contracts":contracts,"mutation":mutation,
+			  "necessity":necessity,"protect":repair_guard,"counter":counterexamples,"counter-check":counter_check,
+			  "probe-view":inspect_record,"diff-check":diff_check,"dimensions":lambda d:dimensions(**d)}
+	if args.action == "inventory":
+		return inventory(root, data, rules)
 	if args.action in checks:
 		return checks[args.action](data)
 	if args.action == "sweep":
@@ -283,7 +298,8 @@ def _round_view(root, folder, args):
 def run(root, args):
 	if args.action in ("model", "paths", "impact", "replay"):
 		return plan_view(root, args)
-	if args.action in ("rules", "grade", "route", "sweep", "converge", "matrix", "audit", "coverage", "holdout", "restart", "release"):
+	if args.action in ("rules", "grade", "route", "sweep", "converge", "matrix", "audit", "coverage",
+					   "holdout", "restart", "release", "inventory", "contracts", "mutation", "necessity", "protect", "counter", "counter-check", "dimensions", "diff-check", "probe-view"):
 		return rules_or_grade(root, args)
 	folder = _case_folder(root, args)
 	if args.action in ("retrospective", "patterns", "html", "flow"):

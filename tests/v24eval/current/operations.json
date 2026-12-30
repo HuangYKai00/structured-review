@@ -1,6 +1,6 @@
 {
   "scope": "隔离 CPython 审计事件与临时项目文件，不含宿主或实际桌面",
-  "scripts": "dd8a9a868961f4fe842937391eacf6eff153b5ad7e021d6583d799c4dff04072",
+  "scripts": "ea15bfa54d4694065b35d584cb56e9e7336779c7365b2812408c1d669d37838f",
   "calls": [
     {
       "reads": [

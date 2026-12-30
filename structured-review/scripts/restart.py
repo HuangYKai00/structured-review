@@ -58,18 +58,28 @@ def _receipt(row, receipt, prior):
     return time
 
 
-def _sealed(rows, record, version, earliest_review):
+def _new_suite(request, used):
+    """基线、随机值和文件改名均不产生新测试。可复用框架，不可复用测试身份。"""
+    suite = request["data"]["reveal"]["suite"]
+    files = frozenset(suite["files"].values())
+    ids = set(suite["cases"])
+    require(files not in used["files"] and not ids.intersection(used["cases"]),
+            "已有揭晓文件或用例只能转为公开回归")
+    used["files"].add(files)
+    used["cases"].update(ids)
+
+
+def _sealed(rows, record, version, earliest_review, used):
     require(isinstance(rows, list) and rows, "停修后须用新封存组验证")
     started = _moment(record["began"])
-    used, pending = set(), []
+    pending = []
     for request in rows:
         require(request.get("action") == "reveal", "必须提交揭晓记录")
         result = holdout(request)
         data = request["data"]
         seal, frozen = data["sealed"], data["frozen"]
         commit = seal["commit"]
-        require(commit["digest"] not in used, "禁止重复提交同一封存组")
-        used.add(commit["digest"])
+        _new_suite(request, used)
         require(commit["project"] == record["project"] and commit["baseline"] == record["baseline"],
                 "封存组须对应本项目停修基准")
         require(_moment(seal["time"]) < started < _moment(frozen["time"]) <= earliest_review,
@@ -90,16 +100,33 @@ def _interim_finding(row, version, frozen_at):
             "独立发现须发生在上一批冻结之后、下批开工前")
 
 
-def _continuation(interim, record):
+def _batch_roots(row, outcome, record):
+    if outcome["ready"]:
+        return {row["finding"]["id"]}
+    # 单一停修规则的旧格式可按原编号继承。多根因必须标明失败归属。
+    roots = row.get("failed_roots", list(record["changes"]) if len(record["changes"]) == 1 else [])
+    require(isinstance(roots, list) and roots and all(_fact(k) for k in roots), "中间批次缺失败根因")
+    require(set(roots) <= record["changes"].keys(), "失败须关联原停修根因")
+    return set(roots)
+
+
+def _continuation(interim, record, used):
     require(isinstance(interim, list), "中间批次必须按时间排序")
+    failed_once = set()
     for row in interim:
-        _shape(row, "holdout next_began" + (" finding" if "finding" in row else ""))
+        extra = "".join(" "+k for k in ("finding","failed_roots") if k in row)
+        _shape(row, "holdout next_began"+extra)
         request = row["holdout"]
         outcome = holdout(request)
         details = request["data"]
         require(request["action"] == "reveal", "中间批次须保留揭晓")
+        _new_suite(request, used)
         if outcome["ready"]:
             _interim_finding(row, outcome["version"], details["frozen"]["time"])
+        require(outcome["ready"] or outcome["failed"], "独立测试仅缺证，须先补足再判断修复")
+        roots = _batch_roots(row, outcome, record)
+        require(not roots & failed_once, "同一根因两批失败须再次停修")
+        failed_once.update(roots)
         seal, frozen, reveal = (details[k] for k in ("sealed", "frozen", "reveal"))
         commit = seal["commit"]
         require(commit["project"] == record["project"] and commit["baseline"] == record["baseline"],
@@ -116,8 +143,9 @@ def restart(data):
     _shape(data, fields + (" interim" if "interim" in data else ""))
     baseline = _restart(data["restart"], data["prior"])
     reviewed, version = _reviewed(data["candidate"], data["restart"], baseline)
-    record = _continuation(data.get("interim", []), data["restart"])
-    pending = _sealed(data["holdouts"], record, version, _moment(data["candidate"]["reviews"][0]["time"]))
+    used = dict(files=set(), cases=set())
+    record = _continuation(data.get("interim", []), data["restart"], used)
+    pending = _sealed(data["holdouts"], record, version, _moment(data["candidate"]["reviews"][0]["time"]), used)
     inventory = coverage(data["coverage"])
     require(inventory["version"] == version, "入口证据版本不一致")
     require(data["restart"]["changes"].keys() <= data["coverage"]["rules"].keys(), "入口表漏掉停修根因")

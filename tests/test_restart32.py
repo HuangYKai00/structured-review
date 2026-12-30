@@ -23,7 +23,7 @@ class RestartTests(unittest.TestCase):
             rounds, panels = [], []
             for name, version, status, attempted in records:
                 rounds.append(dict(
-                    scope=scope, version=version, review=name,
+                    scope=scope, version=version, review=name, trial=dict(probe=name+"输入顺序",evidence=name+"日志"),
                     views={k: name+k+"读回" for k in ("forward", "reverse", "failure", "challenge")},
                     results={normal: ["pass", name+"对照"], probe: [status, name+"复现"]},
                     open=[], gaps=[], attempted=[probe] if attempted else [],
@@ -42,7 +42,7 @@ class RestartTests(unittest.TestCase):
         ])
         self.day = "2026-01-01T"
         time = lambda minute: f"{self.day}10:{minute:02}:00+08:00"
-        suite = dict(author="甲", project="项目乙", baseline=self.baseline, nonce="a"*64,
+        suite = dict(author="甲", project="番茄钟", baseline=self.baseline, nonce="a"*64,
                      files={"test.cjs":"c"*64}, cases=["并行"])
         commit = holdout(dict(action="seal", data=suite))
         revealed = dict(action="reveal", data=dict(
@@ -52,13 +52,13 @@ class RestartTests(unittest.TestCase):
                         results={"并行":{"status":"pass","evidence":"重启读回 2"}}),
         ))
         scans = {s: dict(entries=["结算"], evidence=s+" 定位") for s in ("requirements","dispatch","effects")}
-        inventory = dict(version=self.version,
+        inventory = dict(version=self.version,anchors={self.rule:dict(version=self.version,entries=["结算"],previous=[],evidence="结算调度记录")},
                          rules={self.rule:dict(basis=self.basis, sources=scans, entries={"结算":dict(
                              location="提交处理器", normal=["顺序"], counter=["同时"], excluded="")})},
                          results={f"F-1/结算/{k}":dict(version=self.version,status="pass",evidence=k+"记录")
                                   for k in ("顺序","同时")})
         self.data = dict(prior=prior,
-                         restart=dict(project="项目乙", scope="完整计时", baseline=self.baseline,
+                         restart=dict(project="番茄钟", scope="完整计时", baseline=self.baseline,
                                       authorization=dict(time=time(1), evidence="用户要求重新设计写回"),
                                       began=time(3), changes={self.rule:dict(constraint=self.basis,
                                           before="旧基数覆盖", replacement="每次持久记录", evidence="同时、重载")},
@@ -110,7 +110,13 @@ class RestartTests(unittest.TestCase):
             for panel in panels:panel["version"] = next_version
             self.data["candidate"]["reviews"][index]["time"] = self.day+f"10:{15+index:02}:00+08:00"
         self.data["coverage"]["version"] = next_version
+        self.data["coverage"]["anchors"][self.rule]["version"]=next_version
         for value in self.data["coverage"]["results"].values():value["version"] = next_version
+        with self.assertRaisesRegex(ValueError,'揭晓'):
+            restart(self.data)
+        second["reveal"]["suite"].update(files={"new.cjs":"f"*64},cases=["切换页面"])
+        second["reveal"]["results"]={"切换页面":second["reveal"]["results"].pop("并行")}
+        second["sealed"]["commit"] = holdout(dict(action="seal", data=second["reveal"]["suite"]))
         self.assertTrue(restart(self.data)["ready"])
         first["data"]["reveal"]["results"]["并行"]["status"] = "pass"
         with self.assertRaises(ValueError):

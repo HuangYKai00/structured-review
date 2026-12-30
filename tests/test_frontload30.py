@@ -45,7 +45,7 @@ class Rules(unittest.TestCase):
         rounds=self.x["experiment"]["rounds"]
         k=str(len(rounds));v=version or k
         results={x:["fail" if x==bad else "pass","观察到字段"+k+x] for x in self.keys}
-        rounds.append(dict(scope="合同",version=v,review="轮"+k,views={i:i+k for i in ("forward","reverse","failure","challenge")},
+        rounds.append(dict(scope="合同",version=v,review="轮"+k,trial=dict(probe="异序"+k,evidence="独立报告"+k),views={i:i+k for i in ("forward","reverse","failure","challenge")},
                            results=results,open=[],gaps=[],attempted=[attempt] if attempt else []))
         self.x["panels"].append([dict(reviewer=i,version=v,evidence=i+"证据"+k,found=([bad] if bad and i=="甲" else [])) for i in ("甲","乙")])
     def test_variants(self):

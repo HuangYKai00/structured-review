@@ -1,13 +1,20 @@
 {
   "summary": {
-    "functions": 308,
+    "functions": 464,
     "max": 10,
-    "mean": 5.214,
-    "p95": 10,
+    "mean": 5.084,
+    "p95": 9,
     "over_10": 0
   },
   "sources": {
-    "convergence.py": "c5082552d2894af289bd86f4f796643fb479ea78b1527bb626867e4f673e06df",
+    "auto_semantics.py": "9ddc027b6940e40992e74fbadd07847c8edcca0dbfbbcb38790ec755cbeba934",
+    "behavior_diff.py": "062a66ea0a5baf9196873c6555b08e2645c0ea382560ad1669fb14cf41e16f55",
+    "contract_checks.py": "3fa0bce13a3119dcba99021db25f384b35e2ca8e93de92f49c633c748fe118ef",
+    "convergence.py": "08e8a973a3c29d29a85c773497d8230791e114ecd0bc83d0f57828f23cc58b45",
+    "counter_run.py": "a315da5c54ea9db8ca39f67045c64bedfd8e7d5c60d54067037f7ab7034d6531",
+    "counterexamples.py": "f73be87e76488b932244f2b9e7a67b7cb1210561d0856697501731d778a0b23b",
+    "dimensions.py": "64b04acadefd9448bd6a6c3c86325a3a9d00d356bae2547d26a53843bcaf3c00",
+    "entry_inventory.py": "dd5227aabfd83ec0350499e73da4f6d02856cf61efd655870716fd1bc4b65594",
     "history_events.py": "ca5674af56dfa4370294ab72c0a68e4fc8e74a17f041ddee0f5020256cea6dc4",
     "history_patterns.py": "d30a4ba5b7f003d69cec64964e3dae1f365b1994a374019d7535f15c42a84921",
     "holdout.py": "76fdb8b18a5598f22d65e0134d60a5f27ac3dcd7cf68f435dc60977c301c5232",
@@ -18,6 +25,8 @@
     "model.py": "074109041152e2bffbbc1e65051572ac2521c76d89c3e24636bab39ce3abab78",
     "model_pack.py": "96b7f734692da1f8cba7fc32af647d70da577b1cf74a70cda099f3a30939ff69",
     "model_schema.py": "ff0af21ba500bab41ca99955f922ad4a3c8a7feeee35efb580e883dac2f89373",
+    "mutation_check.py": "cfd16b7baba885f663c587b7994c28a4e9e38797147c522d7e002dbf36135221",
+    "necessity.py": "7655809d1187bfdbc4fe53e9948b09c9e6bd0fe029cab40b2ae57b1ae819b7ed",
     "path_brief.py": "4551fceb8b7310a5e72641d34c94030ca3d215c86cba6b7733443a9db27ac3a2",
     "path_pack.py": "fbb71b1b00515e1ca093173f3e485cdad70cbbc216011c39aed7145293185954",
     "path_pairs.py": "2db1c7d5f7bba55092b1158dd51d1397727abbc674938bb00ea5cf0c31c100c0",
@@ -27,18 +36,24 @@
     "path_selection.py": "614c4041fd9f989020a287fba7384b136654db567e8ea96abbf16bf0fc381d78",
     "path_target.py": "ea3bff2269cc9d92b4fc6f39b162c81dc91b0dd0baaf6c068aa058fa9d8692bf",
     "paths.py": "ba2f44ecd28332c6d04ac959ca8c00f36de59ea3a9437590aab7500ab25287e3",
+    "probe_budget.py": "cd045f6bc31162159fe611c74ab6184753f5a008b3af3c7bd284c4603b97a009",
+    "probe_guard.py": "eeb6e497bdd459e5b08590b1a9470f6b9d19efec438faafaf03f98f68f2972de",
+    "probe_run.py": "a7019406c5d28c413858c741952f0c84c09650c3564776cd78fd97ac44fa3f7a",
     "project_rules.py": "89fc4959093c1f3b1edfdb929f017d960e36dc7aa7d325aaf51d48d75177b042",
+    "property_check.py": "60237b97c170324a7e8848a70610fcf338c9f56429be93f8aa3f9b35fc9e0b61",
     "queries.py": "8d699eb744e299ef7380559880870f433308d865344421ad8d283ff3d1b33d2d",
     "receipt.py": "3253dfcdecf84af9ab9d270dbed3c45c6545941cd1e9877da4f65d9b5642afb2",
     "release_review.py": "4f3378c7fad57fc6f796ec7b576b005d7e722e70c1e812f3e51699b2eb23f894",
+    "repair_guard.py": "9d28151337b4e0f318272aff35b7989f49cbba76cbd7a130dc6f17e3c997a22f",
     "report.py": "5c7d513c518f8d3812350b5c507123e277bc11fdadcf499948cbcc062d434d83",
-    "restart.py": "dc2c288cd280929b5b1dc7408349d8a8ecc227cc0aee71e8a68bf2bc6ca23a48",
+    "restart.py": "44601164acdd9523ac9b23f356a996fad85b8cb18c92373babb994795f489237",
     "retrospective.py": "ecd17c24b6881ca7f226bd2db265086685c7cd9228bd992485bfc6c0fc5eec8c",
-    "review.py": "2673cf2cd4db4c0885c41d1dc008e1f8c4fc77e26f91f113a876062df2049640",
-    "review_args.py": "a1ab14c9f9b6556e5926e47cd613e9afe714e0f327a184a39681378b1aeed084",
+    "review.py": "60284d380ef12e3b16b253312bdfefaff04af81c6603115f329a2998f55d0d19",
+    "review_args.py": "f5021b01c76b78cb94afec82b66b748374c7a69a1d89aab36e88276035be1a0c",
     "root_audit.py": "f1f067e333a34fc097b7aef28353889328b027fc80e7076e3be7c094c90c873b",
     "round_checks.py": "886e4a0f477293068b57f2fc393fa058cf7f0bad6629dbfd308989de286fe6f0",
-    "rule_coverage.py": "a9c41b588299303125d680bbd9f5d33da5192a90661cab33de5f3808645253ae",
+    "rule_coverage.py": "2c8f050a2e81172415157d5c521478041247baf8dffaa6c29a386102087df7f4",
+    "semantic_inputs.py": "8952d21e931400a1525d37945af52effc82d06d1e7cfcef16dcb7cc6d553dcbd",
     "severity.py": "78ef58bffe766bc33eae3bc2667c74fd18e4f27a1023619c4ea7647b5ac9fcb0",
     "snapshot.py": "b71b1d1ef3cdadede28e80a4a15a16b0a3e8fdd100bc2c2314ff4dc69df7c780",
     "source_model.py": "3009982214a74bbae8848fab767b810b2c9eb61ab55b4001835a10a099622dc8",
@@ -48,6 +63,18 @@
     "visuals.py": "2b927241b21fafbdc5ad16f45881c0dae788c1d65550ff6335fd4c6a046d8249"
   },
   "functions": [
+    {
+      "file": "contract_checks.py",
+      "line": 49,
+      "name": "_plan",
+      "complexity": 10
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 87,
+      "name": "_evaluate",
+      "complexity": 10
+    },
     {
       "file": "history_patterns.py",
       "line": 10,
@@ -97,6 +124,12 @@
       "complexity": 10
     },
     {
+      "file": "probe_guard.py",
+      "line": 20,
+      "name": "_axis",
+      "complexity": 10
+    },
+    {
       "file": "project_rules.py",
       "line": 80,
       "name": "_check_conflicts",
@@ -140,13 +173,13 @@
     },
     {
       "file": "review.py",
-      "line": 58,
+      "line": 68,
       "name": "read_history",
       "complexity": 10
     },
     {
       "file": "review.py",
-      "line": 177,
+      "line": 192,
       "name": "plan_view",
       "complexity": 10
     },
@@ -155,6 +188,42 @@
       "line": 51,
       "name": "parse_source",
       "complexity": 10
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 12,
+      "name": "_neighbors",
+      "complexity": 9
+    },
+    {
+      "file": "counter_run.py",
+      "line": 96,
+      "name": "counter_check",
+      "complexity": 9
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 40,
+      "name": "_edits",
+      "complexity": 9
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 140,
+      "name": "_generate",
+      "complexity": 9
+    },
+    {
+      "file": "dimensions.py",
+      "line": 48,
+      "name": "_guard",
+      "complexity": 9
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 132,
+      "name": "_events",
+      "complexity": 9
     },
     {
       "file": "history_events.py",
@@ -241,6 +310,12 @@
       "complexity": 9
     },
     {
+      "file": "probe_guard.py",
+      "line": 78,
+      "name": "_verdict",
+      "complexity": 9
+    },
+    {
       "file": "release_review.py",
       "line": 34,
       "name": "release_review",
@@ -250,6 +325,18 @@
       "file": "report.py",
       "line": 35,
       "name": "event_lines",
+      "complexity": 9
+    },
+    {
+      "file": "restart.py",
+      "line": 113,
+      "name": "_continuation",
+      "complexity": 9
+    },
+    {
+      "file": "review.py",
+      "line": 154,
+      "name": "rules_or_grade",
       "complexity": 9
     },
     {
@@ -268,6 +355,12 @@
       "file": "round_checks.py",
       "line": 133,
       "name": "check_reuse",
+      "complexity": 9
+    },
+    {
+      "file": "rule_coverage.py",
+      "line": 65,
+      "name": "coverage",
       "complexity": 9
     },
     {
@@ -295,6 +388,24 @@
       "complexity": 9
     },
     {
+      "file": "auto_semantics.py",
+      "line": 35,
+      "name": "positions",
+      "complexity": 8
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 53,
+      "name": "_compare",
+      "complexity": 8
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 67,
+      "name": "_summary",
+      "complexity": 8
+    },
+    {
       "file": "convergence.py",
       "line": 21,
       "name": "inventory",
@@ -304,6 +415,36 @@
       "file": "convergence.py",
       "line": 56,
       "name": "_attempts",
+      "complexity": 8
+    },
+    {
+      "file": "convergence.py",
+      "line": 152,
+      "name": "_evaluate",
+      "complexity": 8
+    },
+    {
+      "file": "counter_run.py",
+      "line": 86,
+      "name": "_summary",
+      "complexity": 8
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 161,
+      "name": "_grade",
+      "complexity": 8
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 178,
+      "name": "_compare",
+      "complexity": 8
+    },
+    {
+      "file": "dimensions.py",
+      "line": 64,
+      "name": "_lexical",
       "complexity": 8
     },
     {
@@ -355,6 +496,24 @@
       "complexity": 8
     },
     {
+      "file": "mutation_check.py",
+      "line": 8,
+      "name": "_plan",
+      "complexity": 8
+    },
+    {
+      "file": "necessity.py",
+      "line": 32,
+      "name": "_case",
+      "complexity": 8
+    },
+    {
+      "file": "necessity.py",
+      "line": 75,
+      "name": "_results",
+      "complexity": 8
+    },
+    {
       "file": "path_brief.py",
       "line": 36,
       "name": "restore_brief",
@@ -379,9 +538,39 @@
       "complexity": 8
     },
     {
+      "file": "probe_budget.py",
+      "line": 49,
+      "name": "_lanes",
+      "complexity": 8
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 63,
+      "name": "_gaps",
+      "complexity": 8
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 113,
+      "name": "_summary",
+      "complexity": 8
+    },
+    {
+      "file": "probe_run.py",
+      "line": 78,
+      "name": "_ready",
+      "complexity": 8
+    },
+    {
       "file": "receipt.py",
       "line": 84,
       "name": "Receipt.view",
+      "complexity": 8
+    },
+    {
+      "file": "repair_guard.py",
+      "line": 85,
+      "name": "repair_guard",
       "complexity": 8
     },
     {
@@ -410,25 +599,19 @@
     },
     {
       "file": "review.py",
-      "line": 144,
-      "name": "rules_or_grade",
-      "complexity": 8
-    },
-    {
-      "file": "review.py",
-      "line": 217,
+      "line": 232,
       "name": "_extend",
       "complexity": 8
     },
     {
       "file": "review.py",
-      "line": 260,
+      "line": 275,
       "name": "_scan",
       "complexity": 8
     },
     {
       "file": "review.py",
-      "line": 302,
+      "line": 318,
       "name": "main",
       "complexity": 8
     },
@@ -436,6 +619,18 @@
       "file": "review_args.py",
       "line": 24,
       "name": "path_options",
+      "complexity": 8
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 34,
+      "name": "variants",
+      "complexity": 8
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 134,
+      "name": "plan",
       "complexity": 8
     },
     {
@@ -463,9 +658,81 @@
       "complexity": 8
     },
     {
+      "file": "auto_semantics.py",
+      "line": 14,
+      "name": "infer",
+      "complexity": 7
+    },
+    {
+      "file": "auto_semantics.py",
+      "line": 50,
+      "name": "triggered",
+      "complexity": 7
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 75,
+      "name": "_check",
+      "complexity": 7
+    },
+    {
       "file": "convergence.py",
       "line": 43,
       "name": "_results",
+      "complexity": 7
+    },
+    {
+      "file": "convergence.py",
+      "line": 125,
+      "name": "_identity",
+      "complexity": 7
+    },
+    {
+      "file": "counter_run.py",
+      "line": 72,
+      "name": "_changes",
+      "complexity": 7
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 11,
+      "name": "_text",
+      "complexity": 7
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 106,
+      "name": "_balanced",
+      "complexity": 7
+    },
+    {
+      "file": "dimensions.py",
+      "line": 33,
+      "name": "_python",
+      "complexity": 7
+    },
+    {
+      "file": "dimensions.py",
+      "line": 89,
+      "name": "_flat",
+      "complexity": 7
+    },
+    {
+      "file": "dimensions.py",
+      "line": 96,
+      "name": "dimensions",
+      "complexity": 7
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 150,
+      "name": "_frontend",
+      "complexity": 7
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 173,
+      "name": "_extract",
       "complexity": 7
     },
     {
@@ -523,6 +790,24 @@
       "complexity": 7
     },
     {
+      "file": "mutation_check.py",
+      "line": 24,
+      "name": "_rows",
+      "complexity": 7
+    },
+    {
+      "file": "mutation_check.py",
+      "line": 39,
+      "name": "_judge",
+      "complexity": 7
+    },
+    {
+      "file": "mutation_check.py",
+      "line": 69,
+      "name": "mutation",
+      "complexity": 7
+    },
+    {
       "file": "path_brief.py",
       "line": 26,
       "name": "brief_paths",
@@ -571,6 +856,12 @@
       "complexity": 7
     },
     {
+      "file": "probe_guard.py",
+      "line": 56,
+      "name": "_expression_summary",
+      "complexity": 7
+    },
+    {
       "file": "project_rules.py",
       "line": 34,
       "name": "_validate",
@@ -589,9 +880,9 @@
       "complexity": 7
     },
     {
-      "file": "restart.py",
-      "line": 93,
-      "name": "_continuation",
+      "file": "repair_guard.py",
+      "line": 56,
+      "name": "_classify",
       "complexity": 7
     },
     {
@@ -602,13 +893,13 @@
     },
     {
       "file": "review.py",
-      "line": 47,
+      "line": 57,
       "name": "_append_history",
       "complexity": 7
     },
     {
       "file": "review.py",
-      "line": 283,
+      "line": 298,
       "name": "run",
       "complexity": 7
     },
@@ -637,9 +928,9 @@
       "complexity": 7
     },
     {
-      "file": "rule_coverage.py",
-      "line": 47,
-      "name": "coverage",
+      "file": "semantic_inputs.py",
+      "line": 106,
+      "name": "_select",
       "complexity": 7
     },
     {
@@ -677,6 +968,48 @@
       "line": 69,
       "name": "flow",
       "complexity": 7
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 81,
+      "name": "contrast",
+      "complexity": 6
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 106,
+      "name": "_validate_change",
+      "complexity": 6
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 26,
+      "name": "_variants",
+      "complexity": 6
+    },
+    {
+      "file": "convergence.py",
+      "line": 136,
+      "name": "_count",
+      "complexity": 6
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 93,
+      "name": "_streams",
+      "complexity": 6
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 113,
+      "name": "_Python.visit_Call",
+      "complexity": 6
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 203,
+      "name": "_previous",
+      "complexity": 6
     },
     {
       "file": "history_events.py",
@@ -751,6 +1084,18 @@
       "complexity": 6
     },
     {
+      "file": "necessity.py",
+      "line": 14,
+      "name": "_spec",
+      "complexity": 6
+    },
+    {
+      "file": "necessity.py",
+      "line": 58,
+      "name": "_observe",
+      "complexity": 6
+    },
+    {
       "file": "path_policy.py",
       "line": 41,
       "name": "_blocks",
@@ -772,6 +1117,30 @@
       "file": "path_search.py",
       "line": 153,
       "name": "_Search.candidates",
+      "complexity": 6
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 100,
+      "name": "Budget.observe",
+      "complexity": 6
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 96,
+      "name": "_classify",
+      "complexity": 6
+    },
+    {
+      "file": "property_check.py",
+      "line": 30,
+      "name": "properties",
+      "complexity": 6
+    },
+    {
+      "file": "property_check.py",
+      "line": 54,
+      "name": "judge_delta",
       "complexity": 6
     },
     {
@@ -811,20 +1180,26 @@
       "complexity": 6
     },
     {
+      "file": "restart.py",
+      "line": 103,
+      "name": "_batch_roots",
+      "complexity": 6
+    },
+    {
       "file": "review.py",
-      "line": 123,
+      "line": 133,
       "name": "new_round",
       "complexity": 6
     },
     {
       "file": "review.py",
-      "line": 161,
+      "line": 176,
       "name": "history_view",
       "complexity": 6
     },
     {
       "file": "review.py",
-      "line": 204,
+      "line": 219,
       "name": "_auto",
       "complexity": 6
     },
@@ -865,6 +1240,24 @@
       "complexity": 6
     },
     {
+      "file": "rule_coverage.py",
+      "line": 47,
+      "name": "_unmapped",
+      "complexity": 6
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 16,
+      "name": "domain.accepts",
+      "complexity": 6
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 87,
+      "name": "expand",
+      "complexity": 6
+    },
+    {
       "file": "snapshot.py",
       "line": 49,
       "name": "snapshot",
@@ -875,6 +1268,12 @@
       "line": 30,
       "name": "sweep",
       "complexity": 6
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 75,
+      "name": "_check",
+      "complexity": 5
     },
     {
       "file": "convergence.py",
@@ -889,21 +1288,33 @@
       "complexity": 5
     },
     {
-      "file": "convergence.py",
-      "line": 96,
-      "name": "_identity",
+      "file": "counterexamples.py",
+      "line": 63,
+      "name": "_tokens",
       "complexity": 5
     },
     {
-      "file": "convergence.py",
-      "line": 106,
-      "name": "_count",
+      "file": "counterexamples.py",
+      "line": 69,
+      "name": "_axis",
       "complexity": 5
     },
     {
-      "file": "convergence.py",
-      "line": 120,
-      "name": "_evaluate",
+      "file": "dimensions.py",
+      "line": 78,
+      "name": "_families",
+      "complexity": 5
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 27,
+      "name": "_paths",
+      "complexity": 5
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 41,
+      "name": "_checked",
       "complexity": 5
     },
     {
@@ -1003,6 +1414,66 @@
       "complexity": 5
     },
     {
+      "file": "probe_budget.py",
+      "line": 9,
+      "name": "_paths",
+      "complexity": 5
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 77,
+      "name": "Budget.choose",
+      "complexity": 5
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 85,
+      "name": "Budget.next_case",
+      "complexity": 5
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 112,
+      "name": "allocate",
+      "complexity": 5
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 89,
+      "name": "_branch",
+      "complexity": 5
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 120,
+      "name": "siblings",
+      "complexity": 5
+    },
+    {
+      "file": "probe_run.py",
+      "line": 14,
+      "name": "inspect_record",
+      "complexity": 5
+    },
+    {
+      "file": "probe_run.py",
+      "line": 27,
+      "name": "probe",
+      "complexity": 5
+    },
+    {
+      "file": "probe_run.py",
+      "line": 48,
+      "name": "_assessment",
+      "complexity": 5
+    },
+    {
+      "file": "probe_run.py",
+      "line": 56,
+      "name": "compare",
+      "complexity": 5
+    },
+    {
       "file": "queries.py",
       "line": 95,
       "name": "query",
@@ -1015,8 +1486,26 @@
       "complexity": 5
     },
     {
+      "file": "repair_guard.py",
+      "line": 44,
+      "name": "_run",
+      "complexity": 5
+    },
+    {
+      "file": "repair_guard.py",
+      "line": 66,
+      "name": "_control",
+      "complexity": 5
+    },
+    {
+      "file": "repair_guard.py",
+      "line": 74,
+      "name": "_grade",
+      "complexity": 5
+    },
+    {
       "file": "restart.py",
-      "line": 61,
+      "line": 72,
       "name": "_sealed",
       "complexity": 5
     },
@@ -1028,7 +1517,7 @@
     },
     {
       "file": "review.py",
-      "line": 245,
+      "line": 260,
       "name": "_case_folder",
       "complexity": 5
     },
@@ -1087,6 +1576,36 @@
       "complexity": 5
     },
     {
+      "file": "behavior_diff.py",
+      "line": 39,
+      "name": "_drop_keys",
+      "complexity": 4
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 129,
+      "name": "diff_check",
+      "complexity": 4
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 19,
+      "name": "_expect",
+      "complexity": 4
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 111,
+      "name": "contracts",
+      "complexity": 4
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 126,
+      "name": "observe",
+      "complexity": 4
+    },
+    {
       "file": "convergence.py",
       "line": 38,
       "name": "_case",
@@ -1096,6 +1615,36 @@
       "file": "convergence.py",
       "line": 67,
       "name": "_cross",
+      "complexity": 4
+    },
+    {
+      "file": "counter_run.py",
+      "line": 32,
+      "name": "exercise",
+      "complexity": 4
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 81,
+      "name": "_choices",
+      "complexity": 4
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 102,
+      "name": "_round_robin",
+      "complexity": 4
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 193,
+      "name": "counterexamples",
+      "complexity": 4
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 211,
+      "name": "inventory",
       "complexity": 4
     },
     {
@@ -1156,6 +1705,12 @@
       "file": "model_schema.py",
       "line": 23,
       "name": "flags",
+      "complexity": 4
+    },
+    {
+      "file": "mutation_check.py",
+      "line": 52,
+      "name": "_equivalent",
       "complexity": 4
     },
     {
@@ -1225,6 +1780,24 @@
       "complexity": 4
     },
     {
+      "file": "probe_budget.py",
+      "line": 34,
+      "name": "_weave",
+      "complexity": 4
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 36,
+      "name": "_witness",
+      "complexity": 4
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 70,
+      "name": "_cases",
+      "complexity": 4
+    },
+    {
       "file": "project_rules.py",
       "line": 12,
       "name": "_parts",
@@ -1234,6 +1807,18 @@
       "file": "project_rules.py",
       "line": 21,
       "name": "_validate_conditions",
+      "complexity": 4
+    },
+    {
+      "file": "property_check.py",
+      "line": 9,
+      "name": "_leaves",
+      "complexity": 4
+    },
+    {
+      "file": "property_check.py",
+      "line": 18,
+      "name": "_read",
       "complexity": 4
     },
     {
@@ -1261,6 +1846,12 @@
       "complexity": 4
     },
     {
+      "file": "repair_guard.py",
+      "line": 15,
+      "name": "_cases",
+      "complexity": 4
+    },
+    {
       "file": "report.py",
       "line": 48,
       "name": "proofs",
@@ -1274,7 +1865,7 @@
     },
     {
       "file": "restart.py",
-      "line": 114,
+      "line": 141,
       "name": "restart",
       "complexity": 4
     },
@@ -1298,13 +1889,13 @@
     },
     {
       "file": "review.py",
-      "line": 40,
+      "line": 50,
       "name": "_validate",
       "complexity": 4
     },
     {
       "file": "review.py",
-      "line": 236,
+      "line": 251,
       "name": "_impact",
       "complexity": 4
     },
@@ -1327,6 +1918,24 @@
       "complexity": 4
     },
     {
+      "file": "semantic_inputs.py",
+      "line": 52,
+      "name": "_mapping",
+      "complexity": 4
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 62,
+      "name": "_mix",
+      "complexity": 4
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 71,
+      "name": "_pool",
+      "complexity": 4
+    },
+    {
       "file": "severity.py",
       "line": 28,
       "name": "_check_facts",
@@ -1339,9 +1948,111 @@
       "complexity": 4
     },
     {
+      "file": "behavior_diff.py",
+      "line": 32,
+      "name": "_compatible",
+      "complexity": 3
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 44,
+      "name": "_observe",
+      "complexity": 3
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 120,
+      "name": "_budget_check",
+      "complexity": 3
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 15,
+      "name": "_labels",
+      "complexity": 3
+    },
+    {
       "file": "convergence.py",
       "line": 13,
       "name": "_fact",
+      "complexity": 3
+    },
+    {
+      "file": "convergence.py",
+      "line": 96,
+      "name": "_trial",
+      "complexity": 3
+    },
+    {
+      "file": "convergence.py",
+      "line": 110,
+      "name": "_outstanding",
+      "complexity": 3
+    },
+    {
+      "file": "counter_run.py",
+      "line": 13,
+      "name": "_plan",
+      "complexity": 3
+    },
+    {
+      "file": "counter_run.py",
+      "line": 18,
+      "name": "_one",
+      "complexity": 3
+    },
+    {
+      "file": "counter_run.py",
+      "line": 49,
+      "name": "_validate_row",
+      "complexity": 3
+    },
+    {
+      "file": "counter_run.py",
+      "line": 61,
+      "name": "_validate",
+      "complexity": 3
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 30,
+      "name": "_sequence",
+      "complexity": 3
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 122,
+      "name": "_make",
+      "complexity": 3
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 134,
+      "name": "_policy",
+      "complexity": 3
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 70,
+      "name": "_Scan.add",
+      "complexity": 3
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 79,
+      "name": "_Scan.refer",
+      "complexity": 3
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 90,
+      "name": "_Scan.finish",
+      "complexity": 3
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 188,
+      "name": "_read",
       "complexity": 3
     },
     {
@@ -1423,6 +2134,18 @@
       "complexity": 3
     },
     {
+      "file": "mutation_check.py",
+      "line": 65,
+      "name": "_positions",
+      "complexity": 3
+    },
+    {
+      "file": "necessity.py",
+      "line": 91,
+      "name": "necessity",
+      "complexity": 3
+    },
+    {
       "file": "path_pack.py",
       "line": 36,
       "name": "replay",
@@ -1477,9 +2200,27 @@
       "complexity": 3
     },
     {
+      "file": "probe_guard.py",
+      "line": 8,
+      "name": "_project",
+      "complexity": 3
+    },
+    {
       "file": "project_rules.py",
       "line": 50,
       "name": "load_rules",
+      "complexity": 3
+    },
+    {
+      "file": "property_check.py",
+      "line": 42,
+      "name": "original",
+      "complexity": 3
+    },
+    {
+      "file": "property_check.py",
+      "line": 73,
+      "name": "findings",
       "complexity": 3
     },
     {
@@ -1525,6 +2266,12 @@
       "complexity": 3
     },
     {
+      "file": "repair_guard.py",
+      "line": 33,
+      "name": "_observation",
+      "complexity": 3
+    },
+    {
       "file": "report.py",
       "line": 29,
       "name": "fields",
@@ -1538,13 +2285,13 @@
     },
     {
       "file": "restart.py",
-      "line": 83,
+      "line": 93,
       "name": "_interim_finding",
       "complexity": 3
     },
     {
       "file": "review.py",
-      "line": 272,
+      "line": 287,
       "name": "_round_view",
       "complexity": 3
     },
@@ -1552,6 +2299,18 @@
       "file": "round_checks.py",
       "line": 129,
       "name": "_changed",
+      "complexity": 3
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 13,
+      "name": "domain",
+      "complexity": 3
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 99,
+      "name": "_challenges",
       "complexity": 3
     },
     {
@@ -1579,6 +2338,24 @@
       "complexity": 3
     },
     {
+      "file": "behavior_diff.py",
+      "line": 98,
+      "name": "_run",
+      "complexity": 2
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 63,
+      "name": "_expand",
+      "complexity": 2
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 103,
+      "name": "_compare",
+      "complexity": 2
+    },
+    {
       "file": "convergence.py",
       "line": 17,
       "name": "_shape",
@@ -1592,8 +2369,26 @@
     },
     {
       "file": "convergence.py",
-      "line": 113,
+      "line": 145,
       "name": "converge",
+      "complexity": 2
+    },
+    {
+      "file": "counter_run.py",
+      "line": 40,
+      "name": "receipt",
+      "complexity": 2
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 85,
+      "name": "_Scan.call",
+      "complexity": 2
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 126,
+      "name": "_Python.visit_Attribute",
       "complexity": 2
     },
     {
@@ -1633,6 +2428,18 @@
       "complexity": 2
     },
     {
+      "file": "necessity.py",
+      "line": 9,
+      "name": "_concrete",
+      "complexity": 2
+    },
+    {
+      "file": "necessity.py",
+      "line": 45,
+      "name": "_plan",
+      "complexity": 2
+    },
+    {
       "file": "path_pairs.py",
       "line": 9,
       "name": "_witness",
@@ -1669,6 +2476,42 @@
       "complexity": 2
     },
     {
+      "file": "probe_budget.py",
+      "line": 25,
+      "name": "_replace",
+      "complexity": 2
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 44,
+      "name": "_mutate",
+      "complexity": 2
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 66,
+      "name": "Budget.__init__",
+      "complexity": 2
+    },
+    {
+      "file": "probe_guard.py",
+      "line": 48,
+      "name": "expression",
+      "complexity": 2
+    },
+    {
+      "file": "probe_run.py",
+      "line": 40,
+      "name": "_coverage",
+      "complexity": 2
+    },
+    {
+      "file": "property_check.py",
+      "line": 26,
+      "name": "_match",
+      "complexity": 2
+    },
+    {
       "file": "queries.py",
       "line": 21,
       "name": "effects",
@@ -1681,20 +2524,26 @@
       "complexity": 2
     },
     {
+      "file": "restart.py",
+      "line": 61,
+      "name": "_new_suite",
+      "complexity": 2
+    },
+    {
       "file": "review.py",
-      "line": 81,
+      "line": 91,
       "name": "save",
       "complexity": 2
     },
     {
       "file": "review.py",
-      "line": 107,
+      "line": 117,
       "name": "read_input",
       "complexity": 2
     },
     {
       "file": "review.py",
-      "line": 198,
+      "line": 213,
       "name": "_load_model",
       "complexity": 2
     },
@@ -1720,6 +2569,12 @@
       "file": "rule_coverage.py",
       "line": 6,
       "name": "_source_entries",
+      "complexity": 2
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 57,
+      "name": "_stream",
       "complexity": 2
     },
     {
@@ -1751,6 +2606,60 @@
       "line": 65,
       "name": "_cell",
       "complexity": 2
+    },
+    {
+      "file": "auto_semantics.py",
+      "line": 5,
+      "name": "semantic_values",
+      "complexity": 1
+    },
+    {
+      "file": "behavior_diff.py",
+      "line": 92,
+      "name": "contrast.<lambda@37>",
+      "complexity": 1
+    },
+    {
+      "file": "contract_checks.py",
+      "line": 10,
+      "name": "_value",
+      "complexity": 1
+    },
+    {
+      "file": "counterexamples.py",
+      "line": 189,
+      "name": "_compare.<lambda@22>",
+      "complexity": 1
+    },
+    {
+      "file": "dimensions.py",
+      "line": 29,
+      "name": "fingerprint",
+      "complexity": 1
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 60,
+      "name": "_Scan.__init__",
+      "complexity": 1
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 67,
+      "name": "_Scan.gap",
+      "complexity": 1
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 101,
+      "name": "_Python.__init__",
+      "complexity": 1
+    },
+    {
+      "file": "entry_inventory.py",
+      "line": 105,
+      "name": "_Python.visit_FunctionDef",
+      "complexity": 1
     },
     {
       "file": "holdout.py",
@@ -1789,6 +2698,24 @@
       "complexity": 1
     },
     {
+      "file": "probe_budget.py",
+      "line": 60,
+      "name": "_lanes.<lambda@35>",
+      "complexity": 1
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 82,
+      "name": "Budget.choose.<lambda@36>",
+      "complexity": 1
+    },
+    {
+      "file": "probe_budget.py",
+      "line": 83,
+      "name": "Budget.choose.<lambda@30>",
+      "complexity": 1
+    },
+    {
       "file": "queries.py",
       "line": 17,
       "name": "header",
@@ -1813,6 +2740,12 @@
       "complexity": 1
     },
     {
+      "file": "repair_guard.py",
+      "line": 8,
+      "name": "_signature",
+      "complexity": 1
+    },
+    {
       "file": "report.py",
       "line": 5,
       "name": "dump",
@@ -1832,20 +2765,26 @@
     },
     {
       "file": "review.py",
-      "line": 103,
+      "line": 113,
       "name": "check_conflicts",
       "complexity": 1
     },
     {
       "file": "review.py",
-      "line": 115,
+      "line": 125,
       "name": "request_data",
       "complexity": 1
     },
     {
       "file": "review.py",
-      "line": 119,
+      "line": 129,
       "name": "_encode",
+      "complexity": 1
+    },
+    {
+      "file": "review.py",
+      "line": 161,
+      "name": "rules_or_grade.<lambda@70>",
       "complexity": 1
     },
     {
@@ -1858,6 +2797,18 @@
       "file": "round_checks.py",
       "line": 100,
       "name": "evidence_key",
+      "complexity": 1
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 28,
+      "name": "_text",
+      "complexity": 1
+    },
+    {
+      "file": "semantic_inputs.py",
+      "line": 80,
+      "name": "_allowed",
       "complexity": 1
     },
     {
