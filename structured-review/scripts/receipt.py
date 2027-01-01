@@ -46,6 +46,7 @@ def _changed(prev, row, field, key):
 
 def _delta(prev, row, valid):
 	data = pick(row, "revision phase changes stop missing_input")
+	data.update(pick(header(row), "regression"))
 	data.update(checks=_changed(prev, row, "checks", "result"),
 				issues=_changed(prev, row, "issues", "state"),
 				original_verdict=row.get("verdict"))

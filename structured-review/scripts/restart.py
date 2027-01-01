@@ -6,8 +6,19 @@ from rule_coverage import coverage
 from snapshot import require
 
 
+def _stopped_roots(history, record, prior):
+    owners = {case: root for root, row in history["roots"].items() for case in row["members"]}
+    extra = record.get("test_roots", {})
+    tests = set(prior.get("regression", {}).get("expected", []))
+    require(isinstance(extra, dict) and extra.keys() == tests.intersection(prior["stop"]),
+            "停修的历史测试须逐项标明原根因 test_roots")
+    require(all(k in history["roots"] for k in extra.values()), "测试必须关联原根因编号")
+    owners.update(extra)
+    return {owners.get(key, key) for key in prior["stop"]}
+
+
 def _restart(record, history):
-    _shape(record, "project scope baseline authorization began changes")
+    _shape(record, "project scope baseline authorization began changes" + (" test_roots" if "test_roots" in record else ""))
     require(_fact(record["project"]) and _fact(record["scope"]), "缺少项目或本次完整审查范围")
     authorization = record["authorization"]
     _shape(authorization, "time evidence")
@@ -18,8 +29,7 @@ def _restart(record, history):
     require(_hash(record["baseline"]) and record["baseline"] == history["experiment"]["rounds"][-1]["version"],
             "重新开始须引用已停修的冻结版本")
     changes = record["changes"]
-    owners = {case: root for root, row in history["roots"].items() for case in row["members"]}
-    stopped_roots = {owners.get(key, key) for key in prior[-1]["stop"]}
+    stopped_roots = _stopped_roots(history, record, prior[-1])
     require(isinstance(changes, dict) and stopped_roots == changes.keys(), "须交代全部已停修问题")
     for key, change in changes.items():
         _shape(change, "constraint before replacement evidence")
@@ -31,7 +41,7 @@ def _restart(record, history):
 
 
 def _reviewed(data, record, baseline):
-    _shape(data, "attempt reviews")
+    _shape(data, "attempt reviews" + (" rechecked" if "rechecked" in data else ""))
     attempt = data["attempt"]
     experiment = attempt["experiment"]
     require(experiment["scope"] == record["scope"], "完整复审范围不一致")
@@ -41,13 +51,41 @@ def _reviewed(data, record, baseline):
     history = audit(attempt)["history"]
     require(history, "缺正式复审")
     cases = {case for row in attempt["roots"].values() for case in row["members"]}
-    require(set(baseline["open"]) <= cases, "复审清单漏掉停修时仍未解决的原检查")
+    original = set(baseline.get("regression", {}).get("expected", []))
+    require(set(baseline["open"]) - original <= cases,
+            "复审清单漏掉停修时仍未解决的原检查")
     rounds, receipts = experiment["rounds"], data["reviews"]
     require(isinstance(receipts, list) and len(receipts) == len(rounds), "每轮须绑定执行记录")
-    prior = None
+    _receipts(rounds, receipts)
+    return history[-1], rounds[-1]["version"]
+
+
+def _receipts(rounds, receipts):
+    prior, seen = None, set()
     for row, receipt in zip(rounds, receipts, strict=True):
         prior = _receipt(row, receipt, prior)
-    return history[-1], rounds[-1]["version"]
+        key = " ".join(receipt["evidence"].split()).casefold()
+        require(key not in seen, "复审执行记录重复")
+        seen.add(key)
+
+
+def _carry(baseline, candidate, version):
+    """原矩阵由本版逐项覆盖，组外缺口另需本版补证。"""
+    rows = candidate["attempt"]["experiment"]["rounds"]
+    resolved = candidate.get("rechecked", {})
+    gaps = set(baseline["gaps"])
+    require(isinstance(resolved, dict) and resolved.keys() <= gaps, "补证须对应停修缺口")
+    for item in resolved.values():
+        _shape(item, "version evidence")
+        require(item["version"] == version and _fact(item["evidence"]), "补证须有本版实际记录")
+    prior = set(baseline.get("regression", {}).get("expected", []))
+    passed = set.intersection(*[_passed(row) for row in rows[-2:]])
+    covered = {k for k,v in rows[-1]["results"].items() if v[0] == "pass"}
+    return sorted((gaps - resolved.keys() - covered - passed) | (prior - passed))
+
+
+def _passed(row):
+    return {k for k,v in row.get("regression", {}).get("after", {}).items() if v == "pass"}
 
 
 def _receipt(row, receipt, prior):
@@ -78,6 +116,7 @@ def _sealed(rows, record, version, earliest_review, used):
         result = holdout(request)
         data = request["data"]
         seal, frozen = data["sealed"], data["frozen"]
+        require(frozen["repair"], "停修后须有实际修复版本")
         commit = seal["commit"]
         _new_suite(request, used)
         require(commit["project"] == record["project"] and commit["baseline"] == record["baseline"],
@@ -102,6 +141,7 @@ def _interim_finding(row, version, frozen_at):
 
 def _batch_roots(row, outcome, record):
     if outcome["ready"]:
+        require(row["finding"]["id"] in record["changes"], "独立发现须沿用停修根因编号")
         return {row["finding"]["id"]}
     # 单一停修规则的旧格式可按原编号继承。多根因必须标明失败归属。
     roots = row.get("failed_roots", list(record["changes"]) if len(record["changes"]) == 1 else [])
@@ -148,7 +188,14 @@ def restart(data):
     pending = _sealed(data["holdouts"], record, version, _moment(data["candidate"]["reviews"][0]["time"]), used)
     inventory = coverage(data["coverage"])
     require(inventory["version"] == version, "入口证据版本不一致")
-    require(data["restart"]["changes"].keys() <= data["coverage"]["rules"].keys(), "入口表漏掉停修根因")
-    done = reviewed["state"] == "稳定收敛" and inventory["ready"] and not pending
+    _contracts(data["restart"]["changes"], data["coverage"]["rules"])
+    gaps = _carry(baseline, data["candidate"], version)
+    done = reviewed["state"] == "稳定收敛" and inventory["ready"] and not pending and not gaps
     return dict(previous_stop=baseline["stop"], review=reviewed, version=version,
-                coverage=inventory, pending_holdouts=pending, ready=done, executed=False)
+                coverage=inventory, pending_holdouts=pending, inherited_gaps=gaps, ready=done, executed=False)
+
+
+def _contracts(changes, rules):
+    require(changes.keys() <= rules.keys(), "入口表漏掉停修根因")
+    for key, change in changes.items():
+        require(rules[key]["basis"] == change["constraint"], "入口表与停修根因约束不一致")

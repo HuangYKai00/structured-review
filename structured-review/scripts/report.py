@@ -94,4 +94,9 @@ def render(item, *, blocking=False):
 		lines.append("无已登记问题。")
 	if r["missing_input"]:
 		lines.append("输入缺失或为空，需补齐证据。")
+	if "regression" in r:
+		g = r["regression"]
+		lines.extend(["", "## 历史回归", f"计划内实跑 {g['executed']}/{g['required']}",
+					  "失败　"+dump(g["failed"]), "待验证　"+dump(g["pending"]),
+					  "已关闭项待复核　"+dump(g.get("recheck", {}))])
 	return "\n".join(lines+["","本轮结束　"+("、".join(r["stop"]) or "已完成指定阶段，无自动续跑。"),""])

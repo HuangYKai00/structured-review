@@ -10,11 +10,14 @@
 
 - initial 可报 P、R、S、N，独有 first_only=true 即停。明确重审另用 initial 加 restart_authorization。
 - supplement 限补证，regression 限改动与依赖，均须有历史。首审外禁扩围、增转或重开 S、N。
+- 同一周期已接入 regression 明细且未停修时，获准补修或分次验证可在 regression 后续记 regression，沿用原范围、编号和计数。本次仍传明细并用 continuation 说明原因。改版需 fixed，同版只补 failed、verified 或 reopen 证据，不重复记修复。普通重复提交仍拒绝。
 - acceptance 即停。新增或重分类限 P、R 且关联必要项。独立验收 revision=0，回 standalone_acceptance=true。
 
 周期内冻结范围路径。依据或预期变化写 basis_change 并重核，可用 impact_scope 列影响。
 
 ## checks 全量
+
+可运行项目有历史必查用例时，另按[历史回归核对](history-check.md)传 regression 及可选 test_links。已经接入的用例跨轮继承，缺日志按待验证处理。
 
 保留编号、必要性及 method（默认 static 或 runtime、foreground）。授权改号仍关联未决风险。必要项禁 excluded。observed 仅静态可省，实测验收成败均填 environment 及结果。pass、fail 须同方式有据，否则 pending 列缺口。仅项目未规定方式且静态证伪可跨方式 fail，填 observed=static 和 counterexample。
 

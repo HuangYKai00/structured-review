@@ -30,6 +30,42 @@ For example, the [sample requirement](tests/fixtures/v2.1.1/project/spec.md) say
 
 **Evidence grade and blocking status are tracked separately.** `E2` marks a finding directly supported by the supplied material. `E3` requires execution evidence for the same issue on the reviewed version, with environment, steps, and result. Inferences with missing evidence remain risks to verify. See the [evidence policy](structured-review/references/evidence-policy.md) and [acceptance rules](structured-review/references/acceptance.md).
 
+## Did an old bug come back?
+
+> `$structured-review` Review the import fixes against the original issue IDs and both sets of logs. Check timeout retries, cancellation, and reloads. Separate reopened issues, regressions introduced by this patch, existing failures, and untested cases. Keep the review read-only.
+
+For each batch, check affected paths and keep previously recurring failures in the core suite. For full acceptance, reconcile all applicable historical tests. Build the expected list from prior records before reading the current logs.
+
+| Before → after | Review decision |
+| --- | --- |
+| Fail → pass | Verify the same assertion and related paths before closing the issue. |
+| Pass → fail | Flag the regression even outside the plan. Replay the earlier version to investigate the cause. |
+| Fail → fail | Keep the issue open. Stop after two failed repair attempts, including attempts verified later. |
+| Missing, skipped, or unstable | Report the gap. Missing evidence for a required check prevents acceptance. |
+
+<details>
+<summary>Compare two test runs from the repository root</summary>
+
+Save this example as `history.json`. Retry now passes, reload did not run, and cancellation regressed outside the planned checks.
+
+```json
+{
+  "expected": ["retry", "reload"],
+  "before": {"retry": "fail", "reload": "pass", "cancel": "pass"},
+  "after": {"retry": "pass", "cancel": "fail"}
+}
+```
+
+```bash
+python -B -X utf8 structured-review/scripts/review.py history-check history.json
+```
+
+The result shows `executed` = 1 and `required` = 2. It lists `retry` under `repaired`, `reload` under `pending`, and `cancel` under `regressed`. The command compares supplied records. Run the tests separately and verify what caused each change.
+
+</details>
+
+Once you authorize ledger writes, use `regression` to bind results to a revision and `test_links` to map tests to issue IDs. Later rounds inherit the list. Closed issues with failed or missing checks appear under `recheck`. See [historical regression checks](structured-review/references/history-check.md) and [the review cycle](structured-review/references/review-cycle.md).
+
 ## Example · Cancel after a parse error
 
 The [sample model](tests/v2eval/example.md) describes permissions, states, and writes during file import. The path tool produced **A Validate file → C Parse fails → E Cancel**, and replay shows that the verification flag is false before cancellation. The output says `executed=false` because this is a path through the model. Verify cancellation and any required file preservation in the application itself.
@@ -68,6 +104,6 @@ The screenshot uses public synthetic data and shows the report's native Chinese 
 
 ## Version policy
 
-The GitHub default branch currently contains development version `0.4.0-dev.5`. See [AGENTS.md](AGENTS.md) for versioning and the approval required before `1.0.0`.
+The default branch contains development version `0.4.0-dev.5`, iteration **R47**. The [multi-round tests](tests/test_cycle47.py) cover delayed verification, recurrence, stopping repairs, and reopening reviews. See [AGENTS.md](AGENTS.md) for versioning and the approval required before `1.0.0`.
 
 [Skill instructions](structured-review/SKILL.md) · [Project rules](structured-review/references/project-rules.md) · [Development plan](开发计划.md) · [Historical evaluations](验证报告.md)

@@ -15,7 +15,10 @@ def pick(row, fields):
 
 
 def header(row):
-	return pick(row, "revision phase standalone_acceptance verdict stop")
+	info = pick(row, "revision phase standalone_acceptance verdict stop")
+	if isinstance(row.get("regression"), dict):
+		info["regression"] = pick(row["regression"], "required executed failed pending regressed repaired recheck")
+	return info
 
 
 def effects(row):

@@ -9,8 +9,14 @@ def nonempty(s):
 	return isinstance(s, str) and bool(s.strip())
 
 
+def _unmeasured(text):
+	return "".join(text.split()).strip("。.！!，,；;").casefold() in {
+		"未测","未测试","未执行","未验证","待测","待验证","待执行","跳过","已跳过",
+		"pending","skip","skipped","unknown","flaky","notrun","nottested","notexecuted"}
+
+
 def placeholder(text):
-	return "".join(text.split()).strip("。.！!").casefold() in {
+	return _unmeasured(text) or "".join(text.split()).strip("。.！!").casefold() in {
 		"","未记录","未知","无","-","n/a","null","成功","pass","ok","通过","已验证","测试通过","失败","测试失败","fail","failed","不通过"}
 
 
@@ -28,9 +34,23 @@ def _check_cycle(req, prev):
 		fields(req, "restart_authorization")
 	else:
 		require(not prev["stop"], "周期已停止")
-		require(PHASES.index(phase) > PHASES.index(prev["phase"]), "阶段重复或倒退")
+		require(PHASES.index(phase) > PHASES.index(prev["phase"]) or _continuation(req, prev), "阶段重复或倒退")
 		require(req["scope"] == prev["scope"] and req["paths"] == prev["snapshot"]["paths"],
 				"范围冻结，重设范围需显式重审")
+
+
+def _continuation(req, prev):
+	"""补修、补证沿用原周期，禁止空转或以重开首审清空失败计数。"""
+	if req["phase"] != "regression" or prev["phase"] != "regression":
+		return False
+	if not (prev.get("regression") and req.get("regression")):
+		return False
+	reason = req.get("continuation")
+	require(nonempty(reason) and not placeholder(reason), "续查须说明修复或验证依据")
+	actions = {event["action"] for event in req.get("events", [])}
+	if req["token"] != prev["snapshot"]["token"]:
+		return "fixed" in actions
+	return bool(actions & {"failed", "verified", "reopen"}) and "fixed" not in actions
 
 
 def check_round(req, prev):
@@ -79,10 +99,21 @@ def check_matrix(checks, *, archived=False):
 		require(type(c.get("required")) is bool, "required 必须为布尔值")
 		require(c["result"] in {"pass", "fail", "pending", "excluded"}, "未知检查结果")
 		require(not (c["required"] and c["result"] == "excluded"), "不能排除必要条件")
+		if not archived:
+			_check_observation(c)
 		_check_method(c, archived)
 		for key in ("environment", "rechecked"):
 			if key in c:
 				fields(c, key)
+
+
+def _check_observation(c):
+	# 旧账只读。验收另查环境和完整结果，其他阶段也不允许把未运行写成通过。
+	if c["result"] in ("pass", "fail"):
+		for key in ("evidence", "environment"):
+			value = c.get(key)
+			if nonempty(value) and _unmeasured(value):
+				raise ValueError("核查结果与证据矛盾，请标 pending")
 
 
 def compare_matrix(req, prev):

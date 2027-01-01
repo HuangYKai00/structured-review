@@ -4,6 +4,7 @@ from copy import deepcopy
 from datetime import datetime, timezone
 
 from lifecycle import apply_events
+from regression_gate import regression_gate, bind_issues
 from round_checks import placeholder
 from snapshot import require, diff
 from validate import (check_round, check_reuse, check_links, current_fields,
@@ -100,9 +101,12 @@ def advance(prev, req, snap, *, earlier_failures=None):
 		check_risk_links(prev, req, issues)
 	missing = "missing" in snap["files"].values() or not any(
 		len(v) == 64 for v in snap["files"].values())
-	conclusion = verdict(req["checks"], issues, missing)
+	regression = regression_gate(req, snap["token"], prev.get("regression"))
+	bind_issues(req, prev.get("regression", {}), regression, issues)
+	conclusion = verdict(req["checks"], issues, missing, regression=regression)
 	stats = statistics(req["checks"], issues)
-	return {"revision": revision, "time": datetime.now(timezone.utc).isoformat(), "stats": stats,
+	return {**({"regression":regression} if regression else {}),
+			"revision": revision, "time": datetime.now(timezone.utc).isoformat(), "stats": stats,
 			"standalone_acceptance": not prev and req["phase"] == "acceptance",
 			"scope": req["scope"], "basis": req["basis"], "phase": req["phase"],
 			"checks": _matrix(req, prev), "snapshot": snap, "changes": diff(prev.get("snapshot", {}), snap),

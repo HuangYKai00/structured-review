@@ -82,4 +82,6 @@ def audit(data):
         history.append(dict(review=src["review"],state=state,stop=stop,
                             open=src["open"],roots=rule["open"],gaps=src["gaps"],
                             streak=0 if stop else src["streak"]))
+        if "regression" in src:
+            history[-1]["regression"] = src["regression"]
     return dict(history=history,discovery=exposure,raw=raw["history"],executed=False)

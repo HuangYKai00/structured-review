@@ -2,6 +2,7 @@
 from round_checks import nonempty, placeholder
 from snapshot import require
 from sweep import sweep
+from regression_gate import regression_gate
 
 
 def _names(values):
@@ -53,9 +54,7 @@ def _results(data, cases):
 	return failed, missing
 
 
-def _attempts(row, previous, failed, attempts, missing):
-	fixed = _names(row["attempted"])
-	require(fixed <= previous, "只能对上轮未解决反例记修复")
+def _attempts(fixed, failed, attempts, missing):
 	for k in fixed - missing:
 		attempts[k] = attempts.get(k, 0)+1 if k in failed else 0
 	for k in list(attempts):
@@ -64,11 +63,32 @@ def _attempts(row, previous, failed, attempts, missing):
 	return sorted(k for k in failed if attempts.get(k, 0) >= 2)
 
 
-def _cross(swaps, before, after, tried):
-	# 仅对明确尝试修复的项目和同轮由通过转失败的项目判交替。
-	broken = after - before
-	for a in tried - after:
-		for b in broken:
+class _Repairs:
+	"""一批修复可分次补证，同一次失败只计一次。"""
+	def __init__(self):
+		self.waiting, self.attempts, self.swaps = set(), {}, set()
+		self.broken = set()
+
+	def check(self, row, previous, passed, version, failed, missing):
+		tried = _names(row["attempted"])
+		require(tried <= previous, "只能对上轮未解决反例记修复")
+		require(not tried or row["version"] != version, "修复须提供变化后的版本")
+		require(not self.waiting or row["version"] == version, "上批修复待验证，请先补证再换版")
+		self.waiting.update(tried)
+		self.broken.update(failed & passed)
+		done = self.waiting - missing
+		self.waiting.intersection_update(missing)
+		stop = _attempts(done, failed, self.attempts, missing)
+		swap = _cross(self.swaps, failed & self.broken, done - failed)
+		if not self.waiting:
+			self.broken.clear()
+		return stop or swap
+
+
+def _cross(swaps, broken, repaired):
+	# 仅关联同批修好的项目和由通过转失败的项目，允许验证结果分次到达。
+	for a in sorted(repaired):
+		for b in sorted(broken):
 			if (b, a) in swaps:
 				return [b, a]
 			swaps.add((a, b))
@@ -123,7 +143,7 @@ def _outstanding(row, cases, issues, holes):
 
 
 def _identity(row, scope, seen):
-	options = "".join(" "+k for k in ("trial", "resolved") if k in row)
+	options = "".join(" "+k for k in ("trial", "resolved", "regression") if k in row)
 	_shape(row, "scope version review views results open gaps attempted"+options)
 	require(row["scope"] == scope, "范围发生变化，请分开统计")
 	require(_fact(row["version"]) and _fact(row["review"]) and row["review"].strip() not in seen, "缺版本或独立审查编号重复")
@@ -149,25 +169,45 @@ def converge(data):
 	return _evaluate(data, matrix, cases)
 
 
+def _merge_regression(gate, cases, issues, holes, failed, missing):
+	if gate is None:
+		return
+	keys = set(gate["expected"]) | set(gate["after"])
+	require(not keys & (cases | issues | holes), "历史用例请用独立编号，避免与审查项重名")
+	failed.update(gate["failed"])
+	missing.update(gate["pending"])
+
+
+def _continued(row, gate, streak):
+	updated = regression_gate(row, row["version"], gate)
+	# 上一轮没有测过新增必测项，不能与本轮组成两次完整验证。
+	if updated and set(updated["expected"]) - set((gate or {}).get("expected", [])):
+		streak = 0
+	return updated, streak
+
+
 def _evaluate(data, matrix, cases):
-	seen, attempts, swaps, history = set(), {}, set(), []
+	seen, repairs, history, gate = set(), _Repairs(), [], None
 	issues, holes = set(), set()
 	previous, passed, known, version, stop, streak = set(), set(), set(), None, [], 0
 	for row in data["rounds"]:
 		gaps = _identity(row, data["scope"], seen)
 		failed, missing = _results(row["results"], cases)
 		_outstanding(row, cases, issues, holes)
+		gate, streak = _continued(row, gate, streak)
+		_merge_regression(gate, cases, issues, holes, failed, missing)
 		failed |= issues
 		gaps += sorted(missing) + sorted(holes)
 		if not failed and not gaps and "trial" not in row:
 			gaps.append("缺独立探针与执行记录")
-		tried = _names(row["attempted"])
-		require(not tried or row["version"] != version, "修复须提供变化后的版本")
-		stop = stop or _attempts(row, previous, failed, attempts, missing)
-		stop = stop or _cross(swaps, previous, failed & (passed | previous), tried - missing)
+		stop = stop or repairs.check(row, previous, passed, version, failed, missing)
 		streak = _count(row, seen, failed, gaps, stop, version, streak)
 		history.append(dict(review=row["review"], first=sorted(failed-known), open=sorted(failed),
 							gaps=gaps, stop=stop, streak=streak, state=_state(stop, failed, gaps, streak)))
 		known.update(failed)
-		previous, passed, version = failed | (previous & missing), cases - failed - missing, row["version"]
+		tracked = cases
+		if gate:
+			history[-1]["regression"] = gate
+			tracked = cases | set(gate["expected"]) | set(gate["after"])
+		previous, passed, version = failed | (previous & missing), tracked - failed - missing, row["version"]
 	return dict(scope=data["scope"], inventory=matrix, cases=sorted(cases), history=history, executed=False)

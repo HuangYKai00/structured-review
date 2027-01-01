@@ -24,6 +24,7 @@ from necessity import necessity
 from repair_guard import repair_guard
 from counterexamples import counterexamples
 from counter_run import counter_check
+from history_check import history_check
 from behavior_diff import diff_check
 from probe_run import inspect_record
 from dimensions import dimensions
@@ -158,7 +159,7 @@ def rules_or_grade(root, args):
 	checks = {"matrix":matrix,"audit":audit,"converge":converge,"coverage":coverage,"holdout":holdout,
 			  "restart":restart,"release":release_review,"contracts":contracts,"mutation":mutation,
 			  "necessity":necessity,"protect":repair_guard,"counter":counterexamples,"counter-check":counter_check,
-			  "probe-view":inspect_record,"diff-check":diff_check,"dimensions":lambda d:dimensions(**d)}
+			  "history-check":history_check,"probe-view":inspect_record,"diff-check":diff_check,"dimensions":lambda d:dimensions(**d)}
 	if args.action == "inventory":
 		return inventory(root, data, rules)
 	if args.action in checks:
@@ -299,7 +300,7 @@ def run(root, args):
 	if args.action in ("model", "paths", "impact", "replay"):
 		return plan_view(root, args)
 	if args.action in ("rules", "grade", "route", "sweep", "converge", "matrix", "audit", "coverage",
-					   "holdout", "restart", "release", "inventory", "contracts", "mutation", "necessity", "protect", "counter", "counter-check", "dimensions", "diff-check", "probe-view"):
+					   "holdout", "restart", "release", "inventory", "contracts", "mutation", "necessity", "protect", "counter", "counter-check", "dimensions", "diff-check", "probe-view", "history-check"):
 		return rules_or_grade(root, args)
 	folder = _case_folder(root, args)
 	if args.action in ("retrospective", "patterns", "html", "flow"):

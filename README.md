@@ -30,6 +30,42 @@ npx skills add HuangYKai00/structured-review --skill structured-review -a codex
 
 **证据等级和阻塞状态单独记录。** `E2` 表示材料可直接证明问题。`E3` 需要同版同项的执行证据，并记录环境、操作和结果。证据不足的推断列为待核风险。参见 [证据规则](structured-review/references/evidence-policy.md) 与 [验收裁决](structured-review/references/acceptance.md)。
 
+## 修复后，怎样确认旧问题没有回来？
+
+> `$structured-review` 复核这批导入修复。沿用原缺陷编号，对照修前和修后的日志，检查超时重试、取消和刷新。把旧问题复发、本批引入的退化、原有失败和未执行项分开列出。只读，不改代码。
+
+日常修复按影响范围检查。每批保留曾复发的用例，正式整体验收再核对全部有效历史测试。先从历史记录确定应跑清单，再对照本版日志。
+
+| 修前 → 修后 | 如何处理 |
+| --- | --- |
+| 失败 → 通过 | 核对同一断言和关联路径，再确认能否关闭。 |
+| 通过 → 失败 | 即使在计划外也列出退化，回放旧版，核对是否由本批引入。 |
+| 失败 → 失败 | 追踪未解决项。同一问题修复两次仍失败时停修，分次补交的验证结果也计入。 |
+| 缺测、跳过或结果不稳定 | 列出缺口。必要项缺证时不能判定验收通过。 |
+
+<details>
+<summary>在仓库根目录对比两版测试日志</summary>
+
+将以下内容保存为 `history.json`。计划内的重试已修好，刷新未运行，计划外的取消操作出现退化。
+
+```json
+{
+  "expected": ["retry", "reload"],
+  "before": {"retry": "fail", "reload": "pass", "cancel": "pass"},
+  "after": {"retry": "pass", "cancel": "fail"}
+}
+```
+
+```bash
+python -B -X utf8 structured-review/scripts/review.py history-check history.json
+```
+
+输出中 `executed` 为 1，`required` 为 2。`repaired` 包含 `retry`，`pending` 包含 `reload`，`regressed` 包含 `cancel`。命令只核对提供的记录，测试执行和因果判断仍需另行取证。
+
+</details>
+
+经授权保存台账后，可用 `regression` 绑定本版测试结果，用 `test_links` 关联缺陷编号。后续轮次继承清单，已关闭项的关联测试异常时会列入 `recheck`。详见[历史回归核对](structured-review/references/history-check.md)与[首审、修复和独立复核](structured-review/references/review-cycle.md)。
+
 ## 示例 · 导入失败后取消
 
 [流程模型](tests/v2eval/example.md)为导入动作标明了权限、状态和写入。路径工具生成了 **A 校验文件 → C 解析失败 → E 取消**，回放显示取消前 `已核验=false`。输出中的 `executed=false` 表示这是模型里的验证路径。真实应用里能否取消、原稿是否保留，仍须按项目要求执行并取证。
@@ -68,6 +104,6 @@ python -B -X utf8 structured-review/scripts/review.py replay tests/v2eval/exampl
 
 ## 版本规则
 
-GitHub 主分支当前为开发版 `0.4.0-dev.5`。版本规则和 `1.0.0` 的确认流程见 [AGENTS.md](AGENTS.md)。
+GitHub 主分支当前为开发版 `0.4.0-dev.5`，本轮为 **R47**。[连续复审测试](tests/test_cycle47.py)覆盖分批补证、复发、停修和重开。版本规则和 `1.0.0` 的确认流程见 [AGENTS.md](AGENTS.md)。
 
 [技能入口](structured-review/SKILL.md) · [项目规则配置](structured-review/references/project-rules.md) · [开发计划](开发计划.md) · [历史评测](验证报告.md)

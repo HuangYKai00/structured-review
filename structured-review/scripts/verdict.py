@@ -28,7 +28,11 @@ def required_ids(checks):
 	return {c["id"] for c in checks if c["required"]}
 
 
-def verdict(checks, issues, missing):
+def verdict(checks, issues, missing, *, regression=None):
+	if regression:
+		if regression["failed"]:
+			return "不通过"
+		missing = missing or bool(regression["pending"])
 	required = required_ids(checks)
 	effects = {issue_effect(i, required) for i in issues}
 	# 已确认的阻塞或必要项失败优先于缺少材料。

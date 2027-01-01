@@ -48,6 +48,7 @@ def _selectors(ap):
 
 def parse_args():
 	ap = argparse.ArgumentParser(description=__doc__, allow_abbrev=False, epilog=(
+		"history-check 核对两版历史测试，另列计划外失败与待验证项。"
 		"inventory 从指定文件提取入口候选。contracts 生成规则用例、比较逐步观察。mutation 核对定点变异的检出情况。"
 		"probe-view 统一核验两类实测。dimensions 提取实现维度。diff-check 核双版差分。counter-check 检查首审与修后实跑记录。counter 从种子生成反例候选并核对行为变化。necessity 逐项撤销必要条件并检查拒绝副作用。protect 比较反例与反向、相邻对照的三版结果。"
 		"coverage 核对规则入口。holdout 核对封存及揭晓。restart 核对停修后完整复审。release 对账多个项目与遗留问题。matrix 生成组合。audit 核对独立证据与根因。converge 核对多轮覆盖与停止。sweep 按 entries、probes、checked 列未核组合。route 读布尔 JSON。direct 直判，否则缺 reliable 回原文。cross_module 或 multi_guard 深查，"
@@ -56,7 +57,7 @@ def parse_args():
 	add = ap.add_argument
 	actions = ("scan show report preview record summary issues issue changes pending rules grade "
 			   "flow html retrospective model paths impact patterns route receipt replay sweep converge matrix audit coverage holdout restart release "
-			   "inventory contracts mutation necessity protect counter counter-check dimensions diff-check probe-view")
+			   "inventory contracts mutation necessity protect counter counter-check dimensions diff-check probe-view history-check")
 	add("action", choices=actions.split())
 	add("case", nargs="?", help="项目内功能标识，或独立命令的输入文件")
 	add("inputs", nargs="*")

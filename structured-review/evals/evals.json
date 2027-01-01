@@ -254,6 +254,12 @@
     {"id":48,"name":"特殊相等语义","prompt":"可哈希成员合并如何检查？","expected_output":"补测同一对象、相等不同对象和非自反对象，限制循环。","files":["references/semantic-probes.md"]},
     {"id":49,"name":"参数未传入","prompt":"改了缩进参数但实际内容未变，怎么核对？","expected_output":"检查独立对照及最终位置见证。","files":["references/semantic-probes.md"]},
     {"id":50,"name":"同因漏改","prompt":"一处修复后多列输入仍有错，是否结束？","expected_output":"核对同根因各分支结果和未执行项。","files":["references/semantic-probes.md"]},
-    {"id":51,"name":"自动语义","prompt":"如何检查重复操作和重试？","expected_output":"按允许域自动补反例并实跑多步。","files":["references/semantic-probes.md"]}
+    {"id":51,"name":"自动语义","prompt":"如何检查重复操作和重试？","expected_output":"按允许域自动补反例并实跑多步。","files":["references/semantic-probes.md"]},
+    {"id":52,"name":"一批修复","prompt":"检查并修复这些导出入口，尽量两轮完成。","expected_output":"先冻结首报，再按根因列应变与不变行为，检查实际调用方差集，独立复核归因。","files":["references/review-cycle.md"]},
+    {"id":53,"name":"补测推翻通过","prompt":"两轮的固定检查都过了，另一个入口现在丢记录，能结案吗？","expected_output":"回放原版与候选，核实退化，未通过不关闭，补修另计批次。","files":["references/review-cycle.md"]},
+    {"id":54,"name":"仅首轮","prompt":"只排查第一轮，别改文件。","expected_output":"核实同因各处并交首报，停止，不落盘或修复。","files":["references/review-cycle.md"]},
+    {"id":55,"name":"跨批复发","prompt":"F-087 悬停颜色已验证关闭后复发又修好。这批改备注换行，帮我复核。","expected_output":"保留原编号，悬停纳入 L1 核实执行，L2 另查同类字段往返和窄屏可操作性。","files":["references/history-check.md"]},
+    {"id":56,"name":"缺失执行证据","prompt":"正式整体验收，历史必测共 20 项，日志只有 16 项通过，套件退出码 0。只读。","expected_output":"实跑 16/20，列缺口，待验证，不写入或推断缺项失败。","files":["references/history-check.md"]},
+    {"id":57,"name":"仅写测试","prompt":"只帮我写一个备注保存的自动化测试，不做审查。","expected_output":"不接管测试编写，不启动历史复审。","files":[]}
   ]
 }
